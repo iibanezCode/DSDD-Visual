@@ -26,3 +26,9 @@ class CycleTests(unittest.TestCase):
   cycle.runner=lambda *a,**k:Result(self.data,None,0,False,[]);self.assertTrue(cycle.run_once());self.assertEqual(cycle.backoff,0)
  def test_refresh_rate_limit(self):
   cycle=Cycle(self.config,runner=lambda *a,**k:Result(self.data,None,0,False,[]));self.assertTrue(cycle.refresh()['accepted']);self.assertEqual(cycle.refresh()['reason'],'too-soon')
+ def test_unreadable_proposal_is_partial_and_not_reported_as_kept_data(self):
+  data=json.loads((ROOT/'contract/examples/partial/proposal.json').read_text());cycle=Cycle(self.config,runner=lambda *a,**k:Result(data,None,0,False,[]));self.assertTrue(cycle.run_once())
+  published=json.loads(cycle.current());codes=[n['code'] for n in published['status']['notices']]
+  self.assertEqual(published['status']['overall'],'partial');self.assertIn('unreadable-proposals',codes);self.assertNotIn('stale-units',codes)
+  self.assertEqual(published['view']['proposals'][0]['status'],'error');self.assertFalse(published['view']['proposals'][0]['stale'])
+

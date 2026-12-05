@@ -46,7 +46,7 @@
     if(model.empty){text(board,'p','empty','Sin datos todavía');}
     else {
       const table=node('table');text(table,'caption','','Tareas por repositorio, propuesta y etapa');const head=node('thead'),header=node('tr');const corner=text(header,'th','','Repositorio / proposal');corner.scope='col';
-      for(const column of model.columns){const th=text(header,'th','',`${column.label} · ${column.count}`);th.scope='col';}head.append(header);table.append(head);
+      for(const column of model.columns){const th=text(header,'th','',`${column.label} · ${column.count===null?'?':column.count}`);th.scope='col';}head.append(header);table.append(head);
       const body=node('tbody');
       for(const lane of model.lanes){const tr=node('tr'),label=node('th');label.scope='row';text(label,'strong','',lane.repo);const description=node('details');description.dataset.key=`lane:${lane.repo}/${lane.proposal}`;text(description,'summary','lane-title',`${lane.proposal} · ${lane.title}`);text(description,'p','card-detail',lane.title);label.append(description);tr.append(label);
         for(const column of model.columns){const td=node('td'),list=node('ul','card-list');

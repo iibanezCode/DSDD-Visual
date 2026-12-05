@@ -53,7 +53,7 @@ def merge(previous,snapshot,at=None):
     old_props={x['id']:x for x in old.get('proposals',[])};old_tasks={x['key']:x for x in old.get('tasks',[])};broken=set();result['proposals']=[]
     for item in snapshot['proposals']:
         if item['status']=='error':
-            broken.add(item['id']);prior=old_props.get(item['id']);row=_stale(prior,at) if prior else _stamp(item,at,True);row['error']=deepcopy(item.get('error'));result['proposals'].append(row)
+            broken.add(item['id']);prior=old_props.get(item['id']);row=_stale(prior,at) if prior else _stamp(item,at,False);row['status']='error';row['error']=deepcopy(item.get('error'));result['proposals'].append(row)
         else:result['proposals'].append(_stamp(item,at))
     if snapshot['tasks'] is None:result['tasks']=[_stale(x,at) for x in old.get('tasks',[])]
     else:

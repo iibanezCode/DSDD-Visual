@@ -9,7 +9,7 @@ from .runner import Result,run_snapshot
 def utc():return datetime.now(timezone.utc).isoformat()
 class Cycle:
     def __init__(self,config,runner=run_snapshot,clock=time.monotonic,pin=None):
-        self.config=config;self.runner=runner;self.clock=clock;self.pin=pin;self.lock=threading.Lock();self.mutex=threading.Lock();self.wake=threading.Event();self.stop_event=threading.Event();self.thread=None;self.view=None;self.generation=0;self.last_refresh=float('-inf');self.last_start=self.clock();self.backoff=0;self.failures=0;self.state={'overall':'starting','last_complete_at':None,'last_cycle':None,'cycle_running':False,'slow':False,'interval_s':config.interval,'backoff_s':0,'possibly_inconsistent':False,'notices':[]};self.diagnostic=None;self.published=b'{}';self._publish()
+        self.config=config;self.runner=runner;self.clock=clock;self.pin=pin;self.lock=threading.Lock();self.mutex=threading.Lock();self.wake=threading.Event();self.stop_event=threading.Event();self.thread=None;self.view=None;self.generation=0;self.last_refresh=float('-inf');self.last_start=self.clock();self.backoff=0;self.failures=0;self.state={'overall':'starting','last_complete_at':None,'last_cycle':None,'cycle_running':False,'slow':False,'interval_s':config.interval,'backoff_s':0,'possibly_inconsistent':False,'notices':[]};self.diagnostic=None;self.published=b'{}';self.last_result=None;self._publish()
     def _publish(self):
         body={'generation':self.generation,'published_at':utc(),'status':self.state,'view':self.view,'report':self.diagnostic};self.published=json.dumps(body,ensure_ascii=False).encode()
     def current(self):
@@ -34,7 +34,8 @@ class Cycle:
                     if self.pin and commit and commit!=self.pin:notices.append({'code':'compat-mismatch','message':'El harness difiere del contrato fijado.'})
                     stale=any(x.get('stale') or x.get('stage_stale') for name in ('proposals','tasks','findings','operations','opening') for x in new[name])
                     if stale:notices.append({'code':'stale-units','message':'Hay datos anteriores conservados.'})
-                    unstable=not r.data['consistency']['stable'];partial=unstable or stale or any(c['status']!='ok' for c in r.data['components'].values());self.state.update(overall='partial' if partial else 'ok',last_complete_at=new['last_complete_at'],possibly_inconsistent=unstable,notices=notices);success=True
+                    if any(x['status']=='error' for x in new['proposals']):notices.append({'code':'unreadable-proposals','message':'Hay proposals que no se pudieron leer.'})
+                    unstable=not r.data['consistency']['stable'];unreadable=any(x['status']=='error' for x in new['proposals']);partial=unstable or stale or unreadable or any(c['status']!='ok' for c in r.data['components'].values());self.state.update(overall='partial' if partial else 'ok',last_complete_at=new['last_complete_at'],possibly_inconsistent=unstable,notices=notices);success=True
                 else:success=False
             except ContractError as exc:
                 if exc.code in ('scope-unavailable','product-identity-changed') and self.view is not None:
@@ -46,6 +47,7 @@ class Cycle:
                 if not r.transient:self.failures+=1;self.backoff=max(self.config.interval,min(60,self.config.interval*2**min(self.failures-1,12)))
                 else:self.backoff=0
                 self.state['overall']='failed';self.diagnostic=report(self.config,r)
+            self.last_result=r
             elapsed=self.clock()-start
             with self.mutex:
                 self.state.update(last_cycle={'started_at':started,'duration_ms':int(elapsed*1000),'ok':success,'error_code':r.code,'exit_code':r.exit_code},cycle_running=False,slow=elapsed>self.config.interval,backoff_s=self.backoff)

@@ -117,16 +117,17 @@
   }
   function buildBoard(payload, nowMs) {
     const status=describeStatus(payload && payload.status,nowMs), view=payload && payload.view;
-    if (!view) return {status,empty:true,columns:[],lanes:[],zones:[],summary:'Sin datos todavía',banners:[]};
+    if (!view) return {status,empty:true,columns:[],lanes:[],zones:[],summary:'Sin datos todavía',banners:[],report:(payload && payload.report) || null};
     const tasks=view.tasks || [], cards=tasks.map(t=>cardOf(t,{view,nowMs})), represented=new Set(cards.flatMap(c=>c.represented));
     const repoOrder=(view.product.repos || []).slice(), extras=[...new Set(tasks.map(t=>t.repo).filter(r=>!repoOrder.includes(r)))].sort();
-    const names=repoOrder.concat(extras), proposals=view.proposals || [], active=columns.map(([id,label])=>({id,label,count:cards.filter(c=>c.column===id).length}));
+    const names=repoOrder.concat(extras), proposals=view.proposals || [], cmp=k=>view.components && view.components[k], unreadable=proposals.filter(p=>p.status==='error'), unknownTasks=tasks.length===0 && ((cmp('tasks') && cmp('tasks').status!=='ok') || unreadable.length>0), active=columns.map(([id,label])=>({id,label,count:unknownTasks?null:cards.filter(c=>c.column===id).length}));
     const other=cards.filter(c=>c.column==='other').length;if(other)active.push({id:'other',label:'Otros (estado desconocido)',count:other});
     const lanes=[];for(const repo of names)for(const proposal of proposals){const items=tasks.map((t,i)=>({t,c:cards[i]})).filter(x=>x.t.repo===repo && x.t.proposal===proposal.id);if(items.length)lanes.push({repo:safeText(repo,200),proposal:safeText(proposal.id,200),title:safeText(proposal.title || proposal.id,4000),cells:Object.fromEntries(active.map(col=>[col.id,items.filter(x=>x.c.column===col.id).map(x=>x.c)]))});}
     const unknown=tasks.filter(x=>!x.blockers_known || x.blockers_incomplete).length, withWarnings=cards.filter(c=>c.warnings.some(w=>!['blockers-unknown','operations-unknown'].includes(w.type))).length;
     const component=(key)=>view.components && view.components[key];
     const zones=[
       {id:'attention',label:'Requiere atención',error:component('operations') && component('operations').status!=='ok',last:component('operations') && component('operations').last_ok_at,items:(view.operations || []).map(op=>({title:`${operationLabels[op.kind] || 'Operación'} · ${formatAge(ageSeconds(op,nowMs))}`,body:full([op.line,op.task && op.task.key,op.reason,op.kind==='running'?'La antigüedad no prueba que el proceso siga vivo ni que haya terminado.':''].filter(Boolean).join('\n')),stale:!!op.stale,readAt:op.read_at,baseAge:op.age_s_at_read,ageLabel:operationLabels[op.kind] || 'Operación'}))},
+      {id:'proposals',label:'Proposals con error',error:component('proposals') && component('proposals').status!=='ok',last:component('proposals') && component('proposals').last_ok_at,items:unreadable.map(p=>({title:short(`${p.id} · ${p.title || 'proposal ilegible'}`),body:full(`Proposal ilegible\n${p.id}\n${p.error && p.error.message || 'Error desconocido'}${p.error && p.error.scope ? '\n'+p.error.scope : ''}`),stale:!!p.stale}))},
       {id:'opening',label:'Proposals en apertura',error:component('drafts') && component('drafts').status!=='ok',last:component('drafts') && component('drafts').last_ok_at,items:(view.opening || []).map(x=>({title:safeText(x.title || x.ref,300),body:full(`${x.status==='error'?'Borrador ilegible\n':''}${x.ref}\n${x.updated_at || 'Fecha desconocida'} (fecha del fichero)`),stale:!!x.stale}))},
       {id:'findings',label:'Hallazgos globales',error:component('findings') && component('findings').status!=='ok',last:component('findings') && component('findings').last_ok_at,items:(view.findings || []).filter(x=>!represented.has(x.id)).map(x=>({title:short(`${x.id} · ${x.summary}`),body:full(`${x.proposal} · ${x.repo}/${x.task} · ${x.phase || 'sin fase'}\n${x.blocking?'Bloqueante':'No bloqueante'}\n${x.summary}`),stale:!!x.stale}))},
       {id:'sprints',label:'Resumen de sprints',error:component('sprints') && component('sprints').status!=='ok',last:component('sprints') && component('sprints').last_ok_at,items:proposals.flatMap(p=>(p.sprints || []).map(s=>({title:short(`${p.id} · ${s.implicit?'Sprint único (implícito)':s.id}`),body:full(`${s.integrated == null?'?':s.integrated}/${s.total} integradas · Listo para probar: ${s.ready_to_test == null?'desconocido':s.ready_to_test?'sí':'no'}${s.note?'\n'+s.note:''}`)})))}
@@ -134,12 +135,12 @@
     const banners=extras.length?[`Repositorios fuera del manifiesto: ${extras.map(x=>safeText(x,100)).join(', ')}`]:[];
     if (payload.status && payload.status.overall==='failed')banners.push(`Mostrando datos conservados de la última lectura correcta (${status.read})`);
     const taskStatus=component('tasks');
-    const taskCount=taskStatus && taskStatus.status!=='ok' && tasks.length===0 ? 'Tareas desconocidas' : `${tasks.length} tareas${taskStatus && taskStatus.status!=='ok'?' conservadas':''}`;
-    const tasksUnknown=taskStatus && taskStatus.status!=='ok' && tasks.length===0;
+    const taskCount=unknownTasks ? 'Tareas desconocidas' : `${tasks.length} tareas${taskStatus && taskStatus.status!=='ok'?' conservadas':''}${unreadable.length?` · proposals ilegibles: ${unreadable.length}`:''}`;
+    const tasksUnknown=unknownTasks;
     const ops=view.operations || [], opCounts=Object.entries(operationLabels).map(([kind,label])=>`${label}: ${ops.filter(x=>x.kind===kind).length}`).join(', ');
     const sprints=proposals.flatMap(p=>p.sprints || []), sprintCounts=[true,false,null].map(value=>sprints.filter(s=>value===null?s.ready_to_test==null:s.ready_to_test===value).length);
     const operationsSummary=component('operations') && component('operations').status!=='ok' ? 'Operaciones: lectura incompleta' : opCounts;
-    const sprintSummary=component('sprints') && component('sprints').status!=='ok' ? 'Sprints: lectura incompleta' : `Sprints listos: ${sprintCounts[0]}, no listos: ${sprintCounts[1]}, desconocidos: ${sprintCounts[2]}`;
+    const sprintSummary=(component('sprints') && component('sprints').status!=='ok' ? 'Sprints: lectura incompleta' : `Sprints listos: ${sprintCounts[0]}, no listos: ${sprintCounts[1]}, desconocidos: ${sprintCounts[2]}`)+(unreadable.length?` · sprints de proposals ilegibles: desconocidos (${unreadable.length})`:'');
     const taskSummary=tasksUnknown?'Avisos, bloqueos y estados desconocidos':`${withWarnings} con avisos · bloqueos desconocidos: ${unknown} · estado desconocido: ${other}`;
     return {status,empty:false,columns:active,lanes,zones,banners,summary:`${taskCount} · ${taskSummary} · ${operationsSummary} · ${sprintSummary}`,product:safeText(view.product.name,200),harness:safeText(view.harness && view.harness.commit ? view.harness.commit.slice(0,12) + (view.harness.local_changes?' (cambios locales)':'') : 'desconocido',60),report:payload.report || null};
   }

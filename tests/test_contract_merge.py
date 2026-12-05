@@ -46,3 +46,15 @@ class ContractMergeTests(unittest.TestCase):
   for task in data['tasks']:
    if task['proposal']==pid:task.update(blockers=None,blockers_incomplete=True,action=None,action_unknown=True,phase_findings=None)
   view=merge(prior,data,'second');self.assertTrue(all(not t['blockers_known'] and t['blockers'] is None for t in view['tasks'] if t['proposal']==pid));self.assertTrue(all(f['stale'] for f in view['findings'] if f['proposal']==pid))
+ def test_list_elements_are_validated(self):
+  for field,bad in (('blockers',[None]),('operations',[3]),('phase_findings',[{}])):
+   with self.subTest(field=field):
+    data=copy.deepcopy(self.data);data['tasks'][0][field]=bad
+    with self.assertRaises(ContractError) as caught:validate(data)
+    self.assertEqual(caught.exception.code,'contract-invalid')
+ def test_previously_readable_proposal_that_breaks_is_reported_as_error_with_kept_data(self):
+  broken=copy.deepcopy(self.data);broken['proposals'][0]['status']='error';broken['proposals'][0]['error']={'code':'proposal-unreadable','component':'proposals','scope':'proposal/'+broken['proposals'][0]['id'],'message':'base sin fijar','retryable':False}
+  first=merge(None,self.data,'first');second=merge(first,broken,'second');row=second['proposals'][0]
+  self.assertEqual(row['status'],'error');self.assertTrue(row['stale']);self.assertEqual(row['error']['message'],'base sin fijar')
+  self.assertTrue(all(t['stale'] for t in second['tasks'] if t['proposal']==row['id']))
+
