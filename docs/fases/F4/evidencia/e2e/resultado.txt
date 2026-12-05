@@ -1,0 +1,25 @@
+{
+  "url": "http://127.0.0.1:59007/",
+  "initial_tasks": 4,
+  "initial_proposals": 1,
+  "cycles_s": [
+    0.774,
+    0.764,
+    0.659,
+    0.666
+  ],
+  "fixture_files_before": 95,
+  "fixture_files_after": 95,
+  "no_write_before_mutation": true,
+  "after_mutation": "planning",
+  "commit": "d598d18aa522a1152371d7b8d2ac8b72c1ed3383",
+  "consistency": {
+    "checked": true,
+    "stable": true,
+    "attempts": 1,
+    "attempt_ms": [
+      276
+    ],
+    "changed": []
+  }
+}

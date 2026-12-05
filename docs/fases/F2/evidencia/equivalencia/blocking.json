@@ -1,0 +1,405 @@
+{
+  "fixture": "/private/tmp/dsdd-visual-f2/blocking",
+  "results": {
+    "status": {
+      "command": [
+        "/Users/igoribanez/Documents/Personal/DSDD/.venv/bin/python",
+        "-m",
+        "dsdd.cli",
+        "--root",
+        "/private/tmp/dsdd-visual-f2/blocking/docs",
+        "--state-dir",
+        "/private/tmp/dsdd-visual-f2/blocking/state",
+        "--json",
+        "status"
+      ],
+      "exit": 0,
+      "stderr": "",
+      "data": {
+        "product": "fixture",
+        "proposal": null,
+        "task": null,
+        "repo": null,
+        "harness": {
+          "recorded": {
+            "version": "0.1.0",
+            "local_changes": false
+          },
+          "executed": {
+            "version": "0.1.0",
+            "local_changes": false
+          },
+          "version_changed": false
+        },
+        "spec_modules": {},
+        "tasks": [
+          {
+            "proposal": "alpha",
+            "task": "T01",
+            "repo": "server",
+            "state": "planned",
+            "commit": "cfaa2c7c3f24740f0eba8d831394f49840f3970c",
+            "blockers": [
+              {
+                "message": "server-T01-F020cf000cfe1439588f11c2d3cffdacd: Fixture finding",
+                "actor": "Release owner"
+              }
+            ]
+          },
+          {
+            "proposal": "alpha",
+            "task": "T02",
+            "repo": "client",
+            "state": "pending",
+            "commit": null,
+            "blockers": [],
+            "action": {
+              "id": "plan/alpha/T02/client",
+              "command": "workflow.py plan alpha T02 client",
+              "reason": "T02 is pending in client"
+            }
+          },
+          {
+            "proposal": "alpha",
+            "task": "T03",
+            "repo": "server",
+            "state": "pending",
+            "commit": null,
+            "blockers": [],
+            "action": {
+              "id": "plan/alpha/T03/server",
+              "command": "workflow.py plan alpha T03 server",
+              "reason": "T03 is pending in server"
+            }
+          },
+          {
+            "proposal": "alpha",
+            "task": "T04",
+            "repo": "client",
+            "state": "pending",
+            "commit": null,
+            "blockers": [],
+            "action": {
+              "id": "plan/alpha/T04/client",
+              "command": "workflow.py plan alpha T04 client",
+              "reason": "T04 is pending in client"
+            }
+          }
+        ],
+        "sprints": [
+          {
+            "proposal": "alpha",
+            "sprints": [
+              {
+                "id": "implicit",
+                "implicit": true,
+                "tasks": [
+                  {
+                    "task": "T01",
+                    "repo": "server",
+                    "state": "planned",
+                    "commit": "cfaa2c7c3f24740f0eba8d831394f49840f3970c"
+                  },
+                  {
+                    "task": "T02",
+                    "repo": "client",
+                    "state": "pending",
+                    "commit": null
+                  },
+                  {
+                    "task": "T03",
+                    "repo": "server",
+                    "state": "pending",
+                    "commit": null
+                  },
+                  {
+                    "task": "T04",
+                    "repo": "client",
+                    "state": "pending",
+                    "commit": null
+                  }
+                ],
+                "ready_to_test": false,
+                "commits": {}
+              }
+            ]
+          }
+        ],
+        "operations": [],
+        "actions": [
+          {
+            "id": "plan/alpha/T02/client",
+            "command": "workflow.py plan alpha T02 client",
+            "reason": "T02 is pending in client"
+          },
+          {
+            "id": "plan/alpha/T03/server",
+            "command": "workflow.py plan alpha T03 server",
+            "reason": "T03 is pending in server"
+          },
+          {
+            "id": "plan/alpha/T04/client",
+            "command": "workflow.py plan alpha T04 client",
+            "reason": "T04 is pending in client"
+          }
+        ],
+        "recommended": {
+          "id": "plan/alpha/T02/client",
+          "command": "workflow.py plan alpha T02 client",
+          "reason": "T02 is pending in client"
+        },
+        "findings": [
+          {
+            "id": "server-T01-F020cf000cfe1439588f11c2d3cffdacd",
+            "summary": "Fixture finding",
+            "evidence": "fixture",
+            "repo": "server",
+            "task": "T01",
+            "source": "1c7e549fc29c0a74a239afe60eb3df152e4d3d7f",
+            "affected": [
+              [
+                "T01",
+                "server"
+              ]
+            ],
+            "blocks": true,
+            "actor": "Release owner"
+          }
+        ]
+      }
+    },
+    "snapshot": {
+      "command": [
+        "/Users/igoribanez/Documents/Personal/DSDD/.venv/bin/python",
+        "-m",
+        "dsdd.cli",
+        "--root",
+        "/private/tmp/dsdd-visual-f2/blocking/docs",
+        "--state-dir",
+        "/private/tmp/dsdd-visual-f2/blocking/state",
+        "--json",
+        "snapshot"
+      ],
+      "exit": 0,
+      "stderr": "",
+      "data": {
+        "schema": {
+          "name": "dsdd.snapshot",
+          "version": 0,
+          "experimental": true
+        },
+        "generated_at": "2026-12-05T09:26:51.154368+00:00",
+        "duration_ms": 731,
+        "harness": {
+          "version": "0.1.0",
+          "local_changes": false,
+          "commit": "38823f6bda615ec8c5628fc6f9bf79bb6c0efc07",
+          "dirty_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "product": {
+          "name": "fixture",
+          "root": "/private/tmp/dsdd-visual-f2/blocking/docs",
+          "docs_repo": "docs",
+          "actor": "Release owner",
+          "repos": [
+            "server",
+            "client"
+          ]
+        },
+        "consistency": {
+          "checked": false
+        },
+        "components": {
+          "product": {
+            "status": "ok",
+            "errors": []
+          },
+          "proposals": {
+            "status": "ok",
+            "errors": []
+          },
+          "tasks": {
+            "status": "ok",
+            "errors": []
+          },
+          "sprints": {
+            "status": "ok",
+            "errors": []
+          },
+          "plans": {
+            "status": "ok",
+            "errors": []
+          },
+          "findings": {
+            "status": "ok",
+            "errors": []
+          },
+          "operations": {
+            "status": "ok",
+            "errors": []
+          },
+          "drafts": {
+            "status": "ok",
+            "errors": []
+          }
+        },
+        "proposals": [
+          {
+            "id": "alpha",
+            "status": "ok",
+            "title": "alpha proposal",
+            "opened": "2026-12-05",
+            "revision": "5763d81c16f890bda0e79670a09ace75e6a68d40",
+            "sprints": [
+              {
+                "id": "implicit",
+                "implicit": true,
+                "integrated": 0,
+                "total": 4,
+                "cancelled": 0,
+                "ready_to_test": false,
+                "note": null
+              }
+            ],
+            "findings_status": "ok"
+          }
+        ],
+        "tasks": [
+          {
+            "key": "alpha/T01/server",
+            "proposal": "alpha",
+            "id": "T01",
+            "repo": "server",
+            "title": "ALPHA task 1",
+            "status": "ok",
+            "state": "planned",
+            "commit": "cfaa2c7c3f24740f0eba8d831394f49840f3970c",
+            "priority": 0,
+            "depends_on": [],
+            "sprint": "implicit",
+            "blockers": [
+              {
+                "kind": "finding",
+                "ref": "server-T01-F020cf000cfe1439588f11c2d3cffdacd",
+                "message": "server-T01-F020cf000cfe1439588f11c2d3cffdacd: Fixture finding",
+                "short": "server-T01-F020cf000cfe1439588f11c2d3cffdacd: Fixture finding"
+              }
+            ],
+            "blockers_incomplete": false,
+            "action": null,
+            "action_unknown": false,
+            "phases": {
+              "total": 1,
+              "completed": [],
+              "pending": [
+                "skeleton"
+              ],
+              "blocked_by": {},
+              "current": null
+            },
+            "plan_status": "ok",
+            "phase_findings": [],
+            "operations": []
+          },
+          {
+            "key": "alpha/T02/client",
+            "proposal": "alpha",
+            "id": "T02",
+            "repo": "client",
+            "title": "ALPHA task 2",
+            "status": "ok",
+            "state": "pending",
+            "commit": null,
+            "priority": 0,
+            "depends_on": [],
+            "sprint": "implicit",
+            "blockers": [],
+            "blockers_incomplete": false,
+            "action": {
+              "id": "plan/alpha/T02/client",
+              "command": "workflow.py plan alpha T02 client",
+              "reason": "T02 is pending in client"
+            },
+            "action_unknown": false,
+            "phases": null,
+            "plan_status": "none",
+            "phase_findings": [],
+            "operations": []
+          },
+          {
+            "key": "alpha/T03/server",
+            "proposal": "alpha",
+            "id": "T03",
+            "repo": "server",
+            "title": "ALPHA task 3",
+            "status": "ok",
+            "state": "pending",
+            "commit": null,
+            "priority": 0,
+            "depends_on": [],
+            "sprint": "implicit",
+            "blockers": [],
+            "blockers_incomplete": false,
+            "action": {
+              "id": "plan/alpha/T03/server",
+              "command": "workflow.py plan alpha T03 server",
+              "reason": "T03 is pending in server"
+            },
+            "action_unknown": false,
+            "phases": null,
+            "plan_status": "none",
+            "phase_findings": [],
+            "operations": []
+          },
+          {
+            "key": "alpha/T04/client",
+            "proposal": "alpha",
+            "id": "T04",
+            "repo": "client",
+            "title": "ALPHA task 4",
+            "status": "ok",
+            "state": "pending",
+            "commit": null,
+            "priority": 0,
+            "depends_on": [],
+            "sprint": "implicit",
+            "blockers": [],
+            "blockers_incomplete": false,
+            "action": {
+              "id": "plan/alpha/T04/client",
+              "command": "workflow.py plan alpha T04 client",
+              "reason": "T04 is pending in client"
+            },
+            "action_unknown": false,
+            "phases": null,
+            "plan_status": "none",
+            "phase_findings": [],
+            "operations": []
+          }
+        ],
+        "findings": [
+          {
+            "id": "server-T01-F020cf000cfe1439588f11c2d3cffdacd",
+            "proposal": "alpha",
+            "summary": "Fixture finding",
+            "blocking": true,
+            "phase": null,
+            "repo": "server",
+            "task": "T01",
+            "affected": [
+              {
+                "task": "T01",
+                "repo": "server",
+                "accredited": true,
+                "phase_accredited": false
+              }
+            ]
+          }
+        ],
+        "operations": [],
+        "opening": []
+      }
+    }
+  },
+  "differences": []
+}

@@ -1,0 +1,176 @@
+[
+  {
+    "label": "cold-offline",
+    "command": [
+      "uv",
+      "run",
+      "--script",
+      "--offline",
+      "/private/tmp/dsdd-visual-f0/baseline/scripts/workflow.py",
+      "--help"
+    ],
+    "seconds": 0.10314174997620285,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: No solution found when resolving script dependencies\n  cause: Because pyyaml was not found in the cache and you require pyyaml==6.0.3, we can conclude that your requirements are unsatisfiable.\n\nhint: Packages were unavailable because the network was disabled. When the network is disabled, registry packages may only be read from the cache.\n"
+  },
+  {
+    "label": "cold-online",
+    "command": [
+      "uv",
+      "run",
+      "--script",
+      "/private/tmp/dsdd-visual-f0/baseline/scripts/workflow.py",
+      "--help"
+    ],
+    "seconds": 3.3784435419365764,
+    "exit": 0,
+    "stdout": "usage: workflow.py [-h] [--root ROOT] [--state-dir STATE_DIR] [--json]\n                   {setup,specs,propose,review,plan,implement,finding,integrate,deliver,status,validate,resume} ...\n\nCommand-line entry point for the standalone harness.\n\npositional arguments:\n  {setup,specs,propose,review,plan,implement,finding,integrate,deliver,status,validate,resume}\n    setup               audit or register a product\n    specs               inventory or verify an existing behavior module\n    propose             draft and freeze a proposal\n    review              revise a frozen proposal\n\noptions:\n  -h, --help            show this help message and exit\n  --root ROOT           directory containing product.yaml\n  --state-dir STATE_DIR\n                        local operation state directory\n  --json                structured output\n",
+    "stderr": "   Building pyyaml==6.0.3\n      Built pyyaml==6.0.3\nInstalled 1 package in 0.99ms\n"
+  },
+  {
+    "label": "warm-offline",
+    "command": [
+      "uv",
+      "run",
+      "--script",
+      "--offline",
+      "/private/tmp/dsdd-visual-f0/baseline/scripts/workflow.py",
+      "--help"
+    ],
+    "seconds": 0.1286182920448482,
+    "exit": 0,
+    "stdout": "usage: workflow.py [-h] [--root ROOT] [--state-dir STATE_DIR] [--json]\n                   {setup,specs,propose,review,plan,implement,finding,integrate,deliver,status,validate,resume} ...\n\nCommand-line entry point for the standalone harness.\n\npositional arguments:\n  {setup,specs,propose,review,plan,implement,finding,integrate,deliver,status,validate,resume}\n    setup               audit or register a product\n    specs               inventory or verify an existing behavior module\n    propose             draft and freeze a proposal\n    review              revise a frozen proposal\n\noptions:\n  -h, --help            show this help message and exit\n  --root ROOT           directory containing product.yaml\n  --state-dir STATE_DIR\n                        local operation state directory\n  --json                structured output\n",
+    "stderr": ""
+  },
+  {
+    "label": "warm-offline",
+    "command": [
+      "uv",
+      "run",
+      "--script",
+      "--offline",
+      "/private/tmp/dsdd-visual-f0/baseline/scripts/workflow.py",
+      "--help"
+    ],
+    "seconds": 0.12984266690909863,
+    "exit": 0,
+    "stdout": "usage: workflow.py [-h] [--root ROOT] [--state-dir STATE_DIR] [--json]\n                   {setup,specs,propose,review,plan,implement,finding,integrate,deliver,status,validate,resume} ...\n\nCommand-line entry point for the standalone harness.\n\npositional arguments:\n  {setup,specs,propose,review,plan,implement,finding,integrate,deliver,status,validate,resume}\n    setup               audit or register a product\n    specs               inventory or verify an existing behavior module\n    propose             draft and freeze a proposal\n    review              revise a frozen proposal\n\noptions:\n  -h, --help            show this help message and exit\n  --root ROOT           directory containing product.yaml\n  --state-dir STATE_DIR\n                        local operation state directory\n  --json                structured output\n",
+    "stderr": ""
+  },
+  {
+    "label": "warm-offline",
+    "command": [
+      "uv",
+      "run",
+      "--script",
+      "--offline",
+      "/private/tmp/dsdd-visual-f0/baseline/scripts/workflow.py",
+      "--help"
+    ],
+    "seconds": 0.134249874856323,
+    "exit": 0,
+    "stdout": "usage: workflow.py [-h] [--root ROOT] [--state-dir STATE_DIR] [--json]\n                   {setup,specs,propose,review,plan,implement,finding,integrate,deliver,status,validate,resume} ...\n\nCommand-line entry point for the standalone harness.\n\npositional arguments:\n  {setup,specs,propose,review,plan,implement,finding,integrate,deliver,status,validate,resume}\n    setup               audit or register a product\n    specs               inventory or verify an existing behavior module\n    propose             draft and freeze a proposal\n    review              revise a frozen proposal\n\noptions:\n  -h, --help            show this help message and exit\n  --root ROOT           directory containing product.yaml\n  --state-dir STATE_DIR\n                        local operation state directory\n  --json                structured output\n",
+    "stderr": ""
+  },
+  {
+    "label": "warm-offline",
+    "command": [
+      "uv",
+      "run",
+      "--script",
+      "--offline",
+      "/private/tmp/dsdd-visual-f0/baseline/scripts/workflow.py",
+      "--help"
+    ],
+    "seconds": 0.1269236661028117,
+    "exit": 0,
+    "stdout": "usage: workflow.py [-h] [--root ROOT] [--state-dir STATE_DIR] [--json]\n                   {setup,specs,propose,review,plan,implement,finding,integrate,deliver,status,validate,resume} ...\n\nCommand-line entry point for the standalone harness.\n\npositional arguments:\n  {setup,specs,propose,review,plan,implement,finding,integrate,deliver,status,validate,resume}\n    setup               audit or register a product\n    specs               inventory or verify an existing behavior module\n    propose             draft and freeze a proposal\n    review              revise a frozen proposal\n\noptions:\n  -h, --help            show this help message and exit\n  --root ROOT           directory containing product.yaml\n  --state-dir STATE_DIR\n                        local operation state directory\n  --json                structured output\n",
+    "stderr": ""
+  },
+  {
+    "label": "warm-offline",
+    "command": [
+      "uv",
+      "run",
+      "--script",
+      "--offline",
+      "/private/tmp/dsdd-visual-f0/baseline/scripts/workflow.py",
+      "--help"
+    ],
+    "seconds": 0.12624366697855294,
+    "exit": 0,
+    "stdout": "usage: workflow.py [-h] [--root ROOT] [--state-dir STATE_DIR] [--json]\n                   {setup,specs,propose,review,plan,implement,finding,integrate,deliver,status,validate,resume} ...\n\nCommand-line entry point for the standalone harness.\n\npositional arguments:\n  {setup,specs,propose,review,plan,implement,finding,integrate,deliver,status,validate,resume}\n    setup               audit or register a product\n    specs               inventory or verify an existing behavior module\n    propose             draft and freeze a proposal\n    review              revise a frozen proposal\n\noptions:\n  -h, --help            show this help message and exit\n  --root ROOT           directory containing product.yaml\n  --state-dir STATE_DIR\n                        local operation state directory\n  --json                structured output\n",
+    "stderr": ""
+  },
+  {
+    "label": "warm-online",
+    "command": [
+      "uv",
+      "run",
+      "--script",
+      "/private/tmp/dsdd-visual-f0/baseline/scripts/workflow.py",
+      "--help"
+    ],
+    "seconds": 0.13021045899949968,
+    "exit": 0,
+    "stdout": "usage: workflow.py [-h] [--root ROOT] [--state-dir STATE_DIR] [--json]\n                   {setup,specs,propose,review,plan,implement,finding,integrate,deliver,status,validate,resume} ...\n\nCommand-line entry point for the standalone harness.\n\npositional arguments:\n  {setup,specs,propose,review,plan,implement,finding,integrate,deliver,status,validate,resume}\n    setup               audit or register a product\n    specs               inventory or verify an existing behavior module\n    propose             draft and freeze a proposal\n    review              revise a frozen proposal\n\noptions:\n  -h, --help            show this help message and exit\n  --root ROOT           directory containing product.yaml\n  --state-dir STATE_DIR\n                        local operation state directory\n  --json                structured output\n",
+    "stderr": ""
+  },
+  {
+    "label": "warm-online",
+    "command": [
+      "uv",
+      "run",
+      "--script",
+      "/private/tmp/dsdd-visual-f0/baseline/scripts/workflow.py",
+      "--help"
+    ],
+    "seconds": 0.12864716700278223,
+    "exit": 0,
+    "stdout": "usage: workflow.py [-h] [--root ROOT] [--state-dir STATE_DIR] [--json]\n                   {setup,specs,propose,review,plan,implement,finding,integrate,deliver,status,validate,resume} ...\n\nCommand-line entry point for the standalone harness.\n\npositional arguments:\n  {setup,specs,propose,review,plan,implement,finding,integrate,deliver,status,validate,resume}\n    setup               audit or register a product\n    specs               inventory or verify an existing behavior module\n    propose             draft and freeze a proposal\n    review              revise a frozen proposal\n\noptions:\n  -h, --help            show this help message and exit\n  --root ROOT           directory containing product.yaml\n  --state-dir STATE_DIR\n                        local operation state directory\n  --json                structured output\n",
+    "stderr": ""
+  },
+  {
+    "label": "warm-online",
+    "command": [
+      "uv",
+      "run",
+      "--script",
+      "/private/tmp/dsdd-visual-f0/baseline/scripts/workflow.py",
+      "--help"
+    ],
+    "seconds": 0.1295960838906467,
+    "exit": 0,
+    "stdout": "usage: workflow.py [-h] [--root ROOT] [--state-dir STATE_DIR] [--json]\n                   {setup,specs,propose,review,plan,implement,finding,integrate,deliver,status,validate,resume} ...\n\nCommand-line entry point for the standalone harness.\n\npositional arguments:\n  {setup,specs,propose,review,plan,implement,finding,integrate,deliver,status,validate,resume}\n    setup               audit or register a product\n    specs               inventory or verify an existing behavior module\n    propose             draft and freeze a proposal\n    review              revise a frozen proposal\n\noptions:\n  -h, --help            show this help message and exit\n  --root ROOT           directory containing product.yaml\n  --state-dir STATE_DIR\n                        local operation state directory\n  --json                structured output\n",
+    "stderr": ""
+  },
+  {
+    "label": "warm-online",
+    "command": [
+      "uv",
+      "run",
+      "--script",
+      "/private/tmp/dsdd-visual-f0/baseline/scripts/workflow.py",
+      "--help"
+    ],
+    "seconds": 0.12528358399868011,
+    "exit": 0,
+    "stdout": "usage: workflow.py [-h] [--root ROOT] [--state-dir STATE_DIR] [--json]\n                   {setup,specs,propose,review,plan,implement,finding,integrate,deliver,status,validate,resume} ...\n\nCommand-line entry point for the standalone harness.\n\npositional arguments:\n  {setup,specs,propose,review,plan,implement,finding,integrate,deliver,status,validate,resume}\n    setup               audit or register a product\n    specs               inventory or verify an existing behavior module\n    propose             draft and freeze a proposal\n    review              revise a frozen proposal\n\noptions:\n  -h, --help            show this help message and exit\n  --root ROOT           directory containing product.yaml\n  --state-dir STATE_DIR\n                        local operation state directory\n  --json                structured output\n",
+    "stderr": ""
+  },
+  {
+    "label": "warm-online",
+    "command": [
+      "uv",
+      "run",
+      "--script",
+      "/private/tmp/dsdd-visual-f0/baseline/scripts/workflow.py",
+      "--help"
+    ],
+    "seconds": 0.12663379195146263,
+    "exit": 0,
+    "stdout": "usage: workflow.py [-h] [--root ROOT] [--state-dir STATE_DIR] [--json]\n                   {setup,specs,propose,review,plan,implement,finding,integrate,deliver,status,validate,resume} ...\n\nCommand-line entry point for the standalone harness.\n\npositional arguments:\n  {setup,specs,propose,review,plan,implement,finding,integrate,deliver,status,validate,resume}\n    setup               audit or register a product\n    specs               inventory or verify an existing behavior module\n    propose             draft and freeze a proposal\n    review              revise a frozen proposal\n\noptions:\n  -h, --help            show this help message and exit\n  --root ROOT           directory containing product.yaml\n  --state-dir STATE_DIR\n                        local operation state directory\n  --json                structured output\n",
+    "stderr": ""
+  }
+]

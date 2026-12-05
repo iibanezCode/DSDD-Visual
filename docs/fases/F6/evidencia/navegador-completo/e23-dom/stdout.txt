@@ -1,0 +1,4 @@
+[e23-dom] repetición 1/3
+[e23-dom] repetición 2/3
+[e23-dom] repetición 3/3
+PASA: e23-dom, 3 repetición(es), 13 comprobaciones

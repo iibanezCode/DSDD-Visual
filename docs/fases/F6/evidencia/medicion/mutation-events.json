@@ -1,0 +1,826 @@
+{
+  "original": "6cebad049f600003b6d52ebb4e219abd88007939",
+  "alternate": "1a912179283668f8e0c54ec6dec21229d5458e95",
+  "intentionally_mutated": "/private/tmp/dsdd-visual-f6/e19-C/server",
+  "command": [
+    "/private/tmp/dsdd-visual-f4/clean-venv/bin/python",
+    "-I",
+    "scripts/measure_cycle.py",
+    "--session",
+    "mutation",
+    "--fixture",
+    "/private/tmp/dsdd-visual-f6/e19-C",
+    "--dsdd",
+    "/private/tmp/dsdd-visual-f6/dsdd-pin",
+    "--binary",
+    "/private/tmp/dsdd-visual-f6/bin/dsdd-visual",
+    "--cycles",
+    "15",
+    "--scale-only",
+    "--allow-fixture-changes",
+    "--out",
+    "docs/fases/F6/evidencia/medicion"
+  ],
+  "exit": 0,
+  "restored": true,
+  "events": [
+    {
+      "at": 1796482241.898655,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482242.3210702,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482242.742847,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482243.1641119,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482243.585305,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482244.0060742,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482244.421362,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482244.842299,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482245.263684,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482245.684961,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482246.1392992,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482246.5962749,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482247.052911,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482247.467992,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482247.88901,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482248.302898,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482248.721535,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482249.143668,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482249.604949,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482250.0629041,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482250.4838169,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482250.906285,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482251.3279638,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482251.7509062,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482252.1673841,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482252.589356,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482253.013141,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482253.456445,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482253.878405,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482254.298433,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482254.71974,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482255.1363,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482255.559838,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482255.9811141,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482256.399947,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482256.8211799,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482257.268597,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482257.710311,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482258.168324,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482258.590712,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482259.013103,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482259.431958,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482259.853073,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482260.2692459,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482260.691349,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482261.1122618,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482261.534081,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482261.9590132,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482262.381144,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482262.799901,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482263.212843,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482263.6682482,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482264.114784,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482264.5711842,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482264.992342,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482265.405348,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482265.823584,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482266.2446442,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482266.672603,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482267.104259,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482267.5592058,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482267.972241,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482268.393718,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482268.8159301,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482269.235986,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482269.656853,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482270.071081,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482270.494377,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482270.915425,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482271.371049,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482271.8179011,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482272.275041,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482272.687265,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482273.108657,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482273.529734,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482273.951503,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482274.4092622,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482274.8531342,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482275.275126,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482275.695519,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482276.117619,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482276.539008,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482276.955611,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482277.37221,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482277.8041759,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482278.2276568,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482278.6779,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482279.09059,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482279.511699,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482279.926733,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482280.350056,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482280.7945821,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482281.251182,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482281.707957,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482282.124641,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482282.5461261,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482282.965308,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482283.38637,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482283.84351,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482284.299221,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482284.756376,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482285.177423,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482285.598714,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482286.021622,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482286.440243,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482286.8956811,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482287.3533618,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482287.811778,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482288.226122,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482288.6459131,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482289.066533,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482289.4817631,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482289.9428039,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482290.398991,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482290.847984,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482291.263811,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482291.684889,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482292.10207,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482292.517289,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482292.9318242,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482293.348317,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482293.769192,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482294.190128,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482294.648532,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482295.103657,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482295.534858,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482295.95169,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482296.3740401,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482296.795033,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482297.214886,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482297.6743062,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482298.1059709,
+      "target": "6cebad049f600003b6d52ebb4e219abd88007939",
+      "exit": 0,
+      "error": ""
+    },
+    {
+      "at": 1796482298.558259,
+      "target": "1a912179283668f8e0c54ec6dec21229d5458e95",
+      "exit": 0,
+      "error": ""
+    }
+  ]
+}

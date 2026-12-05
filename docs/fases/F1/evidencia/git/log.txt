@@ -1,0 +1,5 @@
+4bce55166cc33ab17bde01a1472682f35eaacb7b Igor Ibañez <iibanez@baturamobile.com> fix: detectar planes vacíos en snapshot
+bb7ee9222e2b2df690e5221a96eacbb59ddcf2ce Igor Ibañez <iibanez@baturamobile.com> fix: aislar registros de snapshot inválidos
+85a14b7066c13b31000f3fffa686ff9e5fc9878c Igor Ibañez <iibanez@baturamobile.com> test: cubrir snapshot con fixtures reales
+ef486b591bc626a28ae3cd13eae879157c3de433 Igor Ibañez <iibanez@baturamobile.com> test: rechazar identidades de tipo inválido
+0cea9515e034b1fc742937171fe3bc3c23fe66f9 Igor Ibañez <iibanez@baturamobile.com> feat: añadir contrato y núcleo de snapshot

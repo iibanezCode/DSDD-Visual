@@ -1,0 +1,10 @@
+main_head: IGUAL
+main_status: IGUAL
+other_status: IGUAL
+other_files: IGUAL
+branches: IGUAL
+worktrees: IGUAL
+state: IGUAL
+cache: IGUAL
+suite_resources_count: 469 -> 574
+La worktree detached /private/tmp/dsdd-visual-f0/baseline-linked está vinculada solo al clon desechable y permanece en scratch para la auditoría; no añade ninguna entrada al repositorio principal. Los fixtures y snapshots de trabajo usados por S6 son propios del scratch, y los snapshots temporales se retiraron al finalizar los ensayos. El incremento de 105 recursos compartidos se conserva. No se han abierto pestañas nuevas de Orca durante la continuación.

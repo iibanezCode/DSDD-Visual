@@ -1,0 +1,18 @@
+{
+  "matches": {
+    "main_head": true,
+    "main_status": true,
+    "other_status": true,
+    "other_files": true,
+    "branches": true,
+    "worktrees": true,
+    "state": true,
+    "cache": true,
+    "existing_docs_fixtures_and_state_content": true,
+    "main_untracked_vs_f3_after": true
+  },
+  "mismatches": [],
+  "main_untracked_reference": "F3 final, inmediatamente antes de F4; no se capturó hash nuevo en S0 de F4",
+  "resources_before": 955,
+  "resources_after": 955
+}

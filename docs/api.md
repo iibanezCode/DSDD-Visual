@@ -1,0 +1,9 @@
+# API local de DSDD Visual
+
+El servicio escucha únicamente en `127.0.0.1`. Solo se aceptan `GET /`, `GET /static/app.css`, `GET /static/model.js`, `GET /static/render.js`, `GET /static/status.js`, `GET /static/favicon.svg`, `GET /api/snapshot` y `GET /api/refresh`; los demás métodos reciben 405 y las demás rutas 404. El `Host` debe ser `127.0.0.1:<puerto>` o `localhost:<puerto>`. Si hay `Origin`, debe ser `http://` seguido de uno de esos hosts. Sin `Origin` se acepta una petición cuando `Sec-Fetch-Site` falta o es `same-origin` o `none`; `same-site` y `cross-site` se rechazan. No se emiten cabeceras CORS.
+
+`GET /api/snapshot` devuelve un objeto con `generation`, `published_at`, `status`, `view` y `report`. `status` incluye `overall`, `last_complete_at`, `last_cycle`, `cycle_running`, `slow`, `interval_s`, `backoff_s`, `possibly_inconsistent` y `notices`. `view` contiene producto, harness, componentes, proposals, tasks, findings, operations y opening, además de `consistency`, `read_at`, `generated_at` y `last_complete_at`. Cada unidad lleva `read_at` y `stale`; una etapa anterior conservada lleva `stage_stale` y `stage_read_at`.
+
+En tasks, `blockers_known`, `action_known`, `phases_known` y `operations_known` distinguen lo desconocido de lo vacío. Si hay fases, `ready_known` es falso y `ready` es `null` cuando el productor no lo proporciona; `blocked_by_unknown` distingue `null` de `{}`. El visor no deduce fases listas. Las operaciones llevan `age_s_at_read`; una presentación puede añadir el tiempo transcurrido desde `read_at`, sin umbral de obsolescencia.
+
+`GET /api/refresh` responde `accepted: true`, o `accepted: false` con razón `running` o `too-soon`. Ningún ciclo se solapa. Un fallo conserva la vista anterior; `overall: failed` describe el último ciclo. `possibly_inconsistent` indica que el productor observó un cambio entre sus dos huellas; `stable` no garantiza atomicidad ni detecta ABA.

@@ -1,0 +1,293 @@
+{
+  "C1-replay-integration": {
+    "file": "DSDD-Visual/docs/fases/F0/evidencia/s6/resultados-c1-real.jsonl",
+    "n": 53,
+    "total_calls": 53,
+    "counts": {
+      "identico-despues": 33,
+      "identico-antes": 20
+    },
+    "rates": {
+      "identico-despues": 0.6226415094339622,
+      "identico-antes": 0.37735849056603776
+    },
+    "distinct_errors": [],
+    "mixed_barriers": []
+  },
+  "C1-synthetic-ref": {
+    "file": "DSDD-Visual/docs/fases/F0/evidencia/s6/resultados-c1.jsonl",
+    "n": 166,
+    "total_calls": 166,
+    "counts": {
+      "identico-antes": 166
+    },
+    "rates": {
+      "identico-antes": 1.0
+    },
+    "distinct_errors": [],
+    "mixed_barriers": []
+  },
+  "c2": {
+    "file": "DSDD-Visual/docs/fases/F0/evidencia/s6/resultados-c2.jsonl",
+    "n": 166,
+    "total_calls": 166,
+    "counts": {
+      "identico-despues": 29,
+      "identico-antes": 137
+    },
+    "rates": {
+      "identico-despues": 0.1746987951807229,
+      "identico-antes": 0.8253012048192772
+    },
+    "distinct_errors": [],
+    "mixed_barriers": []
+  },
+  "c3": {
+    "file": "DSDD-Visual/docs/fases/F0/evidencia/s6/resultados-c3.jsonl",
+    "n": 179,
+    "total_calls": 179,
+    "counts": {
+      "identico-despues": 29,
+      "identico-antes": 150
+    },
+    "rates": {
+      "identico-despues": 0.16201117318435754,
+      "identico-antes": 0.8379888268156425
+    },
+    "distinct_errors": [],
+    "mixed_barriers": []
+  },
+  "C4-create-synthetic": {
+    "file": "DSDD-Visual/docs/fases/F0/evidencia/s6/resultados-c4.jsonl",
+    "n": 166,
+    "total_calls": 166,
+    "counts": {
+      "identico-despues": 140,
+      "identico-antes": 26
+    },
+    "rates": {
+      "identico-despues": 0.8433734939759037,
+      "identico-antes": 0.1566265060240964
+    },
+    "distinct_errors": [],
+    "mixed_barriers": []
+  },
+  "C4-create": {
+    "file": "DSDD-Visual/docs/fases/F0/evidencia/s6/resultados-c4-variants.jsonl",
+    "n": 42,
+    "total_calls": 166,
+    "counts": {
+      "identico-despues": 35,
+      "identico-antes": 7
+    },
+    "rates": {
+      "identico-despues": 0.8333333333333334,
+      "identico-antes": 0.16666666666666666
+    },
+    "distinct_errors": [],
+    "mixed_barriers": []
+  },
+  "C4-replace": {
+    "file": "DSDD-Visual/docs/fases/F0/evidencia/s6/resultados-c4-variants.jsonl",
+    "n": 42,
+    "total_calls": 166,
+    "counts": {
+      "identico-despues": 35,
+      "identico-antes": 7
+    },
+    "rates": {
+      "identico-despues": 0.8333333333333334,
+      "identico-antes": 0.16666666666666666
+    },
+    "distinct_errors": [],
+    "mixed_barriers": []
+  },
+  "C4-truncate": {
+    "file": "DSDD-Visual/docs/fases/F0/evidencia/s6/resultados-c4-variants.jsonl",
+    "n": 41,
+    "total_calls": 166,
+    "counts": {
+      "error": 35,
+      "identico-antes": 6
+    },
+    "rates": {
+      "error": 0.8536585365853658,
+      "identico-antes": 0.14634146341463414
+    },
+    "distinct_errors": [
+      "{\"error\": \"Invalid local state at /private/tmp/dsdd-visual-f0/s6-c4-variants/state/operations/ffffffffffffffff.json: Expecting value: line 1 column 7 (char 6)\", \"exit_code\": 2}"
+    ],
+    "mixed_barriers": []
+  },
+  "C4-delete": {
+    "file": "DSDD-Visual/docs/fases/F0/evidencia/s6/resultados-c4-variants.jsonl",
+    "n": 41,
+    "total_calls": 166,
+    "counts": {
+      "identico-despues": 35,
+      "identico-antes": 6
+    },
+    "rates": {
+      "identico-despues": 0.8536585365853658,
+      "identico-antes": 0.14634146341463414
+    },
+    "distinct_errors": [],
+    "mixed_barriers": []
+  },
+  "c5": {
+    "file": "DSDD-Visual/docs/fases/F0/evidencia/s6/resultados-c5.jsonl",
+    "n": 179,
+    "total_calls": 179,
+    "counts": {
+      "identico-despues": 29,
+      "mixto": 125,
+      "identico-antes": 25
+    },
+    "rates": {
+      "identico-despues": 0.16201117318435754,
+      "mixto": 0.6983240223463687,
+      "identico-antes": 0.13966480446927373
+    },
+    "distinct_errors": [],
+    "mixed_barriers": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154
+    ]
+  },
+  "C6-synthetic-operation": {
+    "file": "DSDD-Visual/docs/fases/F0/evidencia/s6/resultados-c6.jsonl",
+    "n": 50,
+    "total_calls": null,
+    "counts": {
+      "identico-despues": 50
+    },
+    "rates": {
+      "identico-despues": 1.0
+    },
+    "distinct_errors": [],
+    "mixed_barriers": []
+  }
+}

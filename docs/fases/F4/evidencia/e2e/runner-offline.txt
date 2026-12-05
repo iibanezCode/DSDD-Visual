@@ -1,0 +1,21 @@
+{
+  "code": null,
+  "exit": 0,
+  "stderr": "Installed 1 package in 2ms\n",
+  "tasks": 4,
+  "consistency": {
+    "checked": true,
+    "stable": true,
+    "attempts": 1,
+    "attempt_ms": [
+      245
+    ],
+    "changed": []
+  },
+  "harness": {
+    "version": "0.1.0",
+    "local_changes": false,
+    "commit": "d598d18aa522a1152371d7b8d2ac8b72c1ed3383",
+    "dirty_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

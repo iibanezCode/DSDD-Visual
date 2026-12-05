@@ -1,0 +1,8 @@
+Resolved 1 package in 10ms
+   Building dsdd-visual @ file:///Users/igoribanez/Documents/Personal/DSDD-Visual
+      Built dsdd-visual @ file:///Users/igoribanez/Documents/Personal/DSDD-Visual
+Prepared 1 package in 533ms
+Installed 1 package in 1ms
+ + dsdd-visual==0.1.0 (from file:///Users/igoribanez/Documents/Personal/DSDD-Visual)
+Installed 1 executable: dsdd-visual
+warning: `/private/tmp/dsdd-visual-f4/bin` is not on your PATH. To use installed tools, run `export PATH="/private/tmp/dsdd-visual-f4/bin:$PATH"` or `uv tool update-shell`.

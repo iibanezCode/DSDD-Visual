@@ -1,0 +1,31 @@
+{
+  "requested_workers": 6,
+  "priority": "nice 19",
+  "command": [
+    "/private/tmp/dsdd-visual-f4/clean-venv/bin/python",
+    "-I",
+    "scripts/measure_cycle.py",
+    "--session",
+    "contention",
+    "--fixture",
+    "/private/tmp/dsdd-visual-f6/e19-A",
+    "--dsdd",
+    "/private/tmp/dsdd-visual-f6/dsdd-pin",
+    "--binary",
+    "/private/tmp/dsdd-visual-f6/bin/dsdd-visual",
+    "--cycles",
+    "15",
+    "--out",
+    "docs/fases/F6/evidencia/medicion"
+  ],
+  "exit": 0,
+  "all_reaped": true,
+  "worker_exits": [
+    -15,
+    -15,
+    -15,
+    -15,
+    -15,
+    -15
+  ]
+}

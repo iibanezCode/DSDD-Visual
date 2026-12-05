@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/Users/igoribanez/Documents/Personal/DSDD-Visual/scripts/probe_timeout_f6.py", line 26, in <module>
+    else:raise RuntimeError('No terminó en el plazo del observador')
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: No terminó en el plazo del observador

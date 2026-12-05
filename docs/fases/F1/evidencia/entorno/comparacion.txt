@@ -1,0 +1,19 @@
+{
+  "matches": {
+    "main_head": true,
+    "main_status": true,
+    "other_status": true,
+    "other_files": true,
+    "state": true,
+    "cache": true,
+    "old_branches_preserved": true,
+    "old_worktrees_preserved": true,
+    "new_worktree_present": true
+  },
+  "branches_added": [
+    "+ visual-snapshot     4bce551 (/Users/igoribanez/orca/workspaces/DSDD/visual-snapshot) fix: detectar planes vacíos en snapshot"
+  ],
+  "suite_resources_before": 617,
+  "suite_resources_after": 815,
+  "suite_resources_growth": 198
+}

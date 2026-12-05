@@ -1,0 +1,19 @@
+{
+  "checkout": "/private/tmp/dsdd-visual-f0/baseline-linked",
+  "head": "8b2a58b5ae3cf92352866833d7c455b54770070e",
+  "before": "",
+  "runs": [
+    {
+      "run": 1,
+      "exit": 0,
+      "wall_seconds": 541.6083539170213
+    },
+    {
+      "run": 2,
+      "exit": 0,
+      "wall_seconds": 486.11546937492676
+    }
+  ],
+  "import": "/private/tmp/dsdd-visual-f0/baseline-linked/src/dsdd/__init__.py",
+  "after": ""
+}

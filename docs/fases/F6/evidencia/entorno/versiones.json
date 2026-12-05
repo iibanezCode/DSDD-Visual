@@ -1,0 +1,44 @@
+{
+  "sw_vers": {
+    "exit": 0,
+    "stdout": "ProductName:\t\tmacOS\nProductVersion:\t\t27.0.1\nBuildVersion:\t\t26A434\n",
+    "stderr": ""
+  },
+  "sysctl -n machdep.cpu.brand_string hw.ncpu hw.memsize": {
+    "exit": 1,
+    "stdout": "",
+    "stderr": "sysctl: sysctl fmt -1 1024 1: Operation not permitted\n"
+  },
+  "python3 --version": {
+    "exit": 0,
+    "stdout": "Python 3.15.2\n",
+    "stderr": ""
+  },
+  "uv --version": {
+    "exit": 0,
+    "stdout": "uv 0.13.8 (Homebrew 2026-11-12 aarch64-apple-darwin)\n",
+    "stderr": ""
+  },
+  "node --version": {
+    "exit": 0,
+    "stdout": "v22.23.5\n",
+    "stderr": ""
+  },
+  "git --version": {
+    "exit": 0,
+    "stdout": "git version 2.50.1 (Apple Git-155)\n",
+    "stderr": ""
+  },
+  "pmset -g batt": {
+    "exit": 0,
+    "stdout": "Now drawing from 'AC Power'\n -InternalBattery-0 (id=7536739)\t90%; AC attached; not charging present: true\n",
+    "stderr": ""
+  },
+  "uptime": {
+    "exit": 0,
+    "stdout": "15:05  3 users, load averages: 2.61 2.36 2.32\n",
+    "stderr": ""
+  },
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "time": 1796479523.412311
+}

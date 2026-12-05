@@ -1,0 +1,94 @@
+{
+  "checks": {
+    "expected_counts": true,
+    "expected_states": true,
+    "finding_count": true,
+    "draft_proposals": true,
+    "operation_role": true,
+    "extra_refs": true
+  },
+  "summary": {
+    "states": {
+      "planning": 2,
+      "pending": 4
+    },
+    "proposals": 1,
+    "tasks": 6,
+    "findings": [],
+    "sprints": {
+      "alpha": [
+        {
+          "id": "implicit",
+          "implicit": true,
+          "tasks": [
+            {
+              "task": "T01",
+              "repo": "server",
+              "state": "planning",
+              "commit": "1a912179283668f8e0c54ec6dec21229d5458e95"
+            },
+            {
+              "task": "T02",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T03",
+              "repo": "server",
+              "state": "planning",
+              "commit": "1a912179283668f8e0c54ec6dec21229d5458e95"
+            },
+            {
+              "task": "T04",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T05",
+              "repo": "server",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T06",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            }
+          ],
+          "ready_to_test": false,
+          "commits": {}
+        }
+      ]
+    },
+    "operations": [
+      {
+        "id": "e6d4d69152434895",
+        "command": "plan",
+        "state": "waiting-role",
+        "blocker": "Awaiting plan-verifier for request 816c8cf067cfac55c71e5d38",
+        "pending": null,
+        "action": {
+          "id": "resume/e6d4d69152434895",
+          "command": "workflow.py resume e6d4d69152434895",
+          "reason": "Continue a saved operation"
+        }
+      },
+      {
+        "id": "1632a42b4e6144d2",
+        "command": "plan",
+        "state": "waiting-role",
+        "blocker": "Awaiting plan-verifier for request eb3ecd7e0291b8985f08e315",
+        "pending": null,
+        "action": {
+          "id": "resume/1632a42b4e6144d2",
+          "command": "workflow.py resume 1632a42b4e6144d2",
+          "reason": "Continue a saved operation"
+        }
+      }
+    ],
+    "blocked_pending": 0
+  }
+}

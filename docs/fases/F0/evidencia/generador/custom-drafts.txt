@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "/Users/igoribanez/Documents/Personal/DSDD-Visual/fixtures/build_fixture.py", line 170, in <module>
+    try: build()
+         ~~~~~^^
+  File "/Users/igoribanez/Documents/Personal/DSDD-Visual/fixtures/build_fixture.py", line 115, in build
+    cli('propose',ref,'--file',input_file(ref+'-agreement.yaml',agreement),'--delta',input_file(ref+'-delta.md',spec.replace('CORE',module).replace('API: Automated · Device: Manual','API: Automated')))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/igoribanez/Documents/Personal/DSDD-Visual/fixtures/build_fixture.py", line 56, in cli
+    if code!=expected: raise RuntimeError(f'{original}: exit {code}, expected {expected}: {raw}')
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: ['propose', 'draft-1', '--file', '/private/tmp/dsdd-visual-f0/custom-drafts/draft-1-agreement.yaml', '--delta', '/private/tmp/dsdd-visual-f0/custom-drafts/draft-1-delta.md']: exit 2, expected 0: {
+  "state": "blocked",
+  "error": "Invalid delta filename draft-1-delta.md",
+  "operation": "fda7f00d33fa42cc",
+  "pending": null,
+  "exit_code": 2
+}
+

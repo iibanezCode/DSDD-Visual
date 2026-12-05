@@ -1,0 +1,14 @@
+--- /private/tmp/dsdd-visual-f5/build.py	2026-12-05 14:51:06
++++ fixtures/build_fixture_f6.py	2026-12-05 15:05:44
+@@ -4,7 +4,10 @@
+ from pathlib import Path
+ 
+ p=argparse.ArgumentParser(); p.add_argument('--dsdd',required=True); p.add_argument('--out',required=True); p.add_argument('--preset',choices=['small','e19','delivery','barrier','custom'],required=True); p.add_argument('--exercise-client',action='store_true',help='Implement and verify T02 in client (small preset)'); p.add_argument('--proposals',type=int,default=1); p.add_argument('--tasks-per-proposal',type=int,default=4); p.add_argument('--dependency-stride',type=int,default=0); p.add_argument('--depends',action='append',default=[],metavar='PROPOSAL:TASK:DEPENDENCY'); p.add_argument('--explicit-sprints',type=int,default=0); p.add_argument('--planned-per-proposal',type=int,default=0); p.add_argument('--task-state',action='append',default=[],metavar='PROPOSAL:TASK:STATE'); p.add_argument('--finding',action='append',default=[],metavar='PROPOSAL:TASK[:PHASE]'); p.add_argument('--close-findings',action='store_true'); p.add_argument('--extra-refs',type=int,default=0); p.add_argument('--operation',action='append',choices=['role','question','blocked','interrupted'],default=[]); p.add_argument('--draft-proposals',type=int,default=0)
+-a=p.parse_args(); roots=[Path('/private/tmp/dsdd-visual-f5').resolve(),Path('/private/tmp/dsdd-visual-f5').resolve()]; out=Path(a.out).resolve(); checkout=Path(a.dsdd).resolve()
++p.add_argument('--scratch-root',default='/private/tmp/dsdd-visual-f6',help='Disposable root inside the F6 scratch directory')
++a=p.parse_args(); allowed=Path('/private/tmp/dsdd-visual-f6').resolve(); scratch=Path(a.scratch_root).resolve()
++if scratch!=allowed and allowed not in scratch.parents: p.error('scratch root must be inside the F6 scratch directory')
++roots=[scratch]; out=Path(a.out).resolve(); checkout=Path(a.dsdd).resolve()
+ if not any(root in out.parents for root in roots) or out.exists(): p.error('output must be a new directory below an F0 scratch directory')
+ if not (checkout/'src/dsdd/cli.py').is_file(): p.error('invalid DSDD checkout')
+ if a.exercise_client and a.preset!='small': p.error('--exercise-client requires small preset')

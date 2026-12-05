@@ -1,0 +1,25 @@
+{
+  "commit": "38823f6bda615ec8c5628fc6f9bf79bb6c0efc07",
+  "exit": 0,
+  "tests": 188,
+  "seconds": 455.971,
+  "baseline_ids": 175,
+  "final_ids": 188,
+  "missing_ids": [],
+  "new_ids": [
+    "test_ambiguous_findings_do_not_hide_other_proposal (test_snapshot_f2.DerivedSnapshotTests.test_ambiguous_findings_do_not_hide_other_proposal)",
+    "test_draft_mutations (test_snapshot_f2.SystematicMutationTests.test_draft_mutations)",
+    "test_drafts_skip_frozen_and_report_one_bad_record (test_snapshot_f2.DerivedSnapshotTests.test_drafts_skip_frozen_and_report_one_bad_record)",
+    "test_f1_v1_02_regressions_have_field_paths (test_snapshot_f2.DerivedSnapshotTests.test_f1_v1_02_regressions_have_field_paths)",
+    "test_findings_called_once_and_phase_does_not_block_task (test_snapshot_f2.DerivedSnapshotTests.test_findings_called_once_and_phase_does_not_block_task)",
+    "test_findings_mutations (test_snapshot_f2.SystematicMutationTests.test_findings_mutations)",
+    "test_operation_mutations (test_snapshot_f2.SystematicMutationTests.test_operation_mutations)",
+    "test_operations_are_isolated_and_task_association_is_accredited (test_snapshot_f2.DerivedSnapshotTests.test_operations_are_isolated_and_task_association_is_accredited)",
+    "test_plan_mutations (test_snapshot_f2.SystematicMutationTests.test_plan_mutations)",
+    "test_proposal_mutations (test_snapshot_f2.SystematicMutationTests.test_proposal_mutations)",
+    "test_release_mutations (test_snapshot_f2.SystematicMutationTests.test_release_mutations)",
+    "test_sprint_note_uses_plural_for_multiple_cancellations (test_snapshot.SnapshotTests.test_sprint_note_uses_plural_for_multiple_cancellations)",
+    "test_unreadable_findings_leave_phase_blockers_unknown (test_snapshot_f2.DerivedSnapshotTests.test_unreadable_findings_leave_phase_blockers_unknown)"
+  ],
+  "suite": "sola"
+}

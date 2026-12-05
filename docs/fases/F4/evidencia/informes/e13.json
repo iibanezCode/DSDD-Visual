@@ -1,0 +1,12 @@
+{
+  "command": [
+    "/private/tmp/dsdd-visual-f4/bin/dsdd-visual",
+    "--port",
+    "0",
+    "--state-dir",
+    "/private/tmp/dsdd-visual-f4/multiple-state"
+  ],
+  "cwd": "/private/tmp/dsdd-visual-f4",
+  "exit": 3,
+  "stdout": ""
+}

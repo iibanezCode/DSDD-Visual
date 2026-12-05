@@ -1,0 +1,14 @@
+{
+  "preset": "small",
+  "base_sha": "8b2a58b5ae3cf92352866833d7c455b54770070e",
+  "elapsed_seconds": 1.4229021659120917,
+  "expected": {
+    "proposals": 1,
+    "tasks": 4
+  },
+  "integration_shas": {
+    "docs": "c4e83c77b25b3dc36f51afe9cbb64b0b0d97ac97",
+    "server": "1a912179283668f8e0c54ec6dec21229d5458e95",
+    "client": "1a912179283668f8e0c54ec6dec21229d5458e95"
+  }
+}

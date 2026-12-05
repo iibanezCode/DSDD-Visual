@@ -1,0 +1,31 @@
+[
+  {
+    "label": "cold-offline",
+    "command": [
+      "uv",
+      "run",
+      "--script",
+      "--offline",
+      "/private/tmp/dsdd-visual-f0/baseline/scripts/workflow.py",
+      "--help"
+    ],
+    "seconds": 0.11228187498636544,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: No solution found when resolving script dependencies\n  cause: Because pyyaml was not found in the cache and you require pyyaml==6.0.3, we can conclude that your requirements are unsatisfiable.\n\nhint: Packages were unavailable because the network was disabled. When the network is disabled, registry packages may only be read from the cache.\n"
+  },
+  {
+    "label": "cold-online",
+    "command": [
+      "uv",
+      "run",
+      "--script",
+      "/private/tmp/dsdd-visual-f0/baseline/scripts/workflow.py",
+      "--help"
+    ],
+    "seconds": 9.755776375066489,
+    "exit": 2,
+    "stdout": "",
+    "stderr": "error: Request failed after 3 retries in 9.7s\n  cause: Failed to fetch: https://pypi.org/simple/pyyaml/\n  cause: error sending request for url (https://pypi.org/simple/pyyaml/)\n  cause: client error (Connect)\n  cause: dns error\n  cause: error resolving DNS\n  cause: failed to lookup address information: nodename nor servname provided, or not known\n"
+  }
+]

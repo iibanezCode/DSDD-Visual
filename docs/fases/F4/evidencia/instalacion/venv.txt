@@ -1,0 +1,10 @@
+Using CPython 3.15.2 interpreter at: /opt/homebrew/opt/python@3.15/bin/python3.15
+Creating virtual environment at: /private/tmp/dsdd-visual-f4/clean-venv
+Activate with: source /private/tmp/dsdd-visual-f4/clean-venv/bin/activate
+Using Python 3.15.2 environment at: /private/tmp/dsdd-visual-f4/clean-venv
+Resolved 1 package in 9ms
+   Building dsdd-visual @ file:///Users/igoribanez/Documents/Personal/DSDD-Visual
+      Built dsdd-visual @ file:///Users/igoribanez/Documents/Personal/DSDD-Visual
+Prepared 1 package in 440ms
+Installed 1 package in 1ms
+ + dsdd-visual==0.1.0 (from file:///Users/igoribanez/Documents/Personal/DSDD-Visual)

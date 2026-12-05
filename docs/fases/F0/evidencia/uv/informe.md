@@ -1,0 +1,3 @@
+# Arranque de uv
+
+`fixtures/measure_uv.py` registra comandos, tiempos y salidas completas en `resultados.json` y `resultados-network.json`. La primera ejecución en sandbox falló al resolver DNS; se repitió con acceso de red y una caché nueva aislada. En frío y sin red, `uv` falló porque PyYAML 6.0.3 no estaba en caché; el calentamiento con red terminó correctamente en 3,378 s. Cinco ejecuciones calientes offline: mediana 0,129 s, rango 0,126–0,134 s; cinco online: mediana 0,129 s, rango 0,125–0,130 s. Son datos de esta máquina, no garantías de rendimiento. Se comprobará la ausencia de `__pycache__` al cerrar.

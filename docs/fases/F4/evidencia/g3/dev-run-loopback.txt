@@ -1,0 +1,42 @@
+test_null_collection_keeps_old_and_empty_removes (test_contract_merge.ContractMergeTests.test_null_collection_keeps_old_and_empty_removes) ... ok
+test_proposal_error_preserves_its_tasks_only (test_contract_merge.ContractMergeTests.test_proposal_error_preserves_its_tasks_only) ... ok
+test_task_error_preserves_stage_but_not_derivatives (test_contract_merge.ContractMergeTests.test_task_error_preserves_stage_but_not_derivatives) ... ok
+test_unknown_phases_and_product_identity (test_contract_merge.ContractMergeTests.test_unknown_phases_and_product_identity) ... ok
+test_unsupported_version_and_duplicate (test_contract_merge.ContractMergeTests.test_unsupported_version_and_duplicate) ... ok
+test_valid_and_partial_examples (test_contract_merge.ContractMergeTests.test_valid_and_partial_examples) ... ok
+test_failure_retains_view_and_persistent_backoff (test_cycle.CycleTests.test_failure_retains_view_and_persistent_backoff) ... ok
+test_no_overlapping_cycles (test_cycle.CycleTests.test_no_overlapping_cycles) ... ok
+test_large_stdout_terminates (test_runner.RunnerTests.test_large_stdout_terminates) ... ok
+test_timeout_terminates_child_group (test_runner.RunnerTests.test_timeout_terminates_child_group) ... ok
+test_timeouts_and_budget (test_runner.RunnerTests.test_timeouts_and_budget) ... ok
+test_truncated_output_not_accepted (test_runner.RunnerTests.test_truncated_output_not_accepted) ... ok
+test_hosts_origins_and_headers (test_server.ServerTests.test_hosts_origins_and_headers) ... ok
+test_routes_and_methods (test_server.ServerTests.test_routes_and_methods) ... ----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 58939)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 476, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 442, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socket.py", line 738, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
+ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 1.699s
+
+OK

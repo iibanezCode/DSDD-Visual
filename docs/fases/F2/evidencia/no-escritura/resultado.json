@@ -1,0 +1,51 @@
+{
+  "command": [
+    "/Users/igoribanez/Documents/Personal/DSDD/.venv/bin/python",
+    "-m",
+    "dsdd.cli",
+    "--root",
+    "/private/tmp/dsdd-visual-f2/custom-ops/docs",
+    "--state-dir",
+    "/private/tmp/dsdd-visual-f2/custom-ops/state",
+    "--json",
+    "snapshot"
+  ],
+  "exits": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "before_count": 264,
+  "after_count": 264,
+  "changed": [],
+  "counts_before": {
+    "locks": 24,
+    "operations": 14,
+    "drafts": 3
+  },
+  "counts_after": {
+    "locks": 24,
+    "operations": 14,
+    "drafts": 3
+  },
+  "checkout_before": "",
+  "checkout_after": "",
+  "pycache": []
+}

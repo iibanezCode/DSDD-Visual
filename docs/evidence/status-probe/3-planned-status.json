@@ -1,0 +1,111 @@
+{
+  "product": "fixture",
+  "proposal": null,
+  "task": null,
+  "repo": null,
+  "harness": {
+    "recorded": {
+      "version": "0.1.0",
+      "local_changes": true
+    },
+    "executed": {
+      "version": "0.1.0",
+      "local_changes": true
+    },
+    "version_changed": false
+  },
+  "spec_modules": {},
+  "tasks": [
+    {
+      "proposal": "first",
+      "task": "T01",
+      "repo": "server",
+      "state": "planned",
+      "commit": "12c84d46a67a31577ee0bfcdf294174ed62b298f",
+      "blockers": [],
+      "action": {
+        "id": "implement/first/T01/server",
+        "command": "workflow.py implement first T01 server",
+        "reason": "T01 is planned in server"
+      }
+    },
+    {
+      "proposal": "first",
+      "task": "T02",
+      "repo": "client",
+      "state": "pending",
+      "commit": null,
+      "blockers": [],
+      "action": {
+        "id": "plan/first/T02/client",
+        "command": "workflow.py plan first T02 client",
+        "reason": "T02 is pending in client"
+      }
+    },
+    {
+      "proposal": "first",
+      "task": "T03",
+      "repo": "server",
+      "state": "pending",
+      "commit": null,
+      "blockers": [
+        {
+          "message": "T01 must be implemented in server",
+          "actor": "Release owner"
+        }
+      ]
+    }
+  ],
+  "sprints": [
+    {
+      "proposal": "first",
+      "sprints": [
+        {
+          "id": "implicit",
+          "implicit": true,
+          "tasks": [
+            {
+              "task": "T01",
+              "repo": "server",
+              "state": "planned",
+              "commit": "12c84d46a67a31577ee0bfcdf294174ed62b298f"
+            },
+            {
+              "task": "T02",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T03",
+              "repo": "server",
+              "state": "pending",
+              "commit": null
+            }
+          ],
+          "ready_to_test": false,
+          "commits": {}
+        }
+      ]
+    }
+  ],
+  "operations": [],
+  "actions": [
+    {
+      "id": "plan/first/T02/client",
+      "command": "workflow.py plan first T02 client",
+      "reason": "T02 is pending in client"
+    },
+    {
+      "id": "implement/first/T01/server",
+      "command": "workflow.py implement first T01 server",
+      "reason": "T01 is planned in server"
+    }
+  ],
+  "recommended": {
+    "id": "plan/first/T02/client",
+    "command": "workflow.py plan first T02 client",
+    "reason": "T02 is pending in client"
+  },
+  "findings": []
+}

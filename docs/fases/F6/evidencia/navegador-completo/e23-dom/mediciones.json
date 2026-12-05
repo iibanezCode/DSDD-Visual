@@ -1,0 +1,1062 @@
+{
+  "scenario": "e23-dom",
+  "orca": {
+    "executable": "/Applications/Orca.app/Contents/Resources/bin/orca",
+    "runtime": "ready",
+    "version": "1.4.290"
+  },
+  "runs": [
+    {
+      "checks": [
+        {
+          "name": "operations",
+          "expected": 2,
+          "actual": 2,
+          "pass": true
+        },
+        {
+          "name": "card_warnings",
+          "expected": 2,
+          "actual": 2,
+          "pass": true
+        },
+        {
+          "name": "zone_classes_identical",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "warning_classes_identical",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "summary_styles_identical",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "body_styles_identical",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "warning_styles_identical",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "dom_order_is_received_order",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "all_visible",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "opacity_one",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "filter_none",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "no_stale_marker",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "console_errors",
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        }
+      ],
+      "measurements": {
+        "bodyRects": [
+          1,
+          1
+        ],
+        "bodyStyles": [
+          {
+            "color": "rgb(193, 208, 223)",
+            "display": "block",
+            "filter": "none",
+            "fontStyle": "normal",
+            "opacity": "1",
+            "textDecorationLine": "none"
+          },
+          {
+            "color": "rgb(193, 208, 223)",
+            "display": "block",
+            "filter": "none",
+            "fontStyle": "normal",
+            "opacity": "1",
+            "textDecorationLine": "none"
+          }
+        ],
+        "bodyTexts": [
+          "E23 texto de la operacion con cinco horas\np1/T1/server\nE23 texto de la operacion con cinco horas",
+          "E23 texto de la operacion con cinco segundos\np1/T2/server\nE23 texto de la operacion con cinco segundos"
+        ],
+        "classes": [
+          "zone-item",
+          "zone-item"
+        ],
+        "count": 2,
+        "pageText": "\n  Saltar al tablero\n  \n    DESPACIO DE TRABAJODSDD Visual\n    CorrectoActualizar ahora\n  \n  \n    \n      VISTA GENERALActividad del productoÚltima lectura completa: 16:42:43 · hace 0 s\n      E23Harness desconocido\n    \n    Correcto\n    \n    \n    2 tareas · 2 con avisos · bloqueos desconocidos: 0 · estado desconocido: 0 · Pregunta pendiente: 2, Rol pendiente: 0, Operación bloqueada: 0, Interrumpida: 0, En curso: 0 · Sprints listos: 0, no listos: 0, desconocidos: 0\n    Requiere atención · 2Pregunta pendiente · hace 5 h 0 minE23 texto de la operacion con cinco horas\np1/T1/server\nE23 texto de la operacion con cinco horasPregunta pendiente · hace 5 sE23 texto de la operacion con cinco segundos\np1/T2/server\nE23 texto de la operacion con cinco segundosProposals en apertura · 0Sin elementosHallazgos globales · 0Sin elementosResumen de sprints · 0Sin elementos\n    \n      FLUJO DE TRABAJOTablero de tareasDesplázate para ver todas las etapas\n      Tareas por repositorio, propuesta y etapaRepositorio / proposalPendiente · 0Planificando · 0Planificada · 2Implementando · 0Implementada · 0Integrada · 0Cancelada · 0serverp1 · E23E23T1E23 task 1planned · Fases desconocidasPlan: nonePregunta pendiente: E23 texto de la operacion con cinco horas? Pregunta pendiente · hace 5 h 0 minT2E23 task 2planned · Fases desconocidasPlan: nonePregunta pendiente: E23 texto de la operacion con cinco segundos? Pregunta pendiente · hace 5 s\n    \n    Informe de diagnósticoCopiar informe\n    Activa JavaScript para consultar el tablero local.\n  \n\n\n",
+        "staleMarkers": 0,
+        "summaryRects": [
+          1,
+          1
+        ],
+        "summaryStyles": [
+          {
+            "color": "rgb(240, 245, 250)",
+            "display": "list-item",
+            "filter": "none",
+            "fontStyle": "normal",
+            "opacity": "1",
+            "textDecorationLine": "none"
+          },
+          {
+            "color": "rgb(240, 245, 250)",
+            "display": "list-item",
+            "filter": "none",
+            "fontStyle": "normal",
+            "opacity": "1",
+            "textDecorationLine": "none"
+          }
+        ],
+        "summaryTexts": [
+          "Pregunta pendiente · hace 5 h 0 min",
+          "Pregunta pendiente · hace 5 s"
+        ],
+        "visible": [
+          true,
+          true
+        ],
+        "warningClasses": [
+          "warning aviso--question",
+          "warning aviso--question"
+        ],
+        "warningCount": 2,
+        "warningRects": [
+          1,
+          1
+        ],
+        "warningStyles": [
+          {
+            "color": "rgb(240, 245, 250)",
+            "display": "block",
+            "filter": "none",
+            "fontStyle": "normal",
+            "opacity": "1",
+            "textDecorationLine": "none"
+          },
+          {
+            "color": "rgb(240, 245, 250)",
+            "display": "block",
+            "filter": "none",
+            "fontStyle": "normal",
+            "opacity": "1",
+            "textDecorationLine": "none"
+          }
+        ]
+      },
+      "signature": {
+        "styles_equal": true,
+        "summaryStyles": [
+          {
+            "color": "rgb(240, 245, 250)",
+            "display": "list-item",
+            "filter": "none",
+            "fontStyle": "normal",
+            "opacity": "1",
+            "textDecorationLine": "none"
+          },
+          {
+            "color": "rgb(240, 245, 250)",
+            "display": "list-item",
+            "filter": "none",
+            "fontStyle": "normal",
+            "opacity": "1",
+            "textDecorationLine": "none"
+          }
+        ],
+        "bodyStyles": [
+          {
+            "color": "rgb(193, 208, 223)",
+            "display": "block",
+            "filter": "none",
+            "fontStyle": "normal",
+            "opacity": "1",
+            "textDecorationLine": "none"
+          },
+          {
+            "color": "rgb(193, 208, 223)",
+            "display": "block",
+            "filter": "none",
+            "fontStyle": "normal",
+            "opacity": "1",
+            "textDecorationLine": "none"
+          }
+        ],
+        "warningStyles": [
+          {
+            "color": "rgb(240, 245, 250)",
+            "display": "block",
+            "filter": "none",
+            "fontStyle": "normal",
+            "opacity": "1",
+            "textDecorationLine": "none"
+          },
+          {
+            "color": "rgb(240, 245, 250)",
+            "display": "block",
+            "filter": "none",
+            "fontStyle": "normal",
+            "opacity": "1",
+            "textDecorationLine": "none"
+          }
+        ],
+        "classes": [
+          "zone-item",
+          "zone-item"
+        ],
+        "warningClasses": [
+          "warning aviso--question",
+          "warning aviso--question"
+        ],
+        "orderKinds": [
+          "h",
+          "s"
+        ],
+        "staleMarkers": 0,
+        "forbidden": [],
+        "visible": [
+          true,
+          true
+        ]
+      },
+      "commands": [
+        {
+          "label": "tab-create",
+          "argv": [
+            "tab",
+            "create",
+            "--url",
+            "http://127.0.0.1:60268/",
+            "--worktree",
+            "path:/Users/igoribanez/Documents/Personal/DSDD-Visual"
+          ],
+          "result": {
+            "id": "6a64510c-0f88-488e-88c8-4a30b4d54c11",
+            "ok": true,
+            "result": {
+              "browserPageId": "9da9043b-111b-4baf-8c98-025bd64df1f3"
+            },
+            "_meta": {
+              "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+            }
+          }
+        },
+        {
+          "label": "e23",
+          "argv": [
+            "eval",
+            "--page",
+            "9da9043b-111b-4baf-8c98-025bd64df1f3",
+            "--expect-url",
+            "http://127.0.0.1:60268/",
+            "--expression",
+            "(()=>{\nconst zone=document.querySelector('#zones details.zone[data-key=\"zone:attention\"]');zone.open=true;\nconst items=[...zone.querySelectorAll('.zone-item')];items.forEach(d=>d.open=true);\nconst pick=e=>{const s=getComputedStyle(e);return {opacity:s.opacity,color:s.color,filter:s.filter,display:s.display,textDecorationLine:s.textDecorationLine,fontStyle:s.fontStyle}};\nconst summaries=items.map(d=>d.querySelector(':scope > summary'));\nconst bodies=items.map(d=>d.querySelector(':scope > p'));\nconst warnings=[...document.querySelectorAll('.card .warning.aviso--question')];\nreturn {count:items.length,classes:items.map(d=>d.className),summaryStyles:summaries.map(pick),bodyStyles:bodies.map(pick),warningStyles:warnings.map(pick),warningClasses:warnings.map(e=>e.className),summaryTexts:summaries.map(e=>e.textContent),bodyTexts:bodies.map(e=>e.textContent),visible:items.map(d=>!!(d.offsetParent||d.getClientRects().length)),summaryRects:summaries.map(e=>e.getClientRects().length),bodyRects:bodies.map(e=>e.getClientRects().length),warningRects:warnings.map(e=>e.getClientRects().length),staleMarkers:document.querySelectorAll('.card--stale,[class*=stale],[class*=obsolet]').length,pageText:document.body.textContent,warningCount:warnings.length};\n})()"
+          ],
+          "result": {
+            "id": "292251fc-0b44-4655-94c4-dd92de61c929",
+            "ok": true,
+            "result": {
+              "result": "{\"bodyRects\":[1,1],\"bodyStyles\":[{\"color\":\"rgb(193, 208, 223)\",\"display\":\"block\",\"filter\":\"none\",\"fontStyle\":\"normal\",\"opacity\":\"1\",\"textDecorationLine\":\"none\"},{\"color\":\"rgb(193, 208, 223)\",\"display\":\"block\",\"filter\":\"none\",\"fontStyle\":\"normal\",\"opacity\":\"1\",\"textDecorationLine\":\"none\"}],\"bodyTexts\":[\"E23 texto de la operacion con cinco horas\\np1/T1/server\\nE23 texto de la operacion con cinco horas\",\"E23 texto de la operacion con cinco segundos\\np1/T2/server\\nE23 texto de la operacion con cinco segundos\"],\"classes\":[\"zone-item\",\"zone-item\"],\"count\":2,\"pageText\":\"\\n  Saltar al tablero\\n  \\n    DESPACIO DE TRABAJODSDD Visual\\n    CorrectoActualizar ahora\\n  \\n  \\n    \\n      VISTA GENERALActividad del productoÚltima lectura completa: 16:42:43 · hace 0 s\\n      E23Harness desconocido\\n    \\n    Correcto\\n    \\n    \\n    2 tareas · 2 con avisos · bloqueos desconocidos: 0 · estado desconocido: 0 · Pregunta pendiente: 2, Rol pendiente: 0, Operación bloqueada: 0, Interrumpida: 0, En curso: 0 · Sprints listos: 0, no listos: 0, desconocidos: 0\\n    Requiere atención · 2Pregunta pendiente · hace 5 h 0 minE23 texto de la operacion con cinco horas\\np1/T1/server\\nE23 texto de la operacion con cinco horasPregunta pendiente · hace 5 sE23 texto de la operacion con cinco segundos\\np1/T2/server\\nE23 texto de la operacion con cinco segundosProposals en apertura · 0Sin elementosHallazgos globales · 0Sin elementosResumen de sprints · 0Sin elementos\\n    \\n      FLUJO DE TRABAJOTablero de tareasDesplázate para ver todas las etapas\\n      Tareas por repositorio, propuesta y etapaRepositorio / proposalPendiente · 0Planificando · 0Planificada · 2Implementando · 0Implementada · 0Integrada · 0Cancelada · 0serverp1 · E23E23T1E23 task 1planned · Fases desconocidasPlan: nonePregunta pendiente: E23 texto de la operacion con cinco horas? Pregunta pendiente · hace 5 h 0 minT2E23 task 2planned · Fases desconocidasPlan: nonePregunta pendiente: E23 texto de la operacion con cinco segundos? Pregunta pendiente · hace 5 s\\n    \\n    Informe de diagnósticoCopiar informe\\n    Activa JavaScript para consultar el tablero local.\\n  \\n\\n\\n\",\"staleMarkers\":0,\"summaryRects\":[1,1],\"summaryStyles\":[{\"color\":\"rgb(240, 245, 250)\",\"display\":\"list-item\",\"filter\":\"none\",\"fontStyle\":\"normal\",\"opacity\":\"1\",\"textDecorationLine\":\"none\"},{\"color\":\"rgb(240, 245, 250)\",\"display\":\"list-item\",\"filter\":\"none\",\"fontStyle\":\"normal\",\"opacity\":\"1\",\"textDecorationLine\":\"none\"}],\"summaryTexts\":[\"Pregunta pendiente · hace 5 h 0 min\",\"Pregunta pendiente · hace 5 s\"],\"visible\":[true,true],\"warningClasses\":[\"warning aviso--question\",\"warning aviso--question\"],\"warningCount\":2,\"warningRects\":[1,1],\"warningStyles\":[{\"color\":\"rgb(240, 245, 250)\",\"display\":\"block\",\"filter\":\"none\",\"fontStyle\":\"normal\",\"opacity\":\"1\",\"textDecorationLine\":\"none\"},{\"color\":\"rgb(240, 245, 250)\",\"display\":\"block\",\"filter\":\"none\",\"fontStyle\":\"normal\",\"opacity\":\"1\",\"textDecorationLine\":\"none\"}]}",
+              "origin": "http://127.0.0.1:60268/",
+              "browserPageId": "9da9043b-111b-4baf-8c98-025bd64df1f3",
+              "checkedUrl": "http://127.0.0.1:60268/"
+            },
+            "_meta": {
+              "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+            }
+          }
+        },
+        {
+          "label": "viewport-1400",
+          "argv": [
+            "viewport",
+            "--page",
+            "9da9043b-111b-4baf-8c98-025bd64df1f3",
+            "--width",
+            "1400",
+            "--height",
+            "800"
+          ]
+        },
+        {
+          "label": "screenshot-1400",
+          "argv": [
+            "screenshot",
+            "--page",
+            "9da9043b-111b-4baf-8c98-025bd64df1f3"
+          ],
+          "result": {
+            "id": "4b97b2eb-34d1-441c-bf6a-bdc1b1a6cc50",
+            "ok": true,
+            "result": {
+              "format": "png",
+              "path": "/var/folders/5r/jn4zj4ts61s7jhc5pz_jb1880000gn/T/orca-browser-screenshots/4b97b2eb-34d1-441c-bf6a-bdc1b1a6cc50-screenshot.png",
+              "expiresAt": "2026-12-06T15:42:45.831Z"
+            },
+            "_meta": {
+              "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+            }
+          }
+        },
+        {
+          "label": "console",
+          "argv": [
+            "console",
+            "--page",
+            "9da9043b-111b-4baf-8c98-025bd64df1f3",
+            "--limit",
+            "100"
+          ],
+          "result": {
+            "id": "88f0649d-9f0b-4706-8591-5d2a7df73b42",
+            "ok": true,
+            "result": {
+              "entries": [],
+              "truncated": false
+            },
+            "_meta": {
+              "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "checks": [
+        {
+          "name": "operations",
+          "expected": 2,
+          "actual": 2,
+          "pass": true
+        },
+        {
+          "name": "card_warnings",
+          "expected": 2,
+          "actual": 2,
+          "pass": true
+        },
+        {
+          "name": "zone_classes_identical",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "warning_classes_identical",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "summary_styles_identical",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "body_styles_identical",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "warning_styles_identical",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "dom_order_is_received_order",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "all_visible",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "opacity_one",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "filter_none",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "no_stale_marker",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "console_errors",
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        }
+      ],
+      "measurements": {
+        "bodyRects": [
+          1,
+          1
+        ],
+        "bodyStyles": [
+          {
+            "color": "rgb(193, 208, 223)",
+            "display": "block",
+            "filter": "none",
+            "fontStyle": "normal",
+            "opacity": "1",
+            "textDecorationLine": "none"
+          },
+          {
+            "color": "rgb(193, 208, 223)",
+            "display": "block",
+            "filter": "none",
+            "fontStyle": "normal",
+            "opacity": "1",
+            "textDecorationLine": "none"
+          }
+        ],
+        "bodyTexts": [
+          "E23 texto de la operacion con cinco horas\np1/T1/server\nE23 texto de la operacion con cinco horas",
+          "E23 texto de la operacion con cinco segundos\np1/T2/server\nE23 texto de la operacion con cinco segundos"
+        ],
+        "classes": [
+          "zone-item",
+          "zone-item"
+        ],
+        "count": 2,
+        "pageText": "\n  Saltar al tablero\n  \n    DESPACIO DE TRABAJODSDD Visual\n    CorrectoActualizar ahora\n  \n  \n    \n      VISTA GENERALActividad del productoÚltima lectura completa: 16:42:49 · hace 0 s\n      E23Harness desconocido\n    \n    Correcto\n    \n    \n    2 tareas · 2 con avisos · bloqueos desconocidos: 0 · estado desconocido: 0 · Pregunta pendiente: 2, Rol pendiente: 0, Operación bloqueada: 0, Interrumpida: 0, En curso: 0 · Sprints listos: 0, no listos: 0, desconocidos: 0\n    Requiere atención · 2Pregunta pendiente · hace 5 h 0 minE23 texto de la operacion con cinco horas\np1/T1/server\nE23 texto de la operacion con cinco horasPregunta pendiente · hace 5 sE23 texto de la operacion con cinco segundos\np1/T2/server\nE23 texto de la operacion con cinco segundosProposals en apertura · 0Sin elementosHallazgos globales · 0Sin elementosResumen de sprints · 0Sin elementos\n    \n      FLUJO DE TRABAJOTablero de tareasDesplázate para ver todas las etapas\n      Tareas por repositorio, propuesta y etapaRepositorio / proposalPendiente · 0Planificando · 0Planificada · 2Implementando · 0Implementada · 0Integrada · 0Cancelada · 0serverp1 · E23E23T1E23 task 1planned · Fases desconocidasPlan: nonePregunta pendiente: E23 texto de la operacion con cinco horas? Pregunta pendiente · hace 5 h 0 minT2E23 task 2planned · Fases desconocidasPlan: nonePregunta pendiente: E23 texto de la operacion con cinco segundos? Pregunta pendiente · hace 5 s\n    \n    Informe de diagnósticoCopiar informe\n    Activa JavaScript para consultar el tablero local.\n  \n\n\n",
+        "staleMarkers": 0,
+        "summaryRects": [
+          1,
+          1
+        ],
+        "summaryStyles": [
+          {
+            "color": "rgb(240, 245, 250)",
+            "display": "list-item",
+            "filter": "none",
+            "fontStyle": "normal",
+            "opacity": "1",
+            "textDecorationLine": "none"
+          },
+          {
+            "color": "rgb(240, 245, 250)",
+            "display": "list-item",
+            "filter": "none",
+            "fontStyle": "normal",
+            "opacity": "1",
+            "textDecorationLine": "none"
+          }
+        ],
+        "summaryTexts": [
+          "Pregunta pendiente · hace 5 h 0 min",
+          "Pregunta pendiente · hace 5 s"
+        ],
+        "visible": [
+          true,
+          true
+        ],
+        "warningClasses": [
+          "warning aviso--question",
+          "warning aviso--question"
+        ],
+        "warningCount": 2,
+        "warningRects": [
+          1,
+          1
+        ],
+        "warningStyles": [
+          {
+            "color": "rgb(240, 245, 250)",
+            "display": "block",
+            "filter": "none",
+            "fontStyle": "normal",
+            "opacity": "1",
+            "textDecorationLine": "none"
+          },
+          {
+            "color": "rgb(240, 245, 250)",
+            "display": "block",
+            "filter": "none",
+            "fontStyle": "normal",
+            "opacity": "1",
+            "textDecorationLine": "none"
+          }
+        ]
+      },
+      "signature": {
+        "styles_equal": true,
+        "summaryStyles": [
+          {
+            "color": "rgb(240, 245, 250)",
+            "display": "list-item",
+            "filter": "none",
+            "fontStyle": "normal",
+            "opacity": "1",
+            "textDecorationLine": "none"
+          },
+          {
+            "color": "rgb(240, 245, 250)",
+            "display": "list-item",
+            "filter": "none",
+            "fontStyle": "normal",
+            "opacity": "1",
+            "textDecorationLine": "none"
+          }
+        ],
+        "bodyStyles": [
+          {
+            "color": "rgb(193, 208, 223)",
+            "display": "block",
+            "filter": "none",
+            "fontStyle": "normal",
+            "opacity": "1",
+            "textDecorationLine": "none"
+          },
+          {
+            "color": "rgb(193, 208, 223)",
+            "display": "block",
+            "filter": "none",
+            "fontStyle": "normal",
+            "opacity": "1",
+            "textDecorationLine": "none"
+          }
+        ],
+        "warningStyles": [
+          {
+            "color": "rgb(240, 245, 250)",
+            "display": "block",
+            "filter": "none",
+            "fontStyle": "normal",
+            "opacity": "1",
+            "textDecorationLine": "none"
+          },
+          {
+            "color": "rgb(240, 245, 250)",
+            "display": "block",
+            "filter": "none",
+            "fontStyle": "normal",
+            "opacity": "1",
+            "textDecorationLine": "none"
+          }
+        ],
+        "classes": [
+          "zone-item",
+          "zone-item"
+        ],
+        "warningClasses": [
+          "warning aviso--question",
+          "warning aviso--question"
+        ],
+        "orderKinds": [
+          "h",
+          "s"
+        ],
+        "staleMarkers": 0,
+        "forbidden": [],
+        "visible": [
+          true,
+          true
+        ]
+      },
+      "commands": [
+        {
+          "label": "tab-create",
+          "argv": [
+            "tab",
+            "create",
+            "--url",
+            "http://127.0.0.1:60276/",
+            "--worktree",
+            "path:/Users/igoribanez/Documents/Personal/DSDD-Visual"
+          ],
+          "result": {
+            "id": "5f8dbe93-e6e0-4098-b0cc-774c2dc6394c",
+            "ok": true,
+            "result": {
+              "browserPageId": "07a28a32-8c3f-4273-8ea7-d67722cc62f2"
+            },
+            "_meta": {
+              "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+            }
+          }
+        },
+        {
+          "label": "e23",
+          "argv": [
+            "eval",
+            "--page",
+            "07a28a32-8c3f-4273-8ea7-d67722cc62f2",
+            "--expect-url",
+            "http://127.0.0.1:60276/",
+            "--expression",
+            "(()=>{\nconst zone=document.querySelector('#zones details.zone[data-key=\"zone:attention\"]');zone.open=true;\nconst items=[...zone.querySelectorAll('.zone-item')];items.forEach(d=>d.open=true);\nconst pick=e=>{const s=getComputedStyle(e);return {opacity:s.opacity,color:s.color,filter:s.filter,display:s.display,textDecorationLine:s.textDecorationLine,fontStyle:s.fontStyle}};\nconst summaries=items.map(d=>d.querySelector(':scope > summary'));\nconst bodies=items.map(d=>d.querySelector(':scope > p'));\nconst warnings=[...document.querySelectorAll('.card .warning.aviso--question')];\nreturn {count:items.length,classes:items.map(d=>d.className),summaryStyles:summaries.map(pick),bodyStyles:bodies.map(pick),warningStyles:warnings.map(pick),warningClasses:warnings.map(e=>e.className),summaryTexts:summaries.map(e=>e.textContent),bodyTexts:bodies.map(e=>e.textContent),visible:items.map(d=>!!(d.offsetParent||d.getClientRects().length)),summaryRects:summaries.map(e=>e.getClientRects().length),bodyRects:bodies.map(e=>e.getClientRects().length),warningRects:warnings.map(e=>e.getClientRects().length),staleMarkers:document.querySelectorAll('.card--stale,[class*=stale],[class*=obsolet]').length,pageText:document.body.textContent,warningCount:warnings.length};\n})()"
+          ],
+          "result": {
+            "id": "fbcec046-bbfc-43c7-87ea-6a2df4279ca9",
+            "ok": true,
+            "result": {
+              "result": "{\"bodyRects\":[1,1],\"bodyStyles\":[{\"color\":\"rgb(193, 208, 223)\",\"display\":\"block\",\"filter\":\"none\",\"fontStyle\":\"normal\",\"opacity\":\"1\",\"textDecorationLine\":\"none\"},{\"color\":\"rgb(193, 208, 223)\",\"display\":\"block\",\"filter\":\"none\",\"fontStyle\":\"normal\",\"opacity\":\"1\",\"textDecorationLine\":\"none\"}],\"bodyTexts\":[\"E23 texto de la operacion con cinco horas\\np1/T1/server\\nE23 texto de la operacion con cinco horas\",\"E23 texto de la operacion con cinco segundos\\np1/T2/server\\nE23 texto de la operacion con cinco segundos\"],\"classes\":[\"zone-item\",\"zone-item\"],\"count\":2,\"pageText\":\"\\n  Saltar al tablero\\n  \\n    DESPACIO DE TRABAJODSDD Visual\\n    CorrectoActualizar ahora\\n  \\n  \\n    \\n      VISTA GENERALActividad del productoÚltima lectura completa: 16:42:49 · hace 0 s\\n      E23Harness desconocido\\n    \\n    Correcto\\n    \\n    \\n    2 tareas · 2 con avisos · bloqueos desconocidos: 0 · estado desconocido: 0 · Pregunta pendiente: 2, Rol pendiente: 0, Operación bloqueada: 0, Interrumpida: 0, En curso: 0 · Sprints listos: 0, no listos: 0, desconocidos: 0\\n    Requiere atención · 2Pregunta pendiente · hace 5 h 0 minE23 texto de la operacion con cinco horas\\np1/T1/server\\nE23 texto de la operacion con cinco horasPregunta pendiente · hace 5 sE23 texto de la operacion con cinco segundos\\np1/T2/server\\nE23 texto de la operacion con cinco segundosProposals en apertura · 0Sin elementosHallazgos globales · 0Sin elementosResumen de sprints · 0Sin elementos\\n    \\n      FLUJO DE TRABAJOTablero de tareasDesplázate para ver todas las etapas\\n      Tareas por repositorio, propuesta y etapaRepositorio / proposalPendiente · 0Planificando · 0Planificada · 2Implementando · 0Implementada · 0Integrada · 0Cancelada · 0serverp1 · E23E23T1E23 task 1planned · Fases desconocidasPlan: nonePregunta pendiente: E23 texto de la operacion con cinco horas? Pregunta pendiente · hace 5 h 0 minT2E23 task 2planned · Fases desconocidasPlan: nonePregunta pendiente: E23 texto de la operacion con cinco segundos? Pregunta pendiente · hace 5 s\\n    \\n    Informe de diagnósticoCopiar informe\\n    Activa JavaScript para consultar el tablero local.\\n  \\n\\n\\n\",\"staleMarkers\":0,\"summaryRects\":[1,1],\"summaryStyles\":[{\"color\":\"rgb(240, 245, 250)\",\"display\":\"list-item\",\"filter\":\"none\",\"fontStyle\":\"normal\",\"opacity\":\"1\",\"textDecorationLine\":\"none\"},{\"color\":\"rgb(240, 245, 250)\",\"display\":\"list-item\",\"filter\":\"none\",\"fontStyle\":\"normal\",\"opacity\":\"1\",\"textDecorationLine\":\"none\"}],\"summaryTexts\":[\"Pregunta pendiente · hace 5 h 0 min\",\"Pregunta pendiente · hace 5 s\"],\"visible\":[true,true],\"warningClasses\":[\"warning aviso--question\",\"warning aviso--question\"],\"warningCount\":2,\"warningRects\":[1,1],\"warningStyles\":[{\"color\":\"rgb(240, 245, 250)\",\"display\":\"block\",\"filter\":\"none\",\"fontStyle\":\"normal\",\"opacity\":\"1\",\"textDecorationLine\":\"none\"},{\"color\":\"rgb(240, 245, 250)\",\"display\":\"block\",\"filter\":\"none\",\"fontStyle\":\"normal\",\"opacity\":\"1\",\"textDecorationLine\":\"none\"}]}",
+              "origin": "http://127.0.0.1:60276/",
+              "browserPageId": "07a28a32-8c3f-4273-8ea7-d67722cc62f2",
+              "checkedUrl": "http://127.0.0.1:60276/"
+            },
+            "_meta": {
+              "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+            }
+          }
+        },
+        {
+          "label": "viewport-1400",
+          "argv": [
+            "viewport",
+            "--page",
+            "07a28a32-8c3f-4273-8ea7-d67722cc62f2",
+            "--width",
+            "1400",
+            "--height",
+            "800"
+          ]
+        },
+        {
+          "label": "screenshot-1400",
+          "argv": [
+            "screenshot",
+            "--page",
+            "07a28a32-8c3f-4273-8ea7-d67722cc62f2"
+          ],
+          "result": {
+            "id": "694b12d6-bad4-4b1b-bfc7-be58b90dd5c1",
+            "ok": true,
+            "result": {
+              "format": "png",
+              "path": "/var/folders/5r/jn4zj4ts61s7jhc5pz_jb1880000gn/T/orca-browser-screenshots/694b12d6-bad4-4b1b-bfc7-be58b90dd5c1-screenshot.png",
+              "expiresAt": "2026-12-06T15:42:52.174Z"
+            },
+            "_meta": {
+              "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+            }
+          }
+        },
+        {
+          "label": "console",
+          "argv": [
+            "console",
+            "--page",
+            "07a28a32-8c3f-4273-8ea7-d67722cc62f2",
+            "--limit",
+            "100"
+          ],
+          "result": {
+            "id": "7edb2e72-6449-4fa4-833a-6c7f07a79e8b",
+            "ok": true,
+            "result": {
+              "entries": [],
+              "truncated": false
+            },
+            "_meta": {
+              "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "checks": [
+        {
+          "name": "operations",
+          "expected": 2,
+          "actual": 2,
+          "pass": true
+        },
+        {
+          "name": "card_warnings",
+          "expected": 2,
+          "actual": 2,
+          "pass": true
+        },
+        {
+          "name": "zone_classes_identical",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "warning_classes_identical",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "summary_styles_identical",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "body_styles_identical",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "warning_styles_identical",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "dom_order_is_received_order",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "all_visible",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "opacity_one",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "filter_none",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "no_stale_marker",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "console_errors",
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        }
+      ],
+      "measurements": {
+        "bodyRects": [
+          1,
+          1
+        ],
+        "bodyStyles": [
+          {
+            "color": "rgb(193, 208, 223)",
+            "display": "block",
+            "filter": "none",
+            "fontStyle": "normal",
+            "opacity": "1",
+            "textDecorationLine": "none"
+          },
+          {
+            "color": "rgb(193, 208, 223)",
+            "display": "block",
+            "filter": "none",
+            "fontStyle": "normal",
+            "opacity": "1",
+            "textDecorationLine": "none"
+          }
+        ],
+        "bodyTexts": [
+          "E23 texto de la operacion con cinco horas\np1/T1/server\nE23 texto de la operacion con cinco horas",
+          "E23 texto de la operacion con cinco segundos\np1/T2/server\nE23 texto de la operacion con cinco segundos"
+        ],
+        "classes": [
+          "zone-item",
+          "zone-item"
+        ],
+        "count": 2,
+        "pageText": "\n  Saltar al tablero\n  \n    DESPACIO DE TRABAJODSDD Visual\n    CorrectoActualizar ahora\n  \n  \n    \n      VISTA GENERALActividad del productoÚltima lectura completa: 16:42:56 · hace 0 s\n      E23Harness desconocido\n    \n    Correcto\n    \n    \n    2 tareas · 2 con avisos · bloqueos desconocidos: 0 · estado desconocido: 0 · Pregunta pendiente: 2, Rol pendiente: 0, Operación bloqueada: 0, Interrumpida: 0, En curso: 0 · Sprints listos: 0, no listos: 0, desconocidos: 0\n    Requiere atención · 2Pregunta pendiente · hace 5 h 0 minE23 texto de la operacion con cinco horas\np1/T1/server\nE23 texto de la operacion con cinco horasPregunta pendiente · hace 5 sE23 texto de la operacion con cinco segundos\np1/T2/server\nE23 texto de la operacion con cinco segundosProposals en apertura · 0Sin elementosHallazgos globales · 0Sin elementosResumen de sprints · 0Sin elementos\n    \n      FLUJO DE TRABAJOTablero de tareasDesplázate para ver todas las etapas\n      Tareas por repositorio, propuesta y etapaRepositorio / proposalPendiente · 0Planificando · 0Planificada · 2Implementando · 0Implementada · 0Integrada · 0Cancelada · 0serverp1 · E23E23T1E23 task 1planned · Fases desconocidasPlan: nonePregunta pendiente: E23 texto de la operacion con cinco horas? Pregunta pendiente · hace 5 h 0 minT2E23 task 2planned · Fases desconocidasPlan: nonePregunta pendiente: E23 texto de la operacion con cinco segundos? Pregunta pendiente · hace 5 s\n    \n    Informe de diagnósticoCopiar informe\n    Activa JavaScript para consultar el tablero local.\n  \n\n\n",
+        "staleMarkers": 0,
+        "summaryRects": [
+          1,
+          1
+        ],
+        "summaryStyles": [
+          {
+            "color": "rgb(240, 245, 250)",
+            "display": "list-item",
+            "filter": "none",
+            "fontStyle": "normal",
+            "opacity": "1",
+            "textDecorationLine": "none"
+          },
+          {
+            "color": "rgb(240, 245, 250)",
+            "display": "list-item",
+            "filter": "none",
+            "fontStyle": "normal",
+            "opacity": "1",
+            "textDecorationLine": "none"
+          }
+        ],
+        "summaryTexts": [
+          "Pregunta pendiente · hace 5 h 0 min",
+          "Pregunta pendiente · hace 5 s"
+        ],
+        "visible": [
+          true,
+          true
+        ],
+        "warningClasses": [
+          "warning aviso--question",
+          "warning aviso--question"
+        ],
+        "warningCount": 2,
+        "warningRects": [
+          1,
+          1
+        ],
+        "warningStyles": [
+          {
+            "color": "rgb(240, 245, 250)",
+            "display": "block",
+            "filter": "none",
+            "fontStyle": "normal",
+            "opacity": "1",
+            "textDecorationLine": "none"
+          },
+          {
+            "color": "rgb(240, 245, 250)",
+            "display": "block",
+            "filter": "none",
+            "fontStyle": "normal",
+            "opacity": "1",
+            "textDecorationLine": "none"
+          }
+        ]
+      },
+      "signature": {
+        "styles_equal": true,
+        "summaryStyles": [
+          {
+            "color": "rgb(240, 245, 250)",
+            "display": "list-item",
+            "filter": "none",
+            "fontStyle": "normal",
+            "opacity": "1",
+            "textDecorationLine": "none"
+          },
+          {
+            "color": "rgb(240, 245, 250)",
+            "display": "list-item",
+            "filter": "none",
+            "fontStyle": "normal",
+            "opacity": "1",
+            "textDecorationLine": "none"
+          }
+        ],
+        "bodyStyles": [
+          {
+            "color": "rgb(193, 208, 223)",
+            "display": "block",
+            "filter": "none",
+            "fontStyle": "normal",
+            "opacity": "1",
+            "textDecorationLine": "none"
+          },
+          {
+            "color": "rgb(193, 208, 223)",
+            "display": "block",
+            "filter": "none",
+            "fontStyle": "normal",
+            "opacity": "1",
+            "textDecorationLine": "none"
+          }
+        ],
+        "warningStyles": [
+          {
+            "color": "rgb(240, 245, 250)",
+            "display": "block",
+            "filter": "none",
+            "fontStyle": "normal",
+            "opacity": "1",
+            "textDecorationLine": "none"
+          },
+          {
+            "color": "rgb(240, 245, 250)",
+            "display": "block",
+            "filter": "none",
+            "fontStyle": "normal",
+            "opacity": "1",
+            "textDecorationLine": "none"
+          }
+        ],
+        "classes": [
+          "zone-item",
+          "zone-item"
+        ],
+        "warningClasses": [
+          "warning aviso--question",
+          "warning aviso--question"
+        ],
+        "orderKinds": [
+          "h",
+          "s"
+        ],
+        "staleMarkers": 0,
+        "forbidden": [],
+        "visible": [
+          true,
+          true
+        ]
+      },
+      "commands": [
+        {
+          "label": "tab-create",
+          "argv": [
+            "tab",
+            "create",
+            "--url",
+            "http://127.0.0.1:60283/",
+            "--worktree",
+            "path:/Users/igoribanez/Documents/Personal/DSDD-Visual"
+          ],
+          "result": {
+            "id": "f0221fc9-cc56-4d61-9c34-6e3fd626752e",
+            "ok": true,
+            "result": {
+              "browserPageId": "81b8f701-01fe-40af-bb9f-35a667fe7597"
+            },
+            "_meta": {
+              "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+            }
+          }
+        },
+        {
+          "label": "e23",
+          "argv": [
+            "eval",
+            "--page",
+            "81b8f701-01fe-40af-bb9f-35a667fe7597",
+            "--expect-url",
+            "http://127.0.0.1:60283/",
+            "--expression",
+            "(()=>{\nconst zone=document.querySelector('#zones details.zone[data-key=\"zone:attention\"]');zone.open=true;\nconst items=[...zone.querySelectorAll('.zone-item')];items.forEach(d=>d.open=true);\nconst pick=e=>{const s=getComputedStyle(e);return {opacity:s.opacity,color:s.color,filter:s.filter,display:s.display,textDecorationLine:s.textDecorationLine,fontStyle:s.fontStyle}};\nconst summaries=items.map(d=>d.querySelector(':scope > summary'));\nconst bodies=items.map(d=>d.querySelector(':scope > p'));\nconst warnings=[...document.querySelectorAll('.card .warning.aviso--question')];\nreturn {count:items.length,classes:items.map(d=>d.className),summaryStyles:summaries.map(pick),bodyStyles:bodies.map(pick),warningStyles:warnings.map(pick),warningClasses:warnings.map(e=>e.className),summaryTexts:summaries.map(e=>e.textContent),bodyTexts:bodies.map(e=>e.textContent),visible:items.map(d=>!!(d.offsetParent||d.getClientRects().length)),summaryRects:summaries.map(e=>e.getClientRects().length),bodyRects:bodies.map(e=>e.getClientRects().length),warningRects:warnings.map(e=>e.getClientRects().length),staleMarkers:document.querySelectorAll('.card--stale,[class*=stale],[class*=obsolet]').length,pageText:document.body.textContent,warningCount:warnings.length};\n})()"
+          ],
+          "result": {
+            "id": "9bed0829-08b7-4bbd-9b90-06516364450e",
+            "ok": true,
+            "result": {
+              "result": "{\"bodyRects\":[1,1],\"bodyStyles\":[{\"color\":\"rgb(193, 208, 223)\",\"display\":\"block\",\"filter\":\"none\",\"fontStyle\":\"normal\",\"opacity\":\"1\",\"textDecorationLine\":\"none\"},{\"color\":\"rgb(193, 208, 223)\",\"display\":\"block\",\"filter\":\"none\",\"fontStyle\":\"normal\",\"opacity\":\"1\",\"textDecorationLine\":\"none\"}],\"bodyTexts\":[\"E23 texto de la operacion con cinco horas\\np1/T1/server\\nE23 texto de la operacion con cinco horas\",\"E23 texto de la operacion con cinco segundos\\np1/T2/server\\nE23 texto de la operacion con cinco segundos\"],\"classes\":[\"zone-item\",\"zone-item\"],\"count\":2,\"pageText\":\"\\n  Saltar al tablero\\n  \\n    DESPACIO DE TRABAJODSDD Visual\\n    CorrectoActualizar ahora\\n  \\n  \\n    \\n      VISTA GENERALActividad del productoÚltima lectura completa: 16:42:56 · hace 0 s\\n      E23Harness desconocido\\n    \\n    Correcto\\n    \\n    \\n    2 tareas · 2 con avisos · bloqueos desconocidos: 0 · estado desconocido: 0 · Pregunta pendiente: 2, Rol pendiente: 0, Operación bloqueada: 0, Interrumpida: 0, En curso: 0 · Sprints listos: 0, no listos: 0, desconocidos: 0\\n    Requiere atención · 2Pregunta pendiente · hace 5 h 0 minE23 texto de la operacion con cinco horas\\np1/T1/server\\nE23 texto de la operacion con cinco horasPregunta pendiente · hace 5 sE23 texto de la operacion con cinco segundos\\np1/T2/server\\nE23 texto de la operacion con cinco segundosProposals en apertura · 0Sin elementosHallazgos globales · 0Sin elementosResumen de sprints · 0Sin elementos\\n    \\n      FLUJO DE TRABAJOTablero de tareasDesplázate para ver todas las etapas\\n      Tareas por repositorio, propuesta y etapaRepositorio / proposalPendiente · 0Planificando · 0Planificada · 2Implementando · 0Implementada · 0Integrada · 0Cancelada · 0serverp1 · E23E23T1E23 task 1planned · Fases desconocidasPlan: nonePregunta pendiente: E23 texto de la operacion con cinco horas? Pregunta pendiente · hace 5 h 0 minT2E23 task 2planned · Fases desconocidasPlan: nonePregunta pendiente: E23 texto de la operacion con cinco segundos? Pregunta pendiente · hace 5 s\\n    \\n    Informe de diagnósticoCopiar informe\\n    Activa JavaScript para consultar el tablero local.\\n  \\n\\n\\n\",\"staleMarkers\":0,\"summaryRects\":[1,1],\"summaryStyles\":[{\"color\":\"rgb(240, 245, 250)\",\"display\":\"list-item\",\"filter\":\"none\",\"fontStyle\":\"normal\",\"opacity\":\"1\",\"textDecorationLine\":\"none\"},{\"color\":\"rgb(240, 245, 250)\",\"display\":\"list-item\",\"filter\":\"none\",\"fontStyle\":\"normal\",\"opacity\":\"1\",\"textDecorationLine\":\"none\"}],\"summaryTexts\":[\"Pregunta pendiente · hace 5 h 0 min\",\"Pregunta pendiente · hace 5 s\"],\"visible\":[true,true],\"warningClasses\":[\"warning aviso--question\",\"warning aviso--question\"],\"warningCount\":2,\"warningRects\":[1,1],\"warningStyles\":[{\"color\":\"rgb(240, 245, 250)\",\"display\":\"block\",\"filter\":\"none\",\"fontStyle\":\"normal\",\"opacity\":\"1\",\"textDecorationLine\":\"none\"},{\"color\":\"rgb(240, 245, 250)\",\"display\":\"block\",\"filter\":\"none\",\"fontStyle\":\"normal\",\"opacity\":\"1\",\"textDecorationLine\":\"none\"}]}",
+              "origin": "http://127.0.0.1:60283/",
+              "browserPageId": "81b8f701-01fe-40af-bb9f-35a667fe7597",
+              "checkedUrl": "http://127.0.0.1:60283/"
+            },
+            "_meta": {
+              "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+            }
+          }
+        },
+        {
+          "label": "viewport-1400",
+          "argv": [
+            "viewport",
+            "--page",
+            "81b8f701-01fe-40af-bb9f-35a667fe7597",
+            "--width",
+            "1400",
+            "--height",
+            "800"
+          ]
+        },
+        {
+          "label": "screenshot-1400",
+          "argv": [
+            "screenshot",
+            "--page",
+            "81b8f701-01fe-40af-bb9f-35a667fe7597"
+          ],
+          "result": {
+            "id": "22ee4b03-9010-4970-b581-98312c7693b6",
+            "ok": true,
+            "result": {
+              "format": "png",
+              "path": "/var/folders/5r/jn4zj4ts61s7jhc5pz_jb1880000gn/T/orca-browser-screenshots/22ee4b03-9010-4970-b581-98312c7693b6-screenshot.png",
+              "expiresAt": "2026-12-06T15:42:58.613Z"
+            },
+            "_meta": {
+              "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+            }
+          }
+        },
+        {
+          "label": "console",
+          "argv": [
+            "console",
+            "--page",
+            "81b8f701-01fe-40af-bb9f-35a667fe7597",
+            "--limit",
+            "100"
+          ],
+          "result": {
+            "id": "f8590854-adc4-40c0-affd-b28a35ba744f",
+            "ok": true,
+            "result": {
+              "entries": [],
+              "truncated": false
+            },
+            "_meta": {
+              "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "error": null,
+  "repetitions_identical": true
+}

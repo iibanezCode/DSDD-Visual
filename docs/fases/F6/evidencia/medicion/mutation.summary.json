@@ -1,0 +1,53 @@
+{
+  "session": "mutation",
+  "load_before": [
+    2.4638671875,
+    3.8330078125,
+    3.50048828125
+  ],
+  "start_time": 1796482242.035372,
+  "fixture": "/private/tmp/dsdd-visual-f6/e19-C",
+  "dsdd": "/private/tmp/dsdd-visual-f6/dsdd-pin",
+  "cycles_requested": 15,
+  "startup_s": 2.006401249906048,
+  "initial_counts": {
+    "integrated": 1,
+    "pending": 33,
+    "implemented": 1,
+    "planned": 1,
+    "implementing": 3,
+    "cancelled": 1
+  },
+  "harness": {
+    "version": "0.1.0",
+    "local_changes": false,
+    "commit": "d598d18aa522a1152371d7b8d2ac8b72c1ed3383",
+    "dirty_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "proposals": 2,
+  "tasks": 40,
+  "summary": {
+    "n": 15,
+    "median_s": 1.940712,
+    "p95_s": 5.050041,
+    "max_s": 5.050041,
+    "over_10_s": 0,
+    "failures": 0
+  },
+  "refresh_rejections": [],
+  "unstable_or_retried": 4,
+  "process_exit": 0,
+  "stderr": "",
+  "fixture_identical": false,
+  "changed_files": [
+    "server/.git/logs/HEAD",
+    "server/.git/logs/refs/heads/main"
+  ],
+  "fixture_files": 407,
+  "load_after": [
+    2.8798828125,
+    3.74462890625,
+    3.48779296875
+  ],
+  "end_time": 1796482298.639649
+}

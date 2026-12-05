@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dsdd-visual"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+dsdd-visual = "dsdd_visual.cli:main"
+
+[tool.setuptools.package-data]
+dsdd_visual = ["static/*"]

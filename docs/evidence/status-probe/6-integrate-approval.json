@@ -1,0 +1,16 @@
+{
+  "proposal": "first",
+  "task": "T01",
+  "repo": "server",
+  "destination": "refs/heads/main",
+  "source_sha": "e133c3e86a58be217f3db9a9fdec6eecde2a1356",
+  "destination_sha": "f52dcbade838825e12c2bbff47a4f1949112aeb8",
+  "approval": "e837cc873e405e0a3e02c9d8f8517a81f459e25ac33aa8f34062edff63ffb7b9",
+  "files": [
+    "docs/plans/first/T01/plan.md",
+    "docs/plans/first/T01/plan.yaml",
+    "run_tests.py",
+    "service.py"
+  ],
+  "state": "approval-required"
+}

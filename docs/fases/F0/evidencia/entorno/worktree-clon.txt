@@ -1,0 +1,8 @@
+worktree /private/tmp/dsdd-visual-f0/baseline
+HEAD 8b2a58b5ae3cf92352866833d7c455b54770070e
+detached
+
+worktree /private/tmp/dsdd-visual-f0/baseline-linked
+HEAD 8b2a58b5ae3cf92352866833d7c455b54770070e
+detached
+

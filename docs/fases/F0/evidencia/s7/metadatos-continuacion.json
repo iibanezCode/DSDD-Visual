@@ -1,0 +1,20 @@
+{
+  "claude": {
+    "exists": true,
+    "directories": 23,
+    "latest_directory_mtime_ns": 1796419323377446450
+  },
+  "codex": {
+    "exists": true,
+    "directories": 1,
+    "latest_directory_mtime_ns": 1796080546655767380,
+    "session_meta_records": 64,
+    "with_cwd": 64,
+    "with_id": 64
+  },
+  "opencode": {
+    "exists": true,
+    "directories": 5,
+    "latest_directory_mtime_ns": 1796433495632860561
+  }
+}

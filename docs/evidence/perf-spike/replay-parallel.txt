@@ -1,0 +1,5 @@
+fx-2x20
+{'distinct_calls': 250, 'sequential_s': 3.88, 'threads_4_s': 1.0, 'threads_8_s': 0.53, 'threads_12_s': 0.48}
+fx-2x50
+{'distinct_calls': 550, 'sequential_s': 8.44, 'threads_4_s': 2.06, 'threads_8_s': 1.17, 'threads_12_s': 1.08}
+{'distinct_calls': 250, 'sequential_s': 3.82, 'threads_4_s': 1.0, 'threads_8_s': 0.55, 'threads_12_s': 0.51}

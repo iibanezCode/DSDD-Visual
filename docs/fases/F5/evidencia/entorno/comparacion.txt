@@ -1,0 +1,13 @@
+{
+  "archivos_verificados": 603,
+  "archivos_cambiados": [],
+  "entorno": {
+    "main_head": true,
+    "main_status": true,
+    "other_status": true,
+    "other_files": true,
+    "worktrees": true,
+    "state": true,
+    "cache": true
+  }
+}

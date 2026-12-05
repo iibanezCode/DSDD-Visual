@@ -1,0 +1,21 @@
+{
+  "preset": "custom",
+  "base_sha": "8b2a58b5ae3cf92352866833d7c455b54770070e",
+  "elapsed_seconds": 8.002763082971796,
+  "expected": {
+    "proposals": 2,
+    "tasks": 12
+  },
+  "integration_shas": {
+    "docs": "4784e2df02472416c89f0c499cf68f7707e800cb",
+    "server": "1a912179283668f8e0c54ec6dec21229d5458e95",
+    "client": "1a912179283668f8e0c54ec6dec21229d5458e95"
+  },
+  "parameters": {
+    "proposals": 2,
+    "tasks_per_proposal": 6,
+    "dependency_stride": 2,
+    "explicit_sprints": 2,
+    "planned_per_proposal": 1
+  }
+}

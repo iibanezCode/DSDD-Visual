@@ -1,0 +1,39 @@
+{
+  "pin": "d598d18aa522a1152371d7b8d2ac8b72c1ed3383",
+  "tasks": 40,
+  "states": {
+    "integrated": 1,
+    "pending": 33,
+    "implemented": 1,
+    "planned": 1,
+    "implementing": 3,
+    "cancelled": 1
+  },
+  "dom_cards": 40,
+  "headers": [
+    "Repositorio / proposal",
+    "Pendiente · 33",
+    "Planificando · 0",
+    "Planificada · 1",
+    "Implementando · 3",
+    "Implementada · 1",
+    "Integrada · 1",
+    "Cancelada · 1"
+  ],
+  "phase_finding_visible": true,
+  "dependency_visible": true,
+  "console": {
+    "id": "f9ea8155-59bc-4f7f-9f72-9e7c45a857cb",
+    "ok": true,
+    "result": {
+      "entries": [],
+      "truncated": false
+    },
+    "_meta": {
+      "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+    }
+  },
+  "fixture_files_before": 407,
+  "fixture_files_after": 407,
+  "fixture_identical": true
+}

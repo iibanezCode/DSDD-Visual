@@ -1,0 +1,1128 @@
+{
+  "scenario": "hostil-completo",
+  "orca": {
+    "executable": "/Applications/Orca.app/Contents/Resources/bin/orca",
+    "runtime": "ready",
+    "version": "1.4.290"
+  },
+  "runs": [
+    {
+      "checks": [
+        {
+          "name": "pwned",
+          "expected": "undefined",
+          "actual": "undefined",
+          "pass": true
+        },
+        {
+          "name": "scripts",
+          "expected": 3,
+          "actual": 3,
+          "pass": true
+        },
+        {
+          "name": "dangerous_elements",
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        },
+        {
+          "name": "script_literal",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "document_width_equals_viewport@1400",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "document_width_equals_viewport@600",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "header_position",
+          "expected": "sticky",
+          "actual": "sticky",
+          "pass": true
+        },
+        {
+          "name": "lane_position",
+          "expected": "sticky",
+          "actual": "sticky",
+          "pass": true
+        },
+        {
+          "name": "offsets_within_border@1400",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "offsets_within_border@600",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "cards_positive",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "boards_scrolled",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "literal_product",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "injected_in_every_region",
+          "expected": true,
+          "actual": {
+            "board": true,
+            "harness": true,
+            "notices": true,
+            "product": true,
+            "report": true,
+            "zones": true
+          },
+          "pass": true
+        },
+        {
+          "name": "question_warning",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "console_errors",
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        }
+      ],
+      "measurements": {
+        "600": {
+          "bidi_visible": false,
+          "border_left": 1,
+          "border_top": 1,
+          "cards": 8,
+          "dangerous_elements": 0,
+          "document_width": 600,
+          "header_offset": 1,
+          "header_position": "sticky",
+          "lane_offset": 1,
+          "lane_position": "sticky",
+          "markers": {
+            "board": true,
+            "harness": true,
+            "notices": true,
+            "product": true,
+            "report": true,
+            "zones": true
+          },
+          "product_literal": true,
+          "pwned": "undefined",
+          "questionWarnings": 1,
+          "script_literal": true,
+          "scripts": 3,
+          "scrolled": true,
+          "viewport": 600,
+          "wide_zeros": true
+        },
+        "1400": {
+          "bidi_visible": false,
+          "border_left": 1,
+          "border_top": 1,
+          "cards": 8,
+          "dangerous_elements": 0,
+          "document_width": 1400,
+          "header_offset": 1,
+          "header_position": "sticky",
+          "lane_offset": 1,
+          "lane_position": "sticky",
+          "markers": {
+            "board": true,
+            "harness": true,
+            "notices": true,
+            "product": true,
+            "report": true,
+            "zones": true
+          },
+          "product_literal": true,
+          "pwned": "undefined",
+          "questionWarnings": 1,
+          "script_literal": true,
+          "scripts": 3,
+          "scrolled": true,
+          "viewport": 1400,
+          "wide_zeros": true
+        }
+      },
+      "signature": {
+        "pwned": "undefined",
+        "scripts": 3,
+        "dangerous_elements": 0,
+        "script_literal": true,
+        "bidi_visible": false,
+        "wide_zeros": true,
+        "width_ok": true,
+        "header_offset": 1,
+        "header_position": "sticky",
+        "lane_offset": 1,
+        "lane_position": "sticky",
+        "scrolled": true,
+        "markers": {
+          "board": true,
+          "harness": true,
+          "notices": true,
+          "product": true,
+          "report": true,
+          "zones": true
+        },
+        "questionWarnings": 1,
+        "cards_positive": true
+      },
+      "commands": [
+        {
+          "label": "tab-create",
+          "argv": [
+            "tab",
+            "create",
+            "--url",
+            "http://127.0.0.1:60363/",
+            "--worktree",
+            "path:/Users/igoribanez/Documents/Personal/DSDD-Visual"
+          ],
+          "result": {
+            "id": "390c9f3a-813a-4d03-898d-e45819ef7f7e",
+            "ok": true,
+            "result": {
+              "browserPageId": "92388f16-816a-431f-acdd-929f2b7dea37"
+            },
+            "_meta": {
+              "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+            }
+          }
+        },
+        {
+          "label": "wait-hostile",
+          "argv": [
+            "eval",
+            "--page",
+            "92388f16-816a-431f-acdd-929f2b7dea37",
+            "--expect-url",
+            "http://127.0.0.1:60363/",
+            "--expression",
+            "(()=>({p:document.querySelector('#product-name').textContent.includes('<script>alert(1)</script>'),c:document.querySelectorAll('.card').length}))()"
+          ],
+          "result": {
+            "id": "279e2267-8d0e-4432-9d57-5bef6cdf07a7",
+            "ok": true,
+            "result": {
+              "result": "{\"c\":8,\"p\":true}",
+              "origin": "http://127.0.0.1:60363/",
+              "browserPageId": "92388f16-816a-431f-acdd-929f2b7dea37",
+              "checkedUrl": "http://127.0.0.1:60363/"
+            },
+            "_meta": {
+              "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+            }
+          }
+        },
+        {
+          "label": "viewport-600",
+          "argv": [
+            "viewport",
+            "--page",
+            "92388f16-816a-431f-acdd-929f2b7dea37",
+            "--width",
+            "600",
+            "--height",
+            "800"
+          ]
+        },
+        {
+          "label": "hostile-600",
+          "argv": [
+            "eval",
+            "--page",
+            "92388f16-816a-431f-acdd-929f2b7dea37",
+            "--expect-url",
+            "http://127.0.0.1:60363/",
+            "--expression",
+            "(()=>{const b=document.querySelector('#board'),th=b.querySelector('thead th:nth-child(2)'),lane=b.querySelector('tbody th');b.scrollTo(200,150);const r=b.getBoundingClientRect(),tr=th.getBoundingClientRect(),lr=lane.getBoundingClientRect();const text=document.body.textContent;const out={pwned:typeof window.__pwned,scripts:document.scripts.length,dangerous_elements:document.querySelectorAll('img,iframe,a[href^=\\\"javascript\\\" i]').length,script_literal:text.includes('<script>alert(1)</script>'),bidi_visible:text.includes('\\u202e'),wide_zeros:text.includes('\\uff10\\uff10\\uff10\\uff10'),document_width:document.documentElement.scrollWidth,viewport:innerWidth,cards:document.querySelectorAll('.card').length,header_position:getComputedStyle(th).position,lane_position:getComputedStyle(lane).position,header_offset:Math.round(tr.top-r.top),lane_offset:Math.round(lr.left-r.left),border_top:b.clientTop,border_left:b.clientLeft,scrolled:Math.round(b.scrollLeft)>0&&Math.round(b.scrollTop)>0,product_literal:document.querySelector('#product-name').textContent.includes('<script>alert(1)</script>'),markers:{product:document.querySelector('#product-name').textContent.includes('<script>alert(1)</script>'),harness:document.querySelector('#harness-info').textContent.includes('<script>'),notices:document.querySelector('#banners').textContent.includes('<script>alert(1)</script>'),zones:document.querySelector('#zones').textContent.includes('<script>alert(1)</script>'),board:document.querySelector('#board').textContent.includes('<script>alert(1)</script>'),report:document.querySelector('#report').textContent.includes('<script>alert(1)</script>')},questionWarnings:document.querySelectorAll('.warning.aviso--question').length};b.scrollTo(0,0);return out})()"
+          ],
+          "result": {
+            "id": "7f50b01c-3775-48bc-8c53-df95f64742e1",
+            "ok": true,
+            "result": {
+              "result": "{\"bidi_visible\":false,\"border_left\":1,\"border_top\":1,\"cards\":8,\"dangerous_elements\":0,\"document_width\":600,\"header_offset\":1,\"header_position\":\"sticky\",\"lane_offset\":1,\"lane_position\":\"sticky\",\"markers\":{\"board\":true,\"harness\":true,\"notices\":true,\"product\":true,\"report\":true,\"zones\":true},\"product_literal\":true,\"pwned\":\"undefined\",\"questionWarnings\":1,\"script_literal\":true,\"scripts\":3,\"scrolled\":true,\"viewport\":600,\"wide_zeros\":true}",
+              "origin": "http://127.0.0.1:60363/",
+              "browserPageId": "92388f16-816a-431f-acdd-929f2b7dea37",
+              "checkedUrl": "http://127.0.0.1:60363/"
+            },
+            "_meta": {
+              "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+            }
+          }
+        },
+        {
+          "label": "screenshot-600",
+          "argv": [
+            "screenshot",
+            "--page",
+            "92388f16-816a-431f-acdd-929f2b7dea37"
+          ],
+          "result": {
+            "id": "824bcf80-a473-4637-a485-f53b0c061a8d",
+            "ok": true,
+            "result": {
+              "format": "png",
+              "path": "/var/folders/5r/jn4zj4ts61s7jhc5pz_jb1880000gn/T/orca-browser-screenshots/824bcf80-a473-4637-a485-f53b0c061a8d-screenshot.png",
+              "expiresAt": "2026-12-06T15:44:55.039Z"
+            },
+            "_meta": {
+              "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+            }
+          }
+        },
+        {
+          "label": "viewport-1400",
+          "argv": [
+            "viewport",
+            "--page",
+            "92388f16-816a-431f-acdd-929f2b7dea37",
+            "--width",
+            "1400",
+            "--height",
+            "800"
+          ]
+        },
+        {
+          "label": "hostile-1400",
+          "argv": [
+            "eval",
+            "--page",
+            "92388f16-816a-431f-acdd-929f2b7dea37",
+            "--expect-url",
+            "http://127.0.0.1:60363/",
+            "--expression",
+            "(()=>{const b=document.querySelector('#board'),th=b.querySelector('thead th:nth-child(2)'),lane=b.querySelector('tbody th');b.scrollTo(250,200);const r=b.getBoundingClientRect(),tr=th.getBoundingClientRect(),lr=lane.getBoundingClientRect();const text=document.body.textContent;const out={pwned:typeof window.__pwned,scripts:document.scripts.length,dangerous_elements:document.querySelectorAll('img,iframe,a[href^=\\\"javascript\\\" i]').length,script_literal:text.includes('<script>alert(1)</script>'),bidi_visible:text.includes('\\u202e'),wide_zeros:text.includes('\\uff10\\uff10\\uff10\\uff10'),document_width:document.documentElement.scrollWidth,viewport:innerWidth,cards:document.querySelectorAll('.card').length,header_position:getComputedStyle(th).position,lane_position:getComputedStyle(lane).position,header_offset:Math.round(tr.top-r.top),lane_offset:Math.round(lr.left-r.left),border_top:b.clientTop,border_left:b.clientLeft,scrolled:Math.round(b.scrollLeft)>0&&Math.round(b.scrollTop)>0,product_literal:document.querySelector('#product-name').textContent.includes('<script>alert(1)</script>'),markers:{product:document.querySelector('#product-name').textContent.includes('<script>alert(1)</script>'),harness:document.querySelector('#harness-info').textContent.includes('<script>'),notices:document.querySelector('#banners').textContent.includes('<script>alert(1)</script>'),zones:document.querySelector('#zones').textContent.includes('<script>alert(1)</script>'),board:document.querySelector('#board').textContent.includes('<script>alert(1)</script>'),report:document.querySelector('#report').textContent.includes('<script>alert(1)</script>')},questionWarnings:document.querySelectorAll('.warning.aviso--question').length};b.scrollTo(0,0);return out})()"
+          ],
+          "result": {
+            "id": "f79d6f88-24c5-4ce4-8119-d435442d394b",
+            "ok": true,
+            "result": {
+              "result": "{\"bidi_visible\":false,\"border_left\":1,\"border_top\":1,\"cards\":8,\"dangerous_elements\":0,\"document_width\":1400,\"header_offset\":1,\"header_position\":\"sticky\",\"lane_offset\":1,\"lane_position\":\"sticky\",\"markers\":{\"board\":true,\"harness\":true,\"notices\":true,\"product\":true,\"report\":true,\"zones\":true},\"product_literal\":true,\"pwned\":\"undefined\",\"questionWarnings\":1,\"script_literal\":true,\"scripts\":3,\"scrolled\":true,\"viewport\":1400,\"wide_zeros\":true}",
+              "origin": "http://127.0.0.1:60363/",
+              "browserPageId": "92388f16-816a-431f-acdd-929f2b7dea37",
+              "checkedUrl": "http://127.0.0.1:60363/"
+            },
+            "_meta": {
+              "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+            }
+          }
+        },
+        {
+          "label": "screenshot-1400",
+          "argv": [
+            "screenshot",
+            "--page",
+            "92388f16-816a-431f-acdd-929f2b7dea37"
+          ],
+          "result": {
+            "id": "9f763f42-40db-44ce-abc1-1f9be4402f41",
+            "ok": true,
+            "result": {
+              "format": "png",
+              "path": "/var/folders/5r/jn4zj4ts61s7jhc5pz_jb1880000gn/T/orca-browser-screenshots/9f763f42-40db-44ce-abc1-1f9be4402f41-screenshot.png",
+              "expiresAt": "2026-12-06T15:44:57.586Z"
+            },
+            "_meta": {
+              "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+            }
+          }
+        },
+        {
+          "label": "console",
+          "argv": [
+            "console",
+            "--page",
+            "92388f16-816a-431f-acdd-929f2b7dea37",
+            "--limit",
+            "100"
+          ],
+          "result": {
+            "id": "8ea3e939-f5bf-48a2-aea3-f8588cea568b",
+            "ok": true,
+            "result": {
+              "entries": [],
+              "truncated": false
+            },
+            "_meta": {
+              "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "checks": [
+        {
+          "name": "pwned",
+          "expected": "undefined",
+          "actual": "undefined",
+          "pass": true
+        },
+        {
+          "name": "scripts",
+          "expected": 3,
+          "actual": 3,
+          "pass": true
+        },
+        {
+          "name": "dangerous_elements",
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        },
+        {
+          "name": "script_literal",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "document_width_equals_viewport@1400",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "document_width_equals_viewport@600",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "header_position",
+          "expected": "sticky",
+          "actual": "sticky",
+          "pass": true
+        },
+        {
+          "name": "lane_position",
+          "expected": "sticky",
+          "actual": "sticky",
+          "pass": true
+        },
+        {
+          "name": "offsets_within_border@1400",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "offsets_within_border@600",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "cards_positive",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "boards_scrolled",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "literal_product",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "injected_in_every_region",
+          "expected": true,
+          "actual": {
+            "board": true,
+            "harness": true,
+            "notices": true,
+            "product": true,
+            "report": true,
+            "zones": true
+          },
+          "pass": true
+        },
+        {
+          "name": "question_warning",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "console_errors",
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        }
+      ],
+      "measurements": {
+        "600": {
+          "bidi_visible": false,
+          "border_left": 1,
+          "border_top": 1,
+          "cards": 8,
+          "dangerous_elements": 0,
+          "document_width": 600,
+          "header_offset": 1,
+          "header_position": "sticky",
+          "lane_offset": 1,
+          "lane_position": "sticky",
+          "markers": {
+            "board": true,
+            "harness": true,
+            "notices": true,
+            "product": true,
+            "report": true,
+            "zones": true
+          },
+          "product_literal": true,
+          "pwned": "undefined",
+          "questionWarnings": 1,
+          "script_literal": true,
+          "scripts": 3,
+          "scrolled": true,
+          "viewport": 600,
+          "wide_zeros": true
+        },
+        "1400": {
+          "bidi_visible": false,
+          "border_left": 1,
+          "border_top": 1,
+          "cards": 8,
+          "dangerous_elements": 0,
+          "document_width": 1400,
+          "header_offset": 1,
+          "header_position": "sticky",
+          "lane_offset": 1,
+          "lane_position": "sticky",
+          "markers": {
+            "board": true,
+            "harness": true,
+            "notices": true,
+            "product": true,
+            "report": true,
+            "zones": true
+          },
+          "product_literal": true,
+          "pwned": "undefined",
+          "questionWarnings": 1,
+          "script_literal": true,
+          "scripts": 3,
+          "scrolled": true,
+          "viewport": 1400,
+          "wide_zeros": true
+        }
+      },
+      "signature": {
+        "pwned": "undefined",
+        "scripts": 3,
+        "dangerous_elements": 0,
+        "script_literal": true,
+        "bidi_visible": false,
+        "wide_zeros": true,
+        "width_ok": true,
+        "header_offset": 1,
+        "header_position": "sticky",
+        "lane_offset": 1,
+        "lane_position": "sticky",
+        "scrolled": true,
+        "markers": {
+          "board": true,
+          "harness": true,
+          "notices": true,
+          "product": true,
+          "report": true,
+          "zones": true
+        },
+        "questionWarnings": 1,
+        "cards_positive": true
+      },
+      "commands": [
+        {
+          "label": "tab-create",
+          "argv": [
+            "tab",
+            "create",
+            "--url",
+            "http://127.0.0.1:60371/",
+            "--worktree",
+            "path:/Users/igoribanez/Documents/Personal/DSDD-Visual"
+          ],
+          "result": {
+            "id": "c50fbbd3-0e98-468c-b8e4-774332d4c8bd",
+            "ok": true,
+            "result": {
+              "browserPageId": "998c6451-c547-418d-933e-bbcdd49a0d0c"
+            },
+            "_meta": {
+              "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+            }
+          }
+        },
+        {
+          "label": "wait-hostile",
+          "argv": [
+            "eval",
+            "--page",
+            "998c6451-c547-418d-933e-bbcdd49a0d0c",
+            "--expect-url",
+            "http://127.0.0.1:60371/",
+            "--expression",
+            "(()=>({p:document.querySelector('#product-name').textContent.includes('<script>alert(1)</script>'),c:document.querySelectorAll('.card').length}))()"
+          ],
+          "result": {
+            "id": "fcb37e04-aa9e-4c88-944f-a592d65317d3",
+            "ok": true,
+            "result": {
+              "result": "{\"c\":8,\"p\":true}",
+              "origin": "http://127.0.0.1:60371/",
+              "browserPageId": "998c6451-c547-418d-933e-bbcdd49a0d0c",
+              "checkedUrl": "http://127.0.0.1:60371/"
+            },
+            "_meta": {
+              "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+            }
+          }
+        },
+        {
+          "label": "viewport-600",
+          "argv": [
+            "viewport",
+            "--page",
+            "998c6451-c547-418d-933e-bbcdd49a0d0c",
+            "--width",
+            "600",
+            "--height",
+            "800"
+          ]
+        },
+        {
+          "label": "hostile-600",
+          "argv": [
+            "eval",
+            "--page",
+            "998c6451-c547-418d-933e-bbcdd49a0d0c",
+            "--expect-url",
+            "http://127.0.0.1:60371/",
+            "--expression",
+            "(()=>{const b=document.querySelector('#board'),th=b.querySelector('thead th:nth-child(2)'),lane=b.querySelector('tbody th');b.scrollTo(200,150);const r=b.getBoundingClientRect(),tr=th.getBoundingClientRect(),lr=lane.getBoundingClientRect();const text=document.body.textContent;const out={pwned:typeof window.__pwned,scripts:document.scripts.length,dangerous_elements:document.querySelectorAll('img,iframe,a[href^=\\\"javascript\\\" i]').length,script_literal:text.includes('<script>alert(1)</script>'),bidi_visible:text.includes('\\u202e'),wide_zeros:text.includes('\\uff10\\uff10\\uff10\\uff10'),document_width:document.documentElement.scrollWidth,viewport:innerWidth,cards:document.querySelectorAll('.card').length,header_position:getComputedStyle(th).position,lane_position:getComputedStyle(lane).position,header_offset:Math.round(tr.top-r.top),lane_offset:Math.round(lr.left-r.left),border_top:b.clientTop,border_left:b.clientLeft,scrolled:Math.round(b.scrollLeft)>0&&Math.round(b.scrollTop)>0,product_literal:document.querySelector('#product-name').textContent.includes('<script>alert(1)</script>'),markers:{product:document.querySelector('#product-name').textContent.includes('<script>alert(1)</script>'),harness:document.querySelector('#harness-info').textContent.includes('<script>'),notices:document.querySelector('#banners').textContent.includes('<script>alert(1)</script>'),zones:document.querySelector('#zones').textContent.includes('<script>alert(1)</script>'),board:document.querySelector('#board').textContent.includes('<script>alert(1)</script>'),report:document.querySelector('#report').textContent.includes('<script>alert(1)</script>')},questionWarnings:document.querySelectorAll('.warning.aviso--question').length};b.scrollTo(0,0);return out})()"
+          ],
+          "result": {
+            "id": "e64ccf0e-49c7-459f-a210-5b6db6c190e1",
+            "ok": true,
+            "result": {
+              "result": "{\"bidi_visible\":false,\"border_left\":1,\"border_top\":1,\"cards\":8,\"dangerous_elements\":0,\"document_width\":600,\"header_offset\":1,\"header_position\":\"sticky\",\"lane_offset\":1,\"lane_position\":\"sticky\",\"markers\":{\"board\":true,\"harness\":true,\"notices\":true,\"product\":true,\"report\":true,\"zones\":true},\"product_literal\":true,\"pwned\":\"undefined\",\"questionWarnings\":1,\"script_literal\":true,\"scripts\":3,\"scrolled\":true,\"viewport\":600,\"wide_zeros\":true}",
+              "origin": "http://127.0.0.1:60371/",
+              "browserPageId": "998c6451-c547-418d-933e-bbcdd49a0d0c",
+              "checkedUrl": "http://127.0.0.1:60371/"
+            },
+            "_meta": {
+              "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+            }
+          }
+        },
+        {
+          "label": "screenshot-600",
+          "argv": [
+            "screenshot",
+            "--page",
+            "998c6451-c547-418d-933e-bbcdd49a0d0c"
+          ],
+          "result": {
+            "id": "742d624e-a1c1-464d-b960-81ffd5ef9408",
+            "ok": true,
+            "result": {
+              "format": "png",
+              "path": "/var/folders/5r/jn4zj4ts61s7jhc5pz_jb1880000gn/T/orca-browser-screenshots/742d624e-a1c1-464d-b960-81ffd5ef9408-screenshot.png",
+              "expiresAt": "2026-12-06T15:45:05.033Z"
+            },
+            "_meta": {
+              "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+            }
+          }
+        },
+        {
+          "label": "viewport-1400",
+          "argv": [
+            "viewport",
+            "--page",
+            "998c6451-c547-418d-933e-bbcdd49a0d0c",
+            "--width",
+            "1400",
+            "--height",
+            "800"
+          ]
+        },
+        {
+          "label": "hostile-1400",
+          "argv": [
+            "eval",
+            "--page",
+            "998c6451-c547-418d-933e-bbcdd49a0d0c",
+            "--expect-url",
+            "http://127.0.0.1:60371/",
+            "--expression",
+            "(()=>{const b=document.querySelector('#board'),th=b.querySelector('thead th:nth-child(2)'),lane=b.querySelector('tbody th');b.scrollTo(250,200);const r=b.getBoundingClientRect(),tr=th.getBoundingClientRect(),lr=lane.getBoundingClientRect();const text=document.body.textContent;const out={pwned:typeof window.__pwned,scripts:document.scripts.length,dangerous_elements:document.querySelectorAll('img,iframe,a[href^=\\\"javascript\\\" i]').length,script_literal:text.includes('<script>alert(1)</script>'),bidi_visible:text.includes('\\u202e'),wide_zeros:text.includes('\\uff10\\uff10\\uff10\\uff10'),document_width:document.documentElement.scrollWidth,viewport:innerWidth,cards:document.querySelectorAll('.card').length,header_position:getComputedStyle(th).position,lane_position:getComputedStyle(lane).position,header_offset:Math.round(tr.top-r.top),lane_offset:Math.round(lr.left-r.left),border_top:b.clientTop,border_left:b.clientLeft,scrolled:Math.round(b.scrollLeft)>0&&Math.round(b.scrollTop)>0,product_literal:document.querySelector('#product-name').textContent.includes('<script>alert(1)</script>'),markers:{product:document.querySelector('#product-name').textContent.includes('<script>alert(1)</script>'),harness:document.querySelector('#harness-info').textContent.includes('<script>'),notices:document.querySelector('#banners').textContent.includes('<script>alert(1)</script>'),zones:document.querySelector('#zones').textContent.includes('<script>alert(1)</script>'),board:document.querySelector('#board').textContent.includes('<script>alert(1)</script>'),report:document.querySelector('#report').textContent.includes('<script>alert(1)</script>')},questionWarnings:document.querySelectorAll('.warning.aviso--question').length};b.scrollTo(0,0);return out})()"
+          ],
+          "result": {
+            "id": "501a4be0-8f53-4f06-91ca-f9df728ac3f0",
+            "ok": true,
+            "result": {
+              "result": "{\"bidi_visible\":false,\"border_left\":1,\"border_top\":1,\"cards\":8,\"dangerous_elements\":0,\"document_width\":1400,\"header_offset\":1,\"header_position\":\"sticky\",\"lane_offset\":1,\"lane_position\":\"sticky\",\"markers\":{\"board\":true,\"harness\":true,\"notices\":true,\"product\":true,\"report\":true,\"zones\":true},\"product_literal\":true,\"pwned\":\"undefined\",\"questionWarnings\":1,\"script_literal\":true,\"scripts\":3,\"scrolled\":true,\"viewport\":1400,\"wide_zeros\":true}",
+              "origin": "http://127.0.0.1:60371/",
+              "browserPageId": "998c6451-c547-418d-933e-bbcdd49a0d0c",
+              "checkedUrl": "http://127.0.0.1:60371/"
+            },
+            "_meta": {
+              "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+            }
+          }
+        },
+        {
+          "label": "screenshot-1400",
+          "argv": [
+            "screenshot",
+            "--page",
+            "998c6451-c547-418d-933e-bbcdd49a0d0c"
+          ],
+          "result": {
+            "id": "659b16f4-496e-44bb-8755-9779e509ac80",
+            "ok": true,
+            "result": {
+              "format": "png",
+              "path": "/var/folders/5r/jn4zj4ts61s7jhc5pz_jb1880000gn/T/orca-browser-screenshots/659b16f4-496e-44bb-8755-9779e509ac80-screenshot.png",
+              "expiresAt": "2026-12-06T15:45:06.669Z"
+            },
+            "_meta": {
+              "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+            }
+          }
+        },
+        {
+          "label": "console",
+          "argv": [
+            "console",
+            "--page",
+            "998c6451-c547-418d-933e-bbcdd49a0d0c",
+            "--limit",
+            "100"
+          ],
+          "result": {
+            "id": "c6dcc95a-1a8a-480e-bc5d-c2b9210399cd",
+            "ok": true,
+            "result": {
+              "entries": [],
+              "truncated": false
+            },
+            "_meta": {
+              "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "checks": [
+        {
+          "name": "pwned",
+          "expected": "undefined",
+          "actual": "undefined",
+          "pass": true
+        },
+        {
+          "name": "scripts",
+          "expected": 3,
+          "actual": 3,
+          "pass": true
+        },
+        {
+          "name": "dangerous_elements",
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        },
+        {
+          "name": "script_literal",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "document_width_equals_viewport@1400",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "document_width_equals_viewport@600",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "header_position",
+          "expected": "sticky",
+          "actual": "sticky",
+          "pass": true
+        },
+        {
+          "name": "lane_position",
+          "expected": "sticky",
+          "actual": "sticky",
+          "pass": true
+        },
+        {
+          "name": "offsets_within_border@1400",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "offsets_within_border@600",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "cards_positive",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "boards_scrolled",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "literal_product",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "injected_in_every_region",
+          "expected": true,
+          "actual": {
+            "board": true,
+            "harness": true,
+            "notices": true,
+            "product": true,
+            "report": true,
+            "zones": true
+          },
+          "pass": true
+        },
+        {
+          "name": "question_warning",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "console_errors",
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        }
+      ],
+      "measurements": {
+        "600": {
+          "bidi_visible": false,
+          "border_left": 1,
+          "border_top": 1,
+          "cards": 8,
+          "dangerous_elements": 0,
+          "document_width": 600,
+          "header_offset": 1,
+          "header_position": "sticky",
+          "lane_offset": 1,
+          "lane_position": "sticky",
+          "markers": {
+            "board": true,
+            "harness": true,
+            "notices": true,
+            "product": true,
+            "report": true,
+            "zones": true
+          },
+          "product_literal": true,
+          "pwned": "undefined",
+          "questionWarnings": 1,
+          "script_literal": true,
+          "scripts": 3,
+          "scrolled": true,
+          "viewport": 600,
+          "wide_zeros": true
+        },
+        "1400": {
+          "bidi_visible": false,
+          "border_left": 1,
+          "border_top": 1,
+          "cards": 8,
+          "dangerous_elements": 0,
+          "document_width": 1400,
+          "header_offset": 1,
+          "header_position": "sticky",
+          "lane_offset": 1,
+          "lane_position": "sticky",
+          "markers": {
+            "board": true,
+            "harness": true,
+            "notices": true,
+            "product": true,
+            "report": true,
+            "zones": true
+          },
+          "product_literal": true,
+          "pwned": "undefined",
+          "questionWarnings": 1,
+          "script_literal": true,
+          "scripts": 3,
+          "scrolled": true,
+          "viewport": 1400,
+          "wide_zeros": true
+        }
+      },
+      "signature": {
+        "pwned": "undefined",
+        "scripts": 3,
+        "dangerous_elements": 0,
+        "script_literal": true,
+        "bidi_visible": false,
+        "wide_zeros": true,
+        "width_ok": true,
+        "header_offset": 1,
+        "header_position": "sticky",
+        "lane_offset": 1,
+        "lane_position": "sticky",
+        "scrolled": true,
+        "markers": {
+          "board": true,
+          "harness": true,
+          "notices": true,
+          "product": true,
+          "report": true,
+          "zones": true
+        },
+        "questionWarnings": 1,
+        "cards_positive": true
+      },
+      "commands": [
+        {
+          "label": "tab-create",
+          "argv": [
+            "tab",
+            "create",
+            "--url",
+            "http://127.0.0.1:60385/",
+            "--worktree",
+            "path:/Users/igoribanez/Documents/Personal/DSDD-Visual"
+          ],
+          "result": {
+            "id": "8e19d556-b0f8-423d-a33b-f1d7daf51f8d",
+            "ok": true,
+            "result": {
+              "browserPageId": "c1e5c1a6-09a6-41a7-ba72-47c0fa0614f7"
+            },
+            "_meta": {
+              "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+            }
+          }
+        },
+        {
+          "label": "wait-hostile",
+          "argv": [
+            "eval",
+            "--page",
+            "c1e5c1a6-09a6-41a7-ba72-47c0fa0614f7",
+            "--expect-url",
+            "http://127.0.0.1:60385/",
+            "--expression",
+            "(()=>({p:document.querySelector('#product-name').textContent.includes('<script>alert(1)</script>'),c:document.querySelectorAll('.card').length}))()"
+          ],
+          "result": {
+            "id": "9634369b-1fdc-4e15-8008-1892e82aea05",
+            "ok": true,
+            "result": {
+              "result": "{\"c\":8,\"p\":true}",
+              "origin": "http://127.0.0.1:60385/",
+              "browserPageId": "c1e5c1a6-09a6-41a7-ba72-47c0fa0614f7",
+              "checkedUrl": "http://127.0.0.1:60385/"
+            },
+            "_meta": {
+              "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+            }
+          }
+        },
+        {
+          "label": "viewport-600",
+          "argv": [
+            "viewport",
+            "--page",
+            "c1e5c1a6-09a6-41a7-ba72-47c0fa0614f7",
+            "--width",
+            "600",
+            "--height",
+            "800"
+          ]
+        },
+        {
+          "label": "hostile-600",
+          "argv": [
+            "eval",
+            "--page",
+            "c1e5c1a6-09a6-41a7-ba72-47c0fa0614f7",
+            "--expect-url",
+            "http://127.0.0.1:60385/",
+            "--expression",
+            "(()=>{const b=document.querySelector('#board'),th=b.querySelector('thead th:nth-child(2)'),lane=b.querySelector('tbody th');b.scrollTo(200,150);const r=b.getBoundingClientRect(),tr=th.getBoundingClientRect(),lr=lane.getBoundingClientRect();const text=document.body.textContent;const out={pwned:typeof window.__pwned,scripts:document.scripts.length,dangerous_elements:document.querySelectorAll('img,iframe,a[href^=\\\"javascript\\\" i]').length,script_literal:text.includes('<script>alert(1)</script>'),bidi_visible:text.includes('\\u202e'),wide_zeros:text.includes('\\uff10\\uff10\\uff10\\uff10'),document_width:document.documentElement.scrollWidth,viewport:innerWidth,cards:document.querySelectorAll('.card').length,header_position:getComputedStyle(th).position,lane_position:getComputedStyle(lane).position,header_offset:Math.round(tr.top-r.top),lane_offset:Math.round(lr.left-r.left),border_top:b.clientTop,border_left:b.clientLeft,scrolled:Math.round(b.scrollLeft)>0&&Math.round(b.scrollTop)>0,product_literal:document.querySelector('#product-name').textContent.includes('<script>alert(1)</script>'),markers:{product:document.querySelector('#product-name').textContent.includes('<script>alert(1)</script>'),harness:document.querySelector('#harness-info').textContent.includes('<script>'),notices:document.querySelector('#banners').textContent.includes('<script>alert(1)</script>'),zones:document.querySelector('#zones').textContent.includes('<script>alert(1)</script>'),board:document.querySelector('#board').textContent.includes('<script>alert(1)</script>'),report:document.querySelector('#report').textContent.includes('<script>alert(1)</script>')},questionWarnings:document.querySelectorAll('.warning.aviso--question').length};b.scrollTo(0,0);return out})()"
+          ],
+          "result": {
+            "id": "888fe703-c9bf-45cd-be5c-c88859f8367c",
+            "ok": true,
+            "result": {
+              "result": "{\"bidi_visible\":false,\"border_left\":1,\"border_top\":1,\"cards\":8,\"dangerous_elements\":0,\"document_width\":600,\"header_offset\":1,\"header_position\":\"sticky\",\"lane_offset\":1,\"lane_position\":\"sticky\",\"markers\":{\"board\":true,\"harness\":true,\"notices\":true,\"product\":true,\"report\":true,\"zones\":true},\"product_literal\":true,\"pwned\":\"undefined\",\"questionWarnings\":1,\"script_literal\":true,\"scripts\":3,\"scrolled\":true,\"viewport\":600,\"wide_zeros\":true}",
+              "origin": "http://127.0.0.1:60385/",
+              "browserPageId": "c1e5c1a6-09a6-41a7-ba72-47c0fa0614f7",
+              "checkedUrl": "http://127.0.0.1:60385/"
+            },
+            "_meta": {
+              "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+            }
+          }
+        },
+        {
+          "label": "screenshot-600",
+          "argv": [
+            "screenshot",
+            "--page",
+            "c1e5c1a6-09a6-41a7-ba72-47c0fa0614f7"
+          ],
+          "result": {
+            "id": "bf743332-0d4c-4476-a6f0-124097bbc0f6",
+            "ok": true,
+            "result": {
+              "format": "png",
+              "path": "/var/folders/5r/jn4zj4ts61s7jhc5pz_jb1880000gn/T/orca-browser-screenshots/bf743332-0d4c-4476-a6f0-124097bbc0f6-screenshot.png",
+              "expiresAt": "2026-12-06T15:45:14.535Z"
+            },
+            "_meta": {
+              "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+            }
+          }
+        },
+        {
+          "label": "viewport-1400",
+          "argv": [
+            "viewport",
+            "--page",
+            "c1e5c1a6-09a6-41a7-ba72-47c0fa0614f7",
+            "--width",
+            "1400",
+            "--height",
+            "800"
+          ]
+        },
+        {
+          "label": "hostile-1400",
+          "argv": [
+            "eval",
+            "--page",
+            "c1e5c1a6-09a6-41a7-ba72-47c0fa0614f7",
+            "--expect-url",
+            "http://127.0.0.1:60385/",
+            "--expression",
+            "(()=>{const b=document.querySelector('#board'),th=b.querySelector('thead th:nth-child(2)'),lane=b.querySelector('tbody th');b.scrollTo(250,200);const r=b.getBoundingClientRect(),tr=th.getBoundingClientRect(),lr=lane.getBoundingClientRect();const text=document.body.textContent;const out={pwned:typeof window.__pwned,scripts:document.scripts.length,dangerous_elements:document.querySelectorAll('img,iframe,a[href^=\\\"javascript\\\" i]').length,script_literal:text.includes('<script>alert(1)</script>'),bidi_visible:text.includes('\\u202e'),wide_zeros:text.includes('\\uff10\\uff10\\uff10\\uff10'),document_width:document.documentElement.scrollWidth,viewport:innerWidth,cards:document.querySelectorAll('.card').length,header_position:getComputedStyle(th).position,lane_position:getComputedStyle(lane).position,header_offset:Math.round(tr.top-r.top),lane_offset:Math.round(lr.left-r.left),border_top:b.clientTop,border_left:b.clientLeft,scrolled:Math.round(b.scrollLeft)>0&&Math.round(b.scrollTop)>0,product_literal:document.querySelector('#product-name').textContent.includes('<script>alert(1)</script>'),markers:{product:document.querySelector('#product-name').textContent.includes('<script>alert(1)</script>'),harness:document.querySelector('#harness-info').textContent.includes('<script>'),notices:document.querySelector('#banners').textContent.includes('<script>alert(1)</script>'),zones:document.querySelector('#zones').textContent.includes('<script>alert(1)</script>'),board:document.querySelector('#board').textContent.includes('<script>alert(1)</script>'),report:document.querySelector('#report').textContent.includes('<script>alert(1)</script>')},questionWarnings:document.querySelectorAll('.warning.aviso--question').length};b.scrollTo(0,0);return out})()"
+          ],
+          "result": {
+            "id": "2f4eba5b-48eb-4f32-b8c7-13ea06ad44fa",
+            "ok": true,
+            "result": {
+              "result": "{\"bidi_visible\":false,\"border_left\":1,\"border_top\":1,\"cards\":8,\"dangerous_elements\":0,\"document_width\":1400,\"header_offset\":1,\"header_position\":\"sticky\",\"lane_offset\":1,\"lane_position\":\"sticky\",\"markers\":{\"board\":true,\"harness\":true,\"notices\":true,\"product\":true,\"report\":true,\"zones\":true},\"product_literal\":true,\"pwned\":\"undefined\",\"questionWarnings\":1,\"script_literal\":true,\"scripts\":3,\"scrolled\":true,\"viewport\":1400,\"wide_zeros\":true}",
+              "origin": "http://127.0.0.1:60385/",
+              "browserPageId": "c1e5c1a6-09a6-41a7-ba72-47c0fa0614f7",
+              "checkedUrl": "http://127.0.0.1:60385/"
+            },
+            "_meta": {
+              "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+            }
+          }
+        },
+        {
+          "label": "screenshot-1400",
+          "argv": [
+            "screenshot",
+            "--page",
+            "c1e5c1a6-09a6-41a7-ba72-47c0fa0614f7"
+          ],
+          "result": {
+            "id": "ac0926a7-0b55-4b7f-baf7-4e186f0ff3a5",
+            "ok": true,
+            "result": {
+              "format": "png",
+              "path": "/var/folders/5r/jn4zj4ts61s7jhc5pz_jb1880000gn/T/orca-browser-screenshots/ac0926a7-0b55-4b7f-baf7-4e186f0ff3a5-screenshot.png",
+              "expiresAt": "2026-12-06T15:45:17.087Z"
+            },
+            "_meta": {
+              "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+            }
+          }
+        },
+        {
+          "label": "console",
+          "argv": [
+            "console",
+            "--page",
+            "c1e5c1a6-09a6-41a7-ba72-47c0fa0614f7",
+            "--limit",
+            "100"
+          ],
+          "result": {
+            "id": "16c67bd9-88c8-43a4-a429-2677f498852c",
+            "ok": true,
+            "result": {
+              "entries": [],
+              "truncated": false
+            },
+            "_meta": {
+              "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "error": null,
+  "repetitions_identical": true
+}

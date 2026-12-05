@@ -1,0 +1,147 @@
+[
+  {
+    "example": "snapshot-examples/invalid/bad-findings-status.json",
+    "result": "rejected: $.proposals[].findings_status: enum",
+    "expected": "invalid"
+  },
+  {
+    "example": "snapshot-examples/invalid/bad-opening.json",
+    "result": "rejected: $.opening: type",
+    "expected": "invalid"
+  },
+  {
+    "example": "snapshot-examples/invalid/bad-operation-links.json",
+    "result": "rejected: $.tasks[].operations: type",
+    "expected": "invalid"
+  },
+  {
+    "example": "snapshot-examples/invalid/bad-operations.json",
+    "result": "rejected: $.operations: type",
+    "expected": "invalid"
+  },
+  {
+    "example": "snapshot-examples/invalid/bad-phase-findings.json",
+    "result": "rejected: $.tasks[].phase_findings: type",
+    "expected": "invalid"
+  },
+  {
+    "example": "snapshot-examples/invalid/blockers-array.json",
+    "result": "rejected: $.tasks[].blockers[].kind: enum",
+    "expected": "invalid"
+  },
+  {
+    "example": "snapshot-examples/invalid/component-status.json",
+    "result": "rejected: $.components.tasks.status: enum",
+    "expected": "invalid"
+  },
+  {
+    "example": "snapshot-examples/invalid/duplicate-key.json",
+    "result": "rejected: $.tasks: duplicate key",
+    "expected": "invalid"
+  },
+  {
+    "example": "snapshot-examples/invalid/error-missing-scope.json",
+    "result": "rejected: $.components.tasks.errors[].scope: required",
+    "expected": "invalid"
+  },
+  {
+    "example": "snapshot-examples/invalid/invariant-action.json",
+    "result": "rejected: $.tasks[]: action invariant",
+    "expected": "invalid"
+  },
+  {
+    "example": "snapshot-examples/invalid/invariant-blockers.json",
+    "result": "rejected: $.tasks[]: blockers invariant",
+    "expected": "invalid"
+  },
+  {
+    "example": "snapshot-examples/invalid/invariant-error.json",
+    "result": "rejected: $.tasks[]: oneOf",
+    "expected": "invalid"
+  },
+  {
+    "example": "snapshot-examples/invalid/invariant-phases.json",
+    "result": "rejected: $.tasks[]: phases invariant",
+    "expected": "invalid"
+  },
+  {
+    "example": "snapshot-examples/invalid/missing-consistency.json",
+    "result": "rejected: $.consistency: required",
+    "expected": "invalid"
+  },
+  {
+    "example": "snapshot-examples/invalid/missing-plan-status.json",
+    "result": "rejected: $.tasks[].plan_status: required",
+    "expected": "invalid"
+  },
+  {
+    "example": "snapshot-examples/invalid/missing-product.json",
+    "result": "rejected: $.product: required",
+    "expected": "invalid"
+  },
+  {
+    "example": "snapshot-examples/invalid/phase-ready.json",
+    "result": "rejected: $.tasks[].phases.ready: additionalProperties",
+    "expected": "invalid"
+  },
+  {
+    "example": "snapshot-examples/invalid/unknown-blocker-kind.json",
+    "result": "rejected: $.tasks[].blockers[].kind: enum",
+    "expected": "invalid"
+  },
+  {
+    "example": "snapshot-examples/invalid/unsupported-version.json",
+    "result": "rejected: $.schema.version: const",
+    "expected": "invalid"
+  },
+  {
+    "example": "snapshot-examples/invalid/wrong-type.json",
+    "result": "rejected: $.duration_ms: type",
+    "expected": "invalid"
+  },
+  {
+    "example": "snapshot-examples/partial/draft-error.json",
+    "result": "accepted",
+    "expected": "partial"
+  },
+  {
+    "example": "snapshot-examples/partial/operation-error.json",
+    "result": "accepted",
+    "expected": "partial"
+  },
+  {
+    "example": "snapshot-examples/partial/proposal.json",
+    "result": "accepted",
+    "expected": "partial"
+  },
+  {
+    "example": "snapshot-examples/partial/release.json",
+    "result": "accepted",
+    "expected": "partial"
+  },
+  {
+    "example": "snapshot-examples/partial/task.json",
+    "result": "accepted",
+    "expected": "partial"
+  },
+  {
+    "example": "snapshot-examples/valid/empty.json",
+    "result": "accepted",
+    "expected": "valid"
+  },
+  {
+    "example": "snapshot-examples/valid/explicit.json",
+    "result": "accepted",
+    "expected": "valid"
+  },
+  {
+    "example": "snapshot-examples/valid/f2-derived.json",
+    "result": "accepted",
+    "expected": "valid"
+  },
+  {
+    "example": "snapshot-examples/valid/implicit.json",
+    "result": "accepted",
+    "expected": "valid"
+  }
+]

@@ -1,0 +1,978 @@
+{
+  "product": "fixture",
+  "proposal": null,
+  "task": null,
+  "repo": null,
+  "harness": {
+    "recorded": {
+      "version": "0.1.0",
+      "local_changes": false
+    },
+    "executed": {
+      "version": "0.1.0",
+      "local_changes": false
+    },
+    "version_changed": false
+  },
+  "spec_modules": {},
+  "tasks": [
+    {
+      "proposal": "alpha",
+      "task": "T01",
+      "repo": "server",
+      "state": "integrated",
+      "commit": "80c5f738d3646c57701d82dea447ed96d111e7fe",
+      "blockers": []
+    },
+    {
+      "proposal": "alpha",
+      "task": "T02",
+      "repo": "client",
+      "state": "pending",
+      "commit": null,
+      "blockers": [],
+      "action": {
+        "id": "plan/alpha/T02/client",
+        "command": "workflow.py plan alpha T02 client",
+        "reason": "T02 is pending in client"
+      }
+    },
+    {
+      "proposal": "alpha",
+      "task": "T03",
+      "repo": "server",
+      "state": "implemented",
+      "commit": "a315cd7be86e78dd1b1f5b92759f41f19d94708a",
+      "blockers": [],
+      "action": {
+        "id": "integrate/alpha/T03/server",
+        "command": "workflow.py integrate alpha T03 server",
+        "reason": "T03 is implemented in server"
+      }
+    },
+    {
+      "proposal": "alpha",
+      "task": "T04",
+      "repo": "client",
+      "state": "pending",
+      "commit": null,
+      "blockers": [],
+      "action": {
+        "id": "plan/alpha/T04/client",
+        "command": "workflow.py plan alpha T04 client",
+        "reason": "T04 is pending in client"
+      }
+    },
+    {
+      "proposal": "alpha",
+      "task": "T05",
+      "repo": "server",
+      "state": "planned",
+      "commit": "425ac86c76c2be9d08f21d996c5acd2f396a972d",
+      "blockers": [],
+      "action": {
+        "id": "implement/alpha/T05/server",
+        "command": "workflow.py implement alpha T05 server",
+        "reason": "T05 is planned in server"
+      }
+    },
+    {
+      "proposal": "alpha",
+      "task": "T06",
+      "repo": "client",
+      "state": "pending",
+      "commit": null,
+      "blockers": [],
+      "action": {
+        "id": "plan/alpha/T06/client",
+        "command": "workflow.py plan alpha T06 client",
+        "reason": "T06 is pending in client"
+      }
+    },
+    {
+      "proposal": "alpha",
+      "task": "T07",
+      "repo": "server",
+      "state": "implementing",
+      "commit": "1c6db5271fb4fba5859018c6257aaeb9e2ba4094",
+      "blockers": [],
+      "action": {
+        "id": "implement/alpha/T07/server",
+        "command": "workflow.py implement alpha T07 server",
+        "reason": "T07 is implementing in server"
+      }
+    },
+    {
+      "proposal": "alpha",
+      "task": "T08",
+      "repo": "client",
+      "state": "pending",
+      "commit": null,
+      "blockers": [],
+      "action": {
+        "id": "plan/alpha/T08/client",
+        "command": "workflow.py plan alpha T08 client",
+        "reason": "T08 is pending in client"
+      }
+    },
+    {
+      "proposal": "alpha",
+      "task": "T09",
+      "repo": "server",
+      "state": "implementing",
+      "commit": "de80bc20a241838b293f94e361f56488c4553cdd",
+      "blockers": [],
+      "action": {
+        "id": "implement/alpha/T09/server",
+        "command": "workflow.py implement alpha T09 server",
+        "reason": "T09 is implementing in server"
+      }
+    },
+    {
+      "proposal": "alpha",
+      "task": "T10",
+      "repo": "client",
+      "state": "pending",
+      "commit": null,
+      "blockers": [],
+      "action": {
+        "id": "plan/alpha/T10/client",
+        "command": "workflow.py plan alpha T10 client",
+        "reason": "T10 is pending in client"
+      }
+    },
+    {
+      "proposal": "alpha",
+      "task": "T11",
+      "repo": "server",
+      "state": "pending",
+      "commit": null,
+      "blockers": [
+        {
+          "message": "T09 must be implemented in server",
+          "actor": "Release owner"
+        }
+      ]
+    },
+    {
+      "proposal": "alpha",
+      "task": "T12",
+      "repo": "client",
+      "state": "pending",
+      "commit": null,
+      "blockers": [],
+      "action": {
+        "id": "plan/alpha/T12/client",
+        "command": "workflow.py plan alpha T12 client",
+        "reason": "T12 is pending in client"
+      }
+    },
+    {
+      "proposal": "alpha",
+      "task": "T13",
+      "repo": "server",
+      "state": "pending",
+      "commit": null,
+      "blockers": [
+        {
+          "message": "T09 must be implemented in server",
+          "actor": "Release owner"
+        }
+      ]
+    },
+    {
+      "proposal": "alpha",
+      "task": "T14",
+      "repo": "client",
+      "state": "pending",
+      "commit": null,
+      "blockers": [],
+      "action": {
+        "id": "plan/alpha/T14/client",
+        "command": "workflow.py plan alpha T14 client",
+        "reason": "T14 is pending in client"
+      }
+    },
+    {
+      "proposal": "alpha",
+      "task": "T15",
+      "repo": "server",
+      "state": "pending",
+      "commit": null,
+      "blockers": [
+        {
+          "message": "T09 must be implemented in server",
+          "actor": "Release owner"
+        }
+      ]
+    },
+    {
+      "proposal": "alpha",
+      "task": "T16",
+      "repo": "client",
+      "state": "pending",
+      "commit": null,
+      "blockers": [],
+      "action": {
+        "id": "plan/alpha/T16/client",
+        "command": "workflow.py plan alpha T16 client",
+        "reason": "T16 is pending in client"
+      }
+    },
+    {
+      "proposal": "alpha",
+      "task": "T17",
+      "repo": "server",
+      "state": "pending",
+      "commit": null,
+      "blockers": [
+        {
+          "message": "T09 must be implemented in server",
+          "actor": "Release owner"
+        }
+      ]
+    },
+    {
+      "proposal": "alpha",
+      "task": "T18",
+      "repo": "client",
+      "state": "pending",
+      "commit": null,
+      "blockers": [],
+      "action": {
+        "id": "plan/alpha/T18/client",
+        "command": "workflow.py plan alpha T18 client",
+        "reason": "T18 is pending in client"
+      }
+    },
+    {
+      "proposal": "alpha",
+      "task": "T19",
+      "repo": "server",
+      "state": "pending",
+      "commit": null,
+      "blockers": [
+        {
+          "message": "T09 must be implemented in server",
+          "actor": "Release owner"
+        }
+      ]
+    },
+    {
+      "proposal": "alpha",
+      "task": "T20",
+      "repo": "client",
+      "state": "pending",
+      "commit": null,
+      "blockers": [],
+      "action": {
+        "id": "plan/alpha/T20/client",
+        "command": "workflow.py plan alpha T20 client",
+        "reason": "T20 is pending in client"
+      }
+    },
+    {
+      "proposal": "beta",
+      "task": "T01",
+      "repo": "server",
+      "state": "implementing",
+      "commit": "a9e6be2a8b5e3c73d5ffe568326bf0b096da82f8",
+      "blockers": [],
+      "action": {
+        "id": "implement/beta/T01/server",
+        "command": "workflow.py implement beta T01 server",
+        "reason": "T01 is implementing in server"
+      }
+    },
+    {
+      "proposal": "beta",
+      "task": "T02",
+      "repo": "client",
+      "state": "pending",
+      "commit": null,
+      "blockers": [],
+      "action": {
+        "id": "plan/beta/T02/client",
+        "command": "workflow.py plan beta T02 client",
+        "reason": "T02 is pending in client"
+      }
+    },
+    {
+      "proposal": "beta",
+      "task": "T03",
+      "repo": "server",
+      "state": "pending",
+      "commit": null,
+      "blockers": [],
+      "action": {
+        "id": "plan/beta/T03/server",
+        "command": "workflow.py plan beta T03 server",
+        "reason": "T03 is pending in server"
+      }
+    },
+    {
+      "proposal": "beta",
+      "task": "T04",
+      "repo": "client",
+      "state": "pending",
+      "commit": null,
+      "blockers": [],
+      "action": {
+        "id": "plan/beta/T04/client",
+        "command": "workflow.py plan beta T04 client",
+        "reason": "T04 is pending in client"
+      }
+    },
+    {
+      "proposal": "beta",
+      "task": "T05",
+      "repo": "server",
+      "state": "pending",
+      "commit": null,
+      "blockers": [],
+      "action": {
+        "id": "plan/beta/T05/server",
+        "command": "workflow.py plan beta T05 server",
+        "reason": "T05 is pending in server"
+      }
+    },
+    {
+      "proposal": "beta",
+      "task": "T06",
+      "repo": "client",
+      "state": "pending",
+      "commit": null,
+      "blockers": [],
+      "action": {
+        "id": "plan/beta/T06/client",
+        "command": "workflow.py plan beta T06 client",
+        "reason": "T06 is pending in client"
+      }
+    },
+    {
+      "proposal": "beta",
+      "task": "T07",
+      "repo": "server",
+      "state": "pending",
+      "commit": null,
+      "blockers": [],
+      "action": {
+        "id": "plan/beta/T07/server",
+        "command": "workflow.py plan beta T07 server",
+        "reason": "T07 is pending in server"
+      }
+    },
+    {
+      "proposal": "beta",
+      "task": "T08",
+      "repo": "client",
+      "state": "pending",
+      "commit": null,
+      "blockers": [],
+      "action": {
+        "id": "plan/beta/T08/client",
+        "command": "workflow.py plan beta T08 client",
+        "reason": "T08 is pending in client"
+      }
+    },
+    {
+      "proposal": "beta",
+      "task": "T09",
+      "repo": "server",
+      "state": "pending",
+      "commit": null,
+      "blockers": [],
+      "action": {
+        "id": "plan/beta/T09/server",
+        "command": "workflow.py plan beta T09 server",
+        "reason": "T09 is pending in server"
+      }
+    },
+    {
+      "proposal": "beta",
+      "task": "T10",
+      "repo": "client",
+      "state": "pending",
+      "commit": null,
+      "blockers": [],
+      "action": {
+        "id": "plan/beta/T10/client",
+        "command": "workflow.py plan beta T10 client",
+        "reason": "T10 is pending in client"
+      }
+    },
+    {
+      "proposal": "beta",
+      "task": "T11",
+      "repo": "server",
+      "state": "pending",
+      "commit": null,
+      "blockers": [
+        {
+          "message": "T09 must be implemented in server",
+          "actor": "Release owner"
+        }
+      ]
+    },
+    {
+      "proposal": "beta",
+      "task": "T12",
+      "repo": "client",
+      "state": "pending",
+      "commit": null,
+      "blockers": [],
+      "action": {
+        "id": "plan/beta/T12/client",
+        "command": "workflow.py plan beta T12 client",
+        "reason": "T12 is pending in client"
+      }
+    },
+    {
+      "proposal": "beta",
+      "task": "T13",
+      "repo": "server",
+      "state": "pending",
+      "commit": null,
+      "blockers": [
+        {
+          "message": "T09 must be implemented in server",
+          "actor": "Release owner"
+        }
+      ]
+    },
+    {
+      "proposal": "beta",
+      "task": "T14",
+      "repo": "client",
+      "state": "pending",
+      "commit": null,
+      "blockers": [],
+      "action": {
+        "id": "plan/beta/T14/client",
+        "command": "workflow.py plan beta T14 client",
+        "reason": "T14 is pending in client"
+      }
+    },
+    {
+      "proposal": "beta",
+      "task": "T15",
+      "repo": "server",
+      "state": "pending",
+      "commit": null,
+      "blockers": [
+        {
+          "message": "T09 must be implemented in server",
+          "actor": "Release owner"
+        }
+      ]
+    },
+    {
+      "proposal": "beta",
+      "task": "T16",
+      "repo": "client",
+      "state": "pending",
+      "commit": null,
+      "blockers": [],
+      "action": {
+        "id": "plan/beta/T16/client",
+        "command": "workflow.py plan beta T16 client",
+        "reason": "T16 is pending in client"
+      }
+    },
+    {
+      "proposal": "beta",
+      "task": "T17",
+      "repo": "server",
+      "state": "pending",
+      "commit": null,
+      "blockers": [
+        {
+          "message": "T09 must be implemented in server",
+          "actor": "Release owner"
+        }
+      ]
+    },
+    {
+      "proposal": "beta",
+      "task": "T18",
+      "repo": "client",
+      "state": "pending",
+      "commit": null,
+      "blockers": [],
+      "action": {
+        "id": "plan/beta/T18/client",
+        "command": "workflow.py plan beta T18 client",
+        "reason": "T18 is pending in client"
+      }
+    },
+    {
+      "proposal": "beta",
+      "task": "T19",
+      "repo": "server",
+      "state": "pending",
+      "commit": null,
+      "blockers": [
+        {
+          "message": "T09 must be implemented in server",
+          "actor": "Release owner"
+        }
+      ]
+    },
+    {
+      "proposal": "beta",
+      "task": "T20",
+      "repo": "client",
+      "state": "cancelled",
+      "commit": null,
+      "blockers": []
+    }
+  ],
+  "sprints": [
+    {
+      "proposal": "alpha",
+      "sprints": [
+        {
+          "id": "sprint-1",
+          "implicit": false,
+          "tasks": [
+            {
+              "task": "T01",
+              "repo": "server",
+              "state": "integrated",
+              "commit": "80c5f738d3646c57701d82dea447ed96d111e7fe"
+            },
+            {
+              "task": "T02",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T03",
+              "repo": "server",
+              "state": "implemented",
+              "commit": "a315cd7be86e78dd1b1f5b92759f41f19d94708a"
+            },
+            {
+              "task": "T04",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T05",
+              "repo": "server",
+              "state": "planned",
+              "commit": "425ac86c76c2be9d08f21d996c5acd2f396a972d"
+            },
+            {
+              "task": "T06",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T07",
+              "repo": "server",
+              "state": "implementing",
+              "commit": "1c6db5271fb4fba5859018c6257aaeb9e2ba4094"
+            },
+            {
+              "task": "T08",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T09",
+              "repo": "server",
+              "state": "implementing",
+              "commit": "de80bc20a241838b293f94e361f56488c4553cdd"
+            },
+            {
+              "task": "T10",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            }
+          ],
+          "ready_to_test": false,
+          "commits": {
+            "server": {
+              "sha": "80c5f738d3646c57701d82dea447ed96d111e7fe",
+              "includes_later_sprint": false
+            }
+          }
+        },
+        {
+          "id": "sprint-2",
+          "implicit": false,
+          "tasks": [
+            {
+              "task": "T11",
+              "repo": "server",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T12",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T13",
+              "repo": "server",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T14",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T15",
+              "repo": "server",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T16",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T17",
+              "repo": "server",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T18",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T19",
+              "repo": "server",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T20",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            }
+          ],
+          "ready_to_test": false,
+          "commits": {}
+        }
+      ]
+    },
+    {
+      "proposal": "beta",
+      "sprints": [
+        {
+          "id": "implicit",
+          "implicit": true,
+          "tasks": [
+            {
+              "task": "T01",
+              "repo": "server",
+              "state": "implementing",
+              "commit": "a9e6be2a8b5e3c73d5ffe568326bf0b096da82f8"
+            },
+            {
+              "task": "T02",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T03",
+              "repo": "server",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T04",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T05",
+              "repo": "server",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T06",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T07",
+              "repo": "server",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T08",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T09",
+              "repo": "server",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T10",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T11",
+              "repo": "server",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T12",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T13",
+              "repo": "server",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T14",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T15",
+              "repo": "server",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T16",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T17",
+              "repo": "server",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T18",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T19",
+              "repo": "server",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T20",
+              "repo": "client",
+              "state": "cancelled",
+              "commit": null
+            }
+          ],
+          "ready_to_test": false,
+          "commits": {}
+        }
+      ]
+    }
+  ],
+  "operations": [],
+  "actions": [
+    {
+      "id": "plan/alpha/T02/client",
+      "command": "workflow.py plan alpha T02 client",
+      "reason": "T02 is pending in client"
+    },
+    {
+      "id": "plan/alpha/T04/client",
+      "command": "workflow.py plan alpha T04 client",
+      "reason": "T04 is pending in client"
+    },
+    {
+      "id": "plan/alpha/T06/client",
+      "command": "workflow.py plan alpha T06 client",
+      "reason": "T06 is pending in client"
+    },
+    {
+      "id": "plan/alpha/T08/client",
+      "command": "workflow.py plan alpha T08 client",
+      "reason": "T08 is pending in client"
+    },
+    {
+      "id": "plan/alpha/T10/client",
+      "command": "workflow.py plan alpha T10 client",
+      "reason": "T10 is pending in client"
+    },
+    {
+      "id": "plan/alpha/T12/client",
+      "command": "workflow.py plan alpha T12 client",
+      "reason": "T12 is pending in client"
+    },
+    {
+      "id": "plan/alpha/T14/client",
+      "command": "workflow.py plan alpha T14 client",
+      "reason": "T14 is pending in client"
+    },
+    {
+      "id": "plan/alpha/T16/client",
+      "command": "workflow.py plan alpha T16 client",
+      "reason": "T16 is pending in client"
+    },
+    {
+      "id": "plan/alpha/T18/client",
+      "command": "workflow.py plan alpha T18 client",
+      "reason": "T18 is pending in client"
+    },
+    {
+      "id": "plan/alpha/T20/client",
+      "command": "workflow.py plan alpha T20 client",
+      "reason": "T20 is pending in client"
+    },
+    {
+      "id": "plan/beta/T02/client",
+      "command": "workflow.py plan beta T02 client",
+      "reason": "T02 is pending in client"
+    },
+    {
+      "id": "plan/beta/T03/server",
+      "command": "workflow.py plan beta T03 server",
+      "reason": "T03 is pending in server"
+    },
+    {
+      "id": "plan/beta/T04/client",
+      "command": "workflow.py plan beta T04 client",
+      "reason": "T04 is pending in client"
+    },
+    {
+      "id": "plan/beta/T05/server",
+      "command": "workflow.py plan beta T05 server",
+      "reason": "T05 is pending in server"
+    },
+    {
+      "id": "plan/beta/T06/client",
+      "command": "workflow.py plan beta T06 client",
+      "reason": "T06 is pending in client"
+    },
+    {
+      "id": "plan/beta/T07/server",
+      "command": "workflow.py plan beta T07 server",
+      "reason": "T07 is pending in server"
+    },
+    {
+      "id": "plan/beta/T08/client",
+      "command": "workflow.py plan beta T08 client",
+      "reason": "T08 is pending in client"
+    },
+    {
+      "id": "plan/beta/T09/server",
+      "command": "workflow.py plan beta T09 server",
+      "reason": "T09 is pending in server"
+    },
+    {
+      "id": "plan/beta/T10/client",
+      "command": "workflow.py plan beta T10 client",
+      "reason": "T10 is pending in client"
+    },
+    {
+      "id": "plan/beta/T12/client",
+      "command": "workflow.py plan beta T12 client",
+      "reason": "T12 is pending in client"
+    },
+    {
+      "id": "plan/beta/T14/client",
+      "command": "workflow.py plan beta T14 client",
+      "reason": "T14 is pending in client"
+    },
+    {
+      "id": "plan/beta/T16/client",
+      "command": "workflow.py plan beta T16 client",
+      "reason": "T16 is pending in client"
+    },
+    {
+      "id": "plan/beta/T18/client",
+      "command": "workflow.py plan beta T18 client",
+      "reason": "T18 is pending in client"
+    },
+    {
+      "id": "integrate/alpha/T03/server",
+      "command": "workflow.py integrate alpha T03 server",
+      "reason": "T03 is implemented in server"
+    },
+    {
+      "id": "implement/alpha/T05/server",
+      "command": "workflow.py implement alpha T05 server",
+      "reason": "T05 is planned in server"
+    },
+    {
+      "id": "implement/alpha/T07/server",
+      "command": "workflow.py implement alpha T07 server",
+      "reason": "T07 is implementing in server"
+    },
+    {
+      "id": "implement/alpha/T09/server",
+      "command": "workflow.py implement alpha T09 server",
+      "reason": "T09 is implementing in server"
+    },
+    {
+      "id": "implement/beta/T01/server",
+      "command": "workflow.py implement beta T01 server",
+      "reason": "T01 is implementing in server"
+    }
+  ],
+  "recommended": {
+    "id": "plan/alpha/T02/client",
+    "command": "workflow.py plan alpha T02 client",
+    "reason": "T02 is pending in client"
+  },
+  "findings": [
+    {
+      "id": "server-T07-F7278d6fd4e1e4864a9cd0e1fa21468d7",
+      "summary": "Blocking phase",
+      "evidence": "fixture",
+      "repo": "server",
+      "task": "T07",
+      "source": "d781941c4d9da4f6c4a45b3c2867583f901ce7a1",
+      "affected": [
+        [
+          "T07",
+          "server"
+        ]
+      ],
+      "blocks": true,
+      "actor": "Release owner",
+      "phase": "finish"
+    }
+  ]
+}

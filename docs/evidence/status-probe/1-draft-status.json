@@ -1,0 +1,24 @@
+{
+  "product": "fixture",
+  "proposal": null,
+  "task": null,
+  "repo": null,
+  "harness": {
+    "recorded": {
+      "version": "0.1.0",
+      "local_changes": true
+    },
+    "executed": {
+      "version": "0.1.0",
+      "local_changes": true
+    },
+    "version_changed": false
+  },
+  "spec_modules": {},
+  "tasks": [],
+  "sprints": [],
+  "operations": [],
+  "actions": [],
+  "recommended": null,
+  "findings": []
+}

@@ -1,0 +1,61 @@
+test_null_collection_keeps_old_and_empty_removes (test_contract_merge.ContractMergeTests.test_null_collection_keeps_old_and_empty_removes) ... ok
+test_proposal_error_preserves_its_tasks_only (test_contract_merge.ContractMergeTests.test_proposal_error_preserves_its_tasks_only) ... ok
+test_task_error_preserves_stage_but_not_derivatives (test_contract_merge.ContractMergeTests.test_task_error_preserves_stage_but_not_derivatives) ... ok
+test_unknown_phases_and_product_identity (test_contract_merge.ContractMergeTests.test_unknown_phases_and_product_identity) ... ok
+test_unsupported_version_and_duplicate (test_contract_merge.ContractMergeTests.test_unsupported_version_and_duplicate) ... ok
+test_valid_and_partial_examples (test_contract_merge.ContractMergeTests.test_valid_and_partial_examples) ... ok
+test_failure_retains_view_and_persistent_backoff (test_cycle.CycleTests.test_failure_retains_view_and_persistent_backoff) ... ok
+test_no_overlapping_cycles (test_cycle.CycleTests.test_no_overlapping_cycles) ... ok
+test_large_stdout_terminates (test_runner.RunnerTests.test_large_stdout_terminates) ... ok
+test_timeout_terminates_child_group (test_runner.RunnerTests.test_timeout_terminates_child_group) ... ok
+test_timeouts_and_budget (test_runner.RunnerTests.test_timeouts_and_budget) ... ok
+test_truncated_output_not_accepted (test_runner.RunnerTests.test_truncated_output_not_accepted) ... ok
+test_hosts_origins_and_headers (test_server.ServerTests.test_hosts_origins_and_headers) ... ERROR
+test_routes_and_methods (test_server.ServerTests.test_routes_and_methods) ... ERROR
+
+======================================================================
+ERROR: test_hosts_origins_and_headers (test_server.ServerTests.test_hosts_origins_and_headers)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/igoribanez/Documents/Personal/DSDD-Visual/tests/test_server.py", line 7, in setUp
+    def setUp(self):self.server=Server(0,Dummy());self.port=self.server.server_address[1];self.thread=threading.Thread(target=self.server.serve_forever,daemon=True);self.thread.start()
+                                ~~~~~~^^^^^^^^^^^
+  File "/Users/igoribanez/Documents/Personal/DSDD-Visual/src/dsdd_visual/server.py", line 8, in __init__
+    def __init__(self,port,cycle):self.cycle=cycle;super().__init__(('127.0.0.1',port),Handler)
+                                                   ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 454, in __init__
+    self.server_bind()
+    ~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 122, in server_bind
+    socketserver.TCPServer.server_bind(self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 475, in server_bind
+    self.socket.bind(self.server_address)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 1] Operation not permitted
+
+======================================================================
+ERROR: test_routes_and_methods (test_server.ServerTests.test_routes_and_methods)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/igoribanez/Documents/Personal/DSDD-Visual/tests/test_server.py", line 7, in setUp
+    def setUp(self):self.server=Server(0,Dummy());self.port=self.server.server_address[1];self.thread=threading.Thread(target=self.server.serve_forever,daemon=True);self.thread.start()
+                                ~~~~~~^^^^^^^^^^^
+  File "/Users/igoribanez/Documents/Personal/DSDD-Visual/src/dsdd_visual/server.py", line 8, in __init__
+    def __init__(self,port,cycle):self.cycle=cycle;super().__init__(('127.0.0.1',port),Handler)
+                                                   ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 454, in __init__
+    self.server_bind()
+    ~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 122, in server_bind
+    socketserver.TCPServer.server_bind(self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 475, in server_bind
+    self.socket.bind(self.server_address)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 1] Operation not permitted
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.981s
+
+FAILED (errors=2)

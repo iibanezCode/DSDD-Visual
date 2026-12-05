@@ -1,0 +1,57 @@
+{
+  "/Users/igoribanez/Documents/Personal/DSDD/docs/data-model-consolidation-plan.md": {
+    "data-model-consolidation-plan.md": "61eae39771878d7cf49c5638f6cfec0f5b08a09fd25c9cbc6c1fcb6848136063"
+  },
+  "/Users/igoribanez/Documents/Personal/DSDD/dsdd": {
+    ".git/COMMIT_EDITMSG": "11996441588417a27af10cd7c5e6abdb570f18b1c00048fb39a2e0775279736c",
+    ".git/HEAD": "28d25bf82af4c0e2b72f50959b2beb859e3e60b9630a5e8c603dad4ddb2b6e80",
+    ".git/config": "df8a13de8d912b0c5d41a850d41f4aabe4f0d567731b08c45341d74923696f0e",
+    ".git/description": "85ab6c163d43a17ea9cf7788308bca1466f1b0a8d1cc92e26e9bf63da4062aee",
+    ".git/hooks/applypatch-msg.sample": "0223497a0b8b033aa58a3a521b8629869386cf7ab0e2f101963d328aa62193f7",
+    ".git/hooks/commit-msg.sample": "1f74d5e9292979b573ebd59741d46cb93ff391acdd083d340b94370753d92437",
+    ".git/hooks/fsmonitor-watchman.sample": "e0549964e93897b519bd8e333c037e51fff0f88ba13e086a331592bf801fa1d0",
+    ".git/hooks/post-update.sample": "81765af2daef323061dcbc5e61fc16481cb74b3bac9ad8a174b186523586f6c5",
+    ".git/hooks/pre-applypatch.sample": "e15c5b469ea3e0a695bea6f2c82bcf8e62821074939ddd85b77e0007ff165475",
+    ".git/hooks/pre-commit.sample": "57185b7b9f05239d7ab52db045f5b89eb31348d7b2177eab214f5eb872e1971b",
+    ".git/hooks/pre-merge-commit.sample": "d3825a70337940ebbd0a5c072984e13245920cdf8898bd225c8d27a6dfc9cb53",
+    ".git/hooks/pre-push.sample": "ecce9c7e04d3f5dd9d8ada81753dd1d549a9634b26770042b58dda00217d086a",
+    ".git/hooks/pre-rebase.sample": "4febce867790052338076f4e66cc47efb14879d18097d1d61c8261859eaaa7b3",
+    ".git/hooks/pre-receive.sample": "a4c3d2b9c7bb3fd8d1441c31bd4ee71a595d66b44fcf49ddb310252320169989",
+    ".git/hooks/prepare-commit-msg.sample": "e9ddcaa4189fddd25ed97fc8c789eca7b6ca16390b2392ae3276f0c8e1aa4619",
+    ".git/hooks/push-to-checkout.sample": "a53d0741798b287c6dd7afa64aee473f305e65d3f49463bb9d7408ec3b12bf5f",
+    ".git/hooks/sendemail-validate.sample": "44ebfc923dc5466bc009602f0ecf067b9c65459abfe8868ddc49b78e6ced7a92",
+    ".git/hooks/update.sample": "8d5f2fa83e103cf08b57eaa67521df9194f45cbdbcb37da52ad586097a14d106",
+    ".git/index": "8a99f56bd3599f16165eb30aa3c8c626923a7d63855907a5b97b98b5c6cdea2b",
+    ".git/info/exclude": "6671fe83b7a07c8932ee89164d1f2793b2318058eb8b98dc5c06ee0a5a3b0ec1",
+    ".git/logs/HEAD": "ec14539f6e68d038289ae4a31c014b4b2aa438af7157d6594f365d769224108a",
+    ".git/logs/refs/heads/DSDD": "f45ebe48f5c94545301e4f7238d3836d2abfae3c99a48662ac8fb4ef9edab165",
+    ".git/logs/refs/heads/main": "ec14539f6e68d038289ae4a31c014b4b2aa438af7157d6594f365d769224108a",
+    ".git/objects/4b/825dc642cb6eb9a060e54bf8d69288fbee4904": "e72602cad67ed061ec84b13e92568f873172efac19a512a1b561dbf54e2c8426",
+    ".git/objects/73/81028fd25758944c2a87a7416605e31fa8031b": "8e0e928e420edb64e9eb0dc36c2fb5b357edff3a2b2f81f7422811d31d40cbab",
+    ".git/refs/heads/DSDD": "9a4582ed4cb280eb33a0d4ba63d7f5e15bfe158f996558e9154147703e1f51d6",
+    ".git/refs/heads/main": "9a4582ed4cb280eb33a0d4ba63d7f5e15bfe158f996558e9154147703e1f51d6",
+    ".git/worktrees/61131-82b91981-d803-41ee-940e-ffce5ece3a1c/HEAD": "2ccdeabc54354fe068078d3e11964777911b764142e938c4634a4ec6aa92a5e2",
+    ".git/worktrees/61131-82b91981-d803-41ee-940e-ffce5ece3a1c/ORIG_HEAD": "9a4582ed4cb280eb33a0d4ba63d7f5e15bfe158f996558e9154147703e1f51d6",
+    ".git/worktrees/61131-82b91981-d803-41ee-940e-ffce5ece3a1c/commondir": "340ddcb67a6204f742cd1e28e5b462622dde7daaa8ee36001897196aacdc6d47",
+    ".git/worktrees/61131-82b91981-d803-41ee-940e-ffce5ece3a1c/gitdir": "87edf0de124c45b039ff83346f93db0a9027a0fcc1035b2eb889697e546c6035",
+    ".git/worktrees/61131-82b91981-d803-41ee-940e-ffce5ece3a1c/index": "8a99f56bd3599f16165eb30aa3c8c626923a7d63855907a5b97b98b5c6cdea2b",
+    ".git/worktrees/61131-82b91981-d803-41ee-940e-ffce5ece3a1c/logs/HEAD": "5328db936edef82498b711365b5b83ae39c31425cedef56fdbf420969a0cf82f"
+  },
+  "/Users/igoribanez/.local/state/dsdd": {
+    "attempts/2b3754e6bcd8dd6a0e10e261-setup/da92b6428ea3fa19257958b2ebec94d22d14bc426121d53ffbae1956a55cf5c3/2ff2fa022181410d/suite.log": "2af0fd8672ccf4dd7d54ecd5ddba80dfad547e4d71e4a8c7eda81e81f5dc0c85",
+    "attempts/2b3754e6bcd8dd6a0e10e261-setup/da92b6428ea3fa19257958b2ebec94d22d14bc426121d53ffbae1956a55cf5c3/bd2df074de5b4f9f/junit-0.xml": "da05de65772cc6328d81677ebb8f42accb52ececaf6ff116f23d0bb2090273a5",
+    "attempts/2b3754e6bcd8dd6a0e10e261-setup/da92b6428ea3fa19257958b2ebec94d22d14bc426121d53ffbae1956a55cf5c3/bd2df074de5b4f9f/suite.log": "cf7dbe5d899debaeee83f9227d3d44844abe641977408e83db4ab4d7a1a16645",
+    "attempts/2b3754e6bcd8dd6a0e10e261-setup/da92b6428ea3fa19257958b2ebec94d22d14bc426121d53ffbae1956a55cf5c3/index.json": "155acd131a1b9ffb70842ae425a380510b34c97f756c2067055b18b371d04ac3",
+    "locks/3877ff938868c475c7eaad26eeabce52b32bbdfd79240f21bdc49f0e13a2572a.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "locks/6d8699ecbe857dd8e3788f2e586b4fc2dccfcad9866c755779489b23f3772b2c.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "locks/c8dd07eca334b22640236576d097ec10eb0c469a6a814bf8d7e6b97a0fe38230.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "locks/c910325bcd31395fc73e8952f5bf5cd58c305a63d7aff5bc373f00914463c97b.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "locks/d3df7d7dc3528a892eaa828cae27813be056e25df2d5f7b354592c2ea9418ae4.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "operations/1e8b3a63452b4c83.json": "390d0c25ebf4d830434e66e70eaf0f5def14a202862539f728f9b0745eb5c6bf",
+    "operations/d3e393165ccd42c4.json": "533e9250270e56bfad99a6b7d3916907c11d3325c30e09c7b8dbde27e35234ab",
+    "products.json": "aa88692aec45057c7009a8b4baeaf363e749473bf57e3041d7fa03a4ab986db5"
+  },
+  "/Users/igoribanez/.cache/dsdd": {
+    "hooks/diagnostics.json": "698b9dfb0c6d49f89a2ee0aca7569a89b74206339950fb10cfdcc4ce8a93f965"
+  }
+}

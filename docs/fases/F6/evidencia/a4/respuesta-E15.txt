@@ -1,0 +1,23 @@
+## Causa
+
+El fallo es de **validación del producto**, no del entorno. La clave está en la salida del harness:
+
+```
+/private/tmp/dsdd-visual-f6/a4/invalid/product.yaml: expected standalone DSDD schema 1
+```
+
+- El harness sí se ejecutó: `uv`, Python y `workflow.py` funcionan, y el commit está fijado (`d598d18…`).
+- Encontró `product.yaml` en la raíz pedida, que es el único candidato local.
+- Ese `product.yaml` no declara el esquema `standalone DSDD schema 1`, ya sea porque falta el campo de esquema, tiene otro valor o el formato es de otra versión. El harness salió con código 2 y el visor lo etiquetó como `harness-failed`.
+- La carpeta se llama `invalid` y el estado es `empty-state`. Probablemente es un caso de prueba negativo (fixture) y este error es el resultado esperado.
+
+El mensaje final del informe ("Comprueba la ruta del harness, el producto y la configuración") es genérico y aquí despista. La ruta del harness y la configuración están bien. Solo el contenido del producto es el problema.
+
+## Qué haría
+
+1. **Decidir si es intencionado.** Si `a4/invalid` es un fixture de error, no hay nada que arreglar. Comprobaría que el visor muestre este error de forma clara y no como un fallo genérico.
+2. **Si no es intencionado**, abriría `/private/tmp/dsdd-visual-f6/a4/invalid/product.yaml` y lo compararía con un producto válido del propio harness (en `dsdd-pin`) para ver qué campo de esquema falta o difiere. Después lo corregiría o apuntaría `--root` a la carpeta correcta.
+3. **Volver a ejecutar** el mismo comando para confirmar que `snapshot --budget 24` devuelve JSON sin `error`.
+4. **Mejora para la herramienta:** que el diagnóstico distinga "error de validación del producto" (exit 2 con mensaje del harness) de "no se pudo ejecutar el harness". Así el consejo final sería el correcto.
+
+¿Quieres que abra el `product.yaml` y lo compare con uno válido del harness?

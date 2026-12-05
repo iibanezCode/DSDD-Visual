@@ -1,0 +1,58 @@
+[
+  {
+    "example": "snapshot-examples/invalid/blockers-array.json",
+    "verdict": "rejected: $.tasks[].blockers: type"
+  },
+  {
+    "example": "snapshot-examples/invalid/component-status.json",
+    "verdict": "rejected: $.components.tasks.status: enum"
+  },
+  {
+    "example": "snapshot-examples/invalid/duplicate-key.json",
+    "verdict": "rejected: $.tasks: duplicate key"
+  },
+  {
+    "example": "snapshot-examples/invalid/error-missing-scope.json",
+    "verdict": "rejected: $.components.tasks.errors[].scope: required"
+  },
+  {
+    "example": "snapshot-examples/invalid/missing-consistency.json",
+    "verdict": "rejected: $.consistency: required"
+  },
+  {
+    "example": "snapshot-examples/invalid/missing-product.json",
+    "verdict": "rejected: $.product: required"
+  },
+  {
+    "example": "snapshot-examples/invalid/unsupported-version.json",
+    "verdict": "rejected: $.schema.version: const"
+  },
+  {
+    "example": "snapshot-examples/invalid/wrong-type.json",
+    "verdict": "rejected: $.duration_ms: type"
+  },
+  {
+    "example": "snapshot-examples/partial/proposal.json",
+    "verdict": "accepted"
+  },
+  {
+    "example": "snapshot-examples/partial/release.json",
+    "verdict": "accepted"
+  },
+  {
+    "example": "snapshot-examples/partial/task.json",
+    "verdict": "accepted"
+  },
+  {
+    "example": "snapshot-examples/valid/empty.json",
+    "verdict": "accepted"
+  },
+  {
+    "example": "snapshot-examples/valid/explicit.json",
+    "verdict": "accepted"
+  },
+  {
+    "example": "snapshot-examples/valid/implicit.json",
+    "verdict": "accepted"
+  }
+]

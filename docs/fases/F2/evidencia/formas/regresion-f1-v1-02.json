@@ -1,0 +1,586 @@
+[
+  {
+    "case": "base-null",
+    "command": [
+      "/Users/igoribanez/Documents/Personal/DSDD/.venv/bin/python",
+      "-m",
+      "dsdd.cli",
+      "--root",
+      "/private/tmp/dsdd-visual-f2/fixture/docs",
+      "--state-dir",
+      "/private/tmp/dsdd-visual-f2/fixture/state",
+      "snapshot"
+    ],
+    "exit": 0,
+    "result": {
+      "schema": {
+        "name": "dsdd.snapshot",
+        "version": 0,
+        "experimental": true
+      },
+      "generated_at": "2026-12-05T09:23:45.134213+00:00",
+      "duration_ms": 1018,
+      "harness": {
+        "version": "0.1.0",
+        "local_changes": false,
+        "commit": "38823f6bda615ec8c5628fc6f9bf79bb6c0efc07",
+        "dirty_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "product": {
+        "name": "fixture",
+        "root": "/private/tmp/dsdd-visual-f2/fixture/docs",
+        "docs_repo": "docs",
+        "actor": "Release owner",
+        "repos": [
+          "server",
+          "client"
+        ]
+      },
+      "consistency": {
+        "checked": false
+      },
+      "components": {
+        "product": {
+          "status": "ok",
+          "errors": []
+        },
+        "proposals": {
+          "status": "error",
+          "errors": [
+            {
+              "code": "proposal-unreadable",
+              "component": "proposals",
+              "scope": "proposal/alpha",
+              "message": "propose.yaml.base: expected str, got NoneType",
+              "retryable": false
+            }
+          ]
+        },
+        "tasks": {
+          "status": "ok",
+          "errors": []
+        },
+        "sprints": {
+          "status": "ok",
+          "errors": []
+        },
+        "plans": {
+          "status": "ok",
+          "errors": []
+        },
+        "findings": {
+          "status": "error",
+          "errors": [
+            {
+              "code": "findings-unreadable",
+              "component": "findings",
+              "scope": "findings/alpha",
+              "message": "Proposal is unavailable",
+              "retryable": false
+            }
+          ]
+        },
+        "operations": {
+          "status": "ok",
+          "errors": []
+        },
+        "drafts": {
+          "status": "ok",
+          "errors": []
+        }
+      },
+      "proposals": [
+        {
+          "id": "beta",
+          "status": "ok",
+          "title": "beta proposal",
+          "opened": "2026-12-05",
+          "revision": "f0858ef725edf769ebdb9104e8e06f80cb89b018",
+          "sprints": [
+            {
+              "id": "implicit",
+              "implicit": true,
+              "integrated": 0,
+              "total": 4,
+              "cancelled": 0,
+              "ready_to_test": false,
+              "note": null
+            }
+          ],
+          "findings_status": "ok"
+        },
+        {
+          "id": "alpha",
+          "status": "error",
+          "error": {
+            "code": "proposal-unreadable",
+            "component": "proposals",
+            "scope": "proposal/alpha",
+            "message": "propose.yaml.base: expected str, got NoneType",
+            "retryable": false
+          },
+          "findings_status": "error"
+        }
+      ],
+      "tasks": [
+        {
+          "key": "beta/T01/server",
+          "proposal": "beta",
+          "id": "T01",
+          "repo": "server",
+          "title": "BETA task 1",
+          "status": "ok",
+          "state": "planned",
+          "commit": "a630ceb7b23fffac70e6b9ea18662fd729b48b36",
+          "priority": 0,
+          "depends_on": [],
+          "sprint": "implicit",
+          "blockers": [],
+          "blockers_incomplete": false,
+          "action": {
+            "id": "implement/beta/T01/server",
+            "command": "workflow.py implement beta T01 server",
+            "reason": "T01 is planned in server"
+          },
+          "action_unknown": false,
+          "phases": {
+            "total": 1,
+            "completed": [],
+            "pending": [
+              "skeleton"
+            ],
+            "blocked_by": {},
+            "current": null
+          },
+          "plan_status": "ok",
+          "phase_findings": [],
+          "operations": []
+        },
+        {
+          "key": "beta/T02/client",
+          "proposal": "beta",
+          "id": "T02",
+          "repo": "client",
+          "title": "BETA task 2",
+          "status": "ok",
+          "state": "pending",
+          "commit": null,
+          "priority": 0,
+          "depends_on": [],
+          "sprint": "implicit",
+          "blockers": [],
+          "blockers_incomplete": false,
+          "action": {
+            "id": "plan/beta/T02/client",
+            "command": "workflow.py plan beta T02 client",
+            "reason": "T02 is pending in client"
+          },
+          "action_unknown": false,
+          "phases": null,
+          "plan_status": "none",
+          "phase_findings": [],
+          "operations": []
+        },
+        {
+          "key": "beta/T03/server",
+          "proposal": "beta",
+          "id": "T03",
+          "repo": "server",
+          "title": "BETA task 3",
+          "status": "ok",
+          "state": "pending",
+          "commit": null,
+          "priority": 0,
+          "depends_on": [],
+          "sprint": "implicit",
+          "blockers": [],
+          "blockers_incomplete": false,
+          "action": {
+            "id": "plan/beta/T03/server",
+            "command": "workflow.py plan beta T03 server",
+            "reason": "T03 is pending in server"
+          },
+          "action_unknown": false,
+          "phases": null,
+          "plan_status": "none",
+          "phase_findings": [],
+          "operations": []
+        },
+        {
+          "key": "beta/T04/client",
+          "proposal": "beta",
+          "id": "T04",
+          "repo": "client",
+          "title": "BETA task 4",
+          "status": "ok",
+          "state": "pending",
+          "commit": null,
+          "priority": 0,
+          "depends_on": [],
+          "sprint": "implicit",
+          "blockers": [],
+          "blockers_incomplete": false,
+          "action": {
+            "id": "plan/beta/T04/client",
+            "command": "workflow.py plan beta T04 client",
+            "reason": "T04 is pending in client"
+          },
+          "action_unknown": false,
+          "phases": null,
+          "plan_status": "none",
+          "phase_findings": [],
+          "operations": []
+        }
+      ],
+      "findings": [],
+      "operations": [],
+      "opening": []
+    },
+    "stderr": ""
+  },
+  {
+    "case": "contracts-scalar",
+    "command": [
+      "/Users/igoribanez/Documents/Personal/DSDD/.venv/bin/python",
+      "-m",
+      "dsdd.cli",
+      "--root",
+      "/private/tmp/dsdd-visual-f2/fixture/docs",
+      "--state-dir",
+      "/private/tmp/dsdd-visual-f2/fixture/state",
+      "snapshot"
+    ],
+    "exit": 0,
+    "result": {
+      "schema": {
+        "name": "dsdd.snapshot",
+        "version": 0,
+        "experimental": true
+      },
+      "generated_at": "2026-12-05T09:23:46.482228+00:00",
+      "duration_ms": 1171,
+      "harness": {
+        "version": "0.1.0",
+        "local_changes": false,
+        "commit": "38823f6bda615ec8c5628fc6f9bf79bb6c0efc07",
+        "dirty_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "product": {
+        "name": "fixture",
+        "root": "/private/tmp/dsdd-visual-f2/fixture/docs",
+        "docs_repo": "docs",
+        "actor": "Release owner",
+        "repos": [
+          "server",
+          "client"
+        ]
+      },
+      "consistency": {
+        "checked": false
+      },
+      "components": {
+        "product": {
+          "status": "ok",
+          "errors": []
+        },
+        "proposals": {
+          "status": "error",
+          "errors": [
+            {
+              "code": "proposal-unreadable",
+              "component": "proposals",
+              "scope": "proposal/alpha",
+              "message": "propose.yaml.contracts: expected dict, got int",
+              "retryable": false
+            }
+          ]
+        },
+        "tasks": {
+          "status": "ok",
+          "errors": []
+        },
+        "sprints": {
+          "status": "ok",
+          "errors": []
+        },
+        "plans": {
+          "status": "ok",
+          "errors": []
+        },
+        "findings": {
+          "status": "error",
+          "errors": [
+            {
+              "code": "findings-unreadable",
+              "component": "findings",
+              "scope": "findings/alpha",
+              "message": "Proposal is unavailable",
+              "retryable": false
+            }
+          ]
+        },
+        "operations": {
+          "status": "ok",
+          "errors": []
+        },
+        "drafts": {
+          "status": "ok",
+          "errors": []
+        }
+      },
+      "proposals": [
+        {
+          "id": "beta",
+          "status": "ok",
+          "title": "beta proposal",
+          "opened": "2026-12-05",
+          "revision": "f0858ef725edf769ebdb9104e8e06f80cb89b018",
+          "sprints": [
+            {
+              "id": "implicit",
+              "implicit": true,
+              "integrated": 0,
+              "total": 4,
+              "cancelled": 0,
+              "ready_to_test": false,
+              "note": null
+            }
+          ],
+          "findings_status": "ok"
+        },
+        {
+          "id": "alpha",
+          "status": "error",
+          "error": {
+            "code": "proposal-unreadable",
+            "component": "proposals",
+            "scope": "proposal/alpha",
+            "message": "propose.yaml.contracts: expected dict, got int",
+            "retryable": false
+          },
+          "findings_status": "error"
+        }
+      ],
+      "tasks": [
+        {
+          "key": "beta/T01/server",
+          "proposal": "beta",
+          "id": "T01",
+          "repo": "server",
+          "title": "BETA task 1",
+          "status": "ok",
+          "state": "planned",
+          "commit": "a630ceb7b23fffac70e6b9ea18662fd729b48b36",
+          "priority": 0,
+          "depends_on": [],
+          "sprint": "implicit",
+          "blockers": [],
+          "blockers_incomplete": false,
+          "action": {
+            "id": "implement/beta/T01/server",
+            "command": "workflow.py implement beta T01 server",
+            "reason": "T01 is planned in server"
+          },
+          "action_unknown": false,
+          "phases": {
+            "total": 1,
+            "completed": [],
+            "pending": [
+              "skeleton"
+            ],
+            "blocked_by": {},
+            "current": null
+          },
+          "plan_status": "ok",
+          "phase_findings": [],
+          "operations": []
+        },
+        {
+          "key": "beta/T02/client",
+          "proposal": "beta",
+          "id": "T02",
+          "repo": "client",
+          "title": "BETA task 2",
+          "status": "ok",
+          "state": "pending",
+          "commit": null,
+          "priority": 0,
+          "depends_on": [],
+          "sprint": "implicit",
+          "blockers": [],
+          "blockers_incomplete": false,
+          "action": {
+            "id": "plan/beta/T02/client",
+            "command": "workflow.py plan beta T02 client",
+            "reason": "T02 is pending in client"
+          },
+          "action_unknown": false,
+          "phases": null,
+          "plan_status": "none",
+          "phase_findings": [],
+          "operations": []
+        },
+        {
+          "key": "beta/T03/server",
+          "proposal": "beta",
+          "id": "T03",
+          "repo": "server",
+          "title": "BETA task 3",
+          "status": "ok",
+          "state": "pending",
+          "commit": null,
+          "priority": 0,
+          "depends_on": [],
+          "sprint": "implicit",
+          "blockers": [],
+          "blockers_incomplete": false,
+          "action": {
+            "id": "plan/beta/T03/server",
+            "command": "workflow.py plan beta T03 server",
+            "reason": "T03 is pending in server"
+          },
+          "action_unknown": false,
+          "phases": null,
+          "plan_status": "none",
+          "phase_findings": [],
+          "operations": []
+        },
+        {
+          "key": "beta/T04/client",
+          "proposal": "beta",
+          "id": "T04",
+          "repo": "client",
+          "title": "BETA task 4",
+          "status": "ok",
+          "state": "pending",
+          "commit": null,
+          "priority": 0,
+          "depends_on": [],
+          "sprint": "implicit",
+          "blockers": [],
+          "blockers_incomplete": false,
+          "action": {
+            "id": "plan/beta/T04/client",
+            "command": "workflow.py plan beta T04 client",
+            "reason": "T04 is pending in client"
+          },
+          "action_unknown": false,
+          "phases": null,
+          "plan_status": "none",
+          "phase_findings": [],
+          "operations": []
+        }
+      ],
+      "findings": [],
+      "operations": [],
+      "opening": []
+    },
+    "stderr": ""
+  },
+  {
+    "case": "release-scalar",
+    "command": [
+      "/Users/igoribanez/Documents/Personal/DSDD/.venv/bin/python",
+      "-m",
+      "dsdd.cli",
+      "--root",
+      "/private/tmp/dsdd-visual-f2/fixture/docs",
+      "--state-dir",
+      "/private/tmp/dsdd-visual-f2/fixture/state",
+      "snapshot"
+    ],
+    "exit": 0,
+    "result": {
+      "schema": {
+        "name": "dsdd.snapshot",
+        "version": 0,
+        "experimental": true
+      },
+      "generated_at": "2026-12-05T09:23:48.020842+00:00",
+      "duration_ms": 161,
+      "harness": {
+        "version": "0.1.0",
+        "local_changes": false,
+        "commit": "38823f6bda615ec8c5628fc6f9bf79bb6c0efc07",
+        "dirty_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "product": {
+        "name": "fixture",
+        "root": "/private/tmp/dsdd-visual-f2/fixture/docs",
+        "docs_repo": "docs",
+        "actor": "Release owner",
+        "repos": [
+          "server",
+          "client"
+        ]
+      },
+      "consistency": {
+        "checked": false
+      },
+      "components": {
+        "product": {
+          "status": "ok",
+          "errors": []
+        },
+        "proposals": {
+          "status": "error",
+          "errors": [
+            {
+              "code": "release-unreadable",
+              "component": "proposals",
+              "scope": "release/fault",
+              "message": "release.yaml.proposals: expected (<class 'dict'>, <class 'list'>), got int",
+              "retryable": false
+            }
+          ]
+        },
+        "tasks": {
+          "status": "ok",
+          "errors": []
+        },
+        "sprints": {
+          "status": "ok",
+          "errors": []
+        },
+        "plans": {
+          "status": "ok",
+          "errors": []
+        },
+        "findings": {
+          "status": "error",
+          "errors": [
+            {
+              "code": "findings-unreadable",
+              "component": "findings",
+              "scope": "product",
+              "message": "Proposals are unavailable",
+              "retryable": false
+            }
+          ]
+        },
+        "operations": {
+          "status": "ok",
+          "errors": []
+        },
+        "drafts": {
+          "status": "error",
+          "errors": [
+            {
+              "code": "draft-unreadable",
+              "component": "drafts",
+              "scope": "product",
+              "message": "Proposal membership is unavailable",
+              "retryable": false
+            }
+          ]
+        }
+      },
+      "proposals": null,
+      "tasks": null,
+      "findings": null,
+      "operations": [],
+      "opening": null
+    },
+    "stderr": ""
+  }
+]

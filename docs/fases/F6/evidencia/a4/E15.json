@@ -1,0 +1,11 @@
+{
+  "exit": 2,
+  "stdout": "",
+  "cwd": "/private/tmp/dsdd-visual-f6/a4/invalid",
+  "args": [
+    "--root",
+    "/private/tmp/dsdd-visual-f6/a4/invalid",
+    "--state-dir",
+    "/private/tmp/dsdd-visual-f6/a4/empty-state"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "state": "blocked",
+  "error": "Which port?\ne\nRecommendation: 8080",
+  "operation": "c7c7e5db2a6d4b11",
+  "pending": {
+    "id": "q1",
+    "question": "Which port?",
+    "evidence": "e",
+    "recommendation": "8080",
+    "role": "implement",
+    "fingerprint": "60eafa5055ff826fb2eaa94a40add5b85a9b3eb79bfdc754f6dc1f3b4f42d104"
+  },
+  "exit_code": 3
+}

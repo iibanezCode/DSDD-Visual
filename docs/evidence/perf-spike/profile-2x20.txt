@@ -1,0 +1,21 @@
+baseline                           wall= 82.57s git_calls=  5355 distinct=  250 git_time= 82.23s tasks=40
+memo findings                      wall=  7.59s git_calls=   500 distinct=  250 git_time=  7.54s tasks=40
+memo findings+task_status          wall=  7.22s git_calls=   462 distinct=  250 git_time=  7.17s tasks=40
+memo findings+status+git.run       wall=  3.93s git_calls=   250 distinct=  250 git_time=  3.88s
+   List reduced from 403 to 32 due to restriction <'dsdd/(queries|tasks|proposals|git)\\.py'>
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.001    0.001   83.646   83.646 /Users/igoribanez/Documents/Personal/DSDD/src/dsdd/queries.py:46(status)
+     5355    0.279    0.000   83.058    0.016 /Users/igoribanez/Documents/Personal/DSDD/src/dsdd/git.py:16(run)
+       41    0.044    0.001   79.717    1.944 /Users/igoribanez/Documents/Personal/DSDD/src/dsdd/proposals.py:357(findings)
+       39    0.000    0.000   76.372    1.958 /Users/igoribanez/Documents/Personal/DSDD/src/dsdd/tasks.py:58(blockers)
+     2705    0.024    0.000   41.851    0.015 /Users/igoribanez/Documents/Personal/DSDD/src/dsdd/git.py:54(resolve)
+      962    0.014    0.000   30.750    0.032 /Users/igoribanez/Documents/Personal/DSDD/src/dsdd/git.py:63(blob)
+     1641    0.058    0.000   25.547    0.016 /Users/igoribanez/Documents/Personal/DSDD/src/dsdd/git.py:83(refs)
+       48    0.001    0.000    3.476    0.072 /Users/igoribanez/Documents/Personal/DSDD/src/dsdd/tasks.py:43(task_status)
+        2    0.000    0.000    2.888    1.444 /Users/igoribanez/Documents/Personal/DSDD/src/dsdd/queries.py:21(sprint_progress)
+       97    0.000    0.000    1.872    0.019 /Users/igoribanez/Documents/Personal/DSDD/src/dsdd/tasks.py:39(state_at)
+        1    0.000    0.000    0.350    0.350 /Users/igoribanez/Documents/Personal/DSDD/src/dsdd/proposals.py:75(all_frozen)
+        2    0.000    0.000    0.335    0.167 /Users/igoribanez/Documents/Personal/DSDD/src/dsdd/proposals.py:52(frozen)
+        1    0.000    0.000    0.151    0.151 /Users/igoribanez/Documents/Personal/DSDD/src/dsdd/tasks.py:107(integration_approved)
+        6    0.000    0.000    0.091    0.015 /Users/igoribanez/Documents/Personal/DSDD/src/dsdd/git.py:77(files)
+finished

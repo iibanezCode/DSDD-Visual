@@ -1,0 +1,7 @@
+# Información para F5
+
+- El contrato de `GET /api/snapshot` y la política de Origin están en `docs/api.md`. La vista expone `product`, `harness`, `components`, `proposals`, `tasks`, `findings`, `operations`, `opening`, `consistency`, `read_at`, `generated_at` y `last_complete_at`; cada unidad lleva `read_at` y `stale`, y la etapa conservada lleva `stage_stale` y `stage_read_at`.
+- `blockers_known`, `action_known`, `phases_known` y `operations_known` distinguen lo desconocido de lo vacío. `phases.ready` es `null` y `ready_known` es falso salvo que un productor futuro aporte expresamente una lista; `blocked_by_unknown` distingue `null` de `{}`. No se debe deducir una fase lista.
+- Las operaciones llevan `age_s_at_read`; la edad viva puede calcularse con `read_at` sin establecer un umbral de obsolescencia. `notices` identifica un harness distinto del pin, unidades obsoletas o ciclo lento. `possibly_inconsistent` refleja `stable=false`, mientras que `stable=true` no garantiza atomicidad ni detecta ABA.
+- F2, F3 y F4 están implementadas pero no auditadas. El plazo interno de DSDD no cubre todo el proceso: F4 impone un plazo externo y termina el grupo de procesos. `retryable` de un finding ambiguo no dispara reintentos internos.
+- F4 cubre los casos descritos en su informe, pero no demuestra exhaustivamente todos los casos de fusión, clientes HTTP lentos o interrupciones. El protocolo manual de S1, un producto real de S4 y la integración de la rama siguen pendientes del usuario.

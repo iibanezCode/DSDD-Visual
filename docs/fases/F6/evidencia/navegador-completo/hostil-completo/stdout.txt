@@ -1,0 +1,4 @@
+[hostil-completo] repetición 1/3
+[hostil-completo] repetición 2/3
+[hostil-completo] repetición 3/3
+PASA: hostil-completo, 3 repetición(es), 16 comprobaciones

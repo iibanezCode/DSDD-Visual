@@ -1,0 +1,13 @@
+test_error_retryability (test_snapshot.SnapshotTests.test_error_retryability) ... ok
+test_one_unreadable_proposal_remains_visible (test_snapshot.SnapshotTests.test_one_unreadable_proposal_remains_visible) ... ok
+test_order_and_sprint_counts (test_snapshot.SnapshotTests.test_order_and_sprint_counts) ... ok
+test_partial_task_error_keeps_identity_and_unknowns (test_snapshot.SnapshotTests.test_partial_task_error_keeps_identity_and_unknowns) ... ok
+test_release_failure_does_not_invent_empty_proposals (test_snapshot.SnapshotTests.test_release_failure_does_not_invent_empty_proposals) ... ok
+test_unexpected_error_is_global_four (test_snapshot.SnapshotTests.test_unexpected_error_is_global_four) ... ok
+test_unexpected_programming_error_propagates_from_source (test_snapshot.SnapshotTests.test_unexpected_programming_error_propagates_from_source) ... ok
+test_examples (test_snapshot_schema.SnapshotSchemaTests.test_examples) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.428s
+
+OK

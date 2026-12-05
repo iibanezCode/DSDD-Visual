@@ -1,0 +1,26 @@
+{
+  "preset": "e19",
+  "base_sha": "8b2a58b5ae3cf92352866833d7c455b54770070e",
+  "elapsed_seconds": 88.956012083916,
+  "expected": {
+    "proposals": 2,
+    "tasks": 40,
+    "states": {
+      "pending": 33,
+      "implementing": 3,
+      "integrated": 1,
+      "implemented": 1,
+      "planned": 1,
+      "cancelled": 1
+    },
+    "blocked_pending_min": 4,
+    "blocking_phase_finding_min": 1,
+    "alpha_mixed_sprints_min": 2,
+    "beta_implicit_sprints_min": 1
+  },
+  "integration_shas": {
+    "docs": "1208d17f188106d716858cd1e2f30fff9a8835f7",
+    "server": "f10908fabc7b83bb2fb2437169fbcf1fb78f8d7f",
+    "client": "1a912179283668f8e0c54ec6dec21229d5458e95"
+  }
+}

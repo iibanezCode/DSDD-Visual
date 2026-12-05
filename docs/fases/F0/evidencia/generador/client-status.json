@@ -1,0 +1,135 @@
+{
+  "product": "fixture",
+  "proposal": null,
+  "task": null,
+  "repo": null,
+  "harness": {
+    "recorded": {
+      "version": "0.1.0",
+      "local_changes": false
+    },
+    "executed": {
+      "version": "0.1.0",
+      "local_changes": false
+    },
+    "version_changed": false
+  },
+  "spec_modules": {},
+  "tasks": [
+    {
+      "proposal": "alpha",
+      "task": "T01",
+      "repo": "server",
+      "state": "pending",
+      "commit": null,
+      "blockers": [],
+      "action": {
+        "id": "plan/alpha/T01/server",
+        "command": "workflow.py plan alpha T01 server",
+        "reason": "T01 is pending in server"
+      }
+    },
+    {
+      "proposal": "alpha",
+      "task": "T02",
+      "repo": "client",
+      "state": "integrated",
+      "commit": "55b5770d8dfec054387556c6c6d2b48cad66bcf8",
+      "blockers": []
+    },
+    {
+      "proposal": "alpha",
+      "task": "T03",
+      "repo": "server",
+      "state": "pending",
+      "commit": null,
+      "blockers": [],
+      "action": {
+        "id": "plan/alpha/T03/server",
+        "command": "workflow.py plan alpha T03 server",
+        "reason": "T03 is pending in server"
+      }
+    },
+    {
+      "proposal": "alpha",
+      "task": "T04",
+      "repo": "client",
+      "state": "pending",
+      "commit": null,
+      "blockers": [],
+      "action": {
+        "id": "plan/alpha/T04/client",
+        "command": "workflow.py plan alpha T04 client",
+        "reason": "T04 is pending in client"
+      }
+    }
+  ],
+  "sprints": [
+    {
+      "proposal": "alpha",
+      "sprints": [
+        {
+          "id": "implicit",
+          "implicit": true,
+          "tasks": [
+            {
+              "task": "T01",
+              "repo": "server",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T02",
+              "repo": "client",
+              "state": "integrated",
+              "commit": "55b5770d8dfec054387556c6c6d2b48cad66bcf8"
+            },
+            {
+              "task": "T03",
+              "repo": "server",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T04",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            }
+          ],
+          "ready_to_test": false,
+          "commits": {
+            "client": {
+              "sha": "55b5770d8dfec054387556c6c6d2b48cad66bcf8",
+              "includes_later_sprint": false
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "operations": [],
+  "actions": [
+    {
+      "id": "plan/alpha/T01/server",
+      "command": "workflow.py plan alpha T01 server",
+      "reason": "T01 is pending in server"
+    },
+    {
+      "id": "plan/alpha/T03/server",
+      "command": "workflow.py plan alpha T03 server",
+      "reason": "T03 is pending in server"
+    },
+    {
+      "id": "plan/alpha/T04/client",
+      "command": "workflow.py plan alpha T04 client",
+      "reason": "T04 is pending in client"
+    }
+  ],
+  "recommended": {
+    "id": "plan/alpha/T01/server",
+    "command": "workflow.py plan alpha T01 server",
+    "reason": "T01 is pending in server"
+  },
+  "findings": []
+}

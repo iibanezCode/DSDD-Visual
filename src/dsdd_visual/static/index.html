@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>DSDD Visual</title>
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/app.css">
+  <script src="/static/model.js" defer></script>
+  <script src="/static/render.js" defer></script>
+  <script src="/static/status.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#board">Saltar al tablero</a>
+  <header class="topbar" role="banner">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">D</span><div><p class="eyebrow">ESPACIO DE TRABAJO</p><h1>DSDD Visual</h1></div></div>
+    <div class="top-actions"><span id="status-pill" class="status-pill">Arrancando</span><button id="refresh" type="button">Actualizar ahora</button></div>
+  </header>
+  <main id="app">
+    <section class="overview" aria-labelledby="overview-title">
+      <div><p class="eyebrow">VISTA GENERAL</p><h2 id="overview-title">Actividad del producto</h2><p id="status-line" class="secondary">Sin datos todavía</p></div>
+      <div class="overview-meta"><span id="product-name">Producto desconocido</span><span id="harness-info">Harness desconocido</span></div>
+    </section>
+    <div id="live-status" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+    <p id="connection" class="banner banner--error" hidden></p>
+    <div id="banners" aria-label="Avisos de estado"></div>
+    <p id="summary" class="summary">Sin datos todavía</p>
+    <section id="zones" class="zones" aria-label="Resumen y atención"></section>
+    <section class="board-section" aria-labelledby="board-title">
+      <div class="board-heading"><div><p class="eyebrow">FLUJO DE TRABAJO</p><h2 id="board-title">Tablero de tareas</h2></div><p class="secondary">Desplázate para ver todas las etapas</p></div>
+      <div id="board" role="region" aria-label="Tablero de tasks" tabindex="0"><p class="empty">Sin datos todavía</p></div>
+    </section>
+    <details id="diagnostics" class="diagnostics" hidden><summary>Informe de diagnóstico</summary><pre id="report"></pre><button id="copy-report" type="button">Copiar informe</button><span id="copy-result" role="status"></span></details>
+    <noscript>Activa JavaScript para consultar el tablero local.</noscript>
+  </main>
+</body>
+</html>

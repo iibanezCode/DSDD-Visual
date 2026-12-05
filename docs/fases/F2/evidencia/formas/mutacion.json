@@ -1,0 +1,32 @@
+[
+  {
+    "structure": "proposal",
+    "mutations": 455,
+    "failures": []
+  },
+  {
+    "structure": "plan",
+    "mutations": 429,
+    "failures": []
+  },
+  {
+    "structure": "findings",
+    "mutations": 104,
+    "failures": []
+  },
+  {
+    "structure": "release",
+    "mutations": 28,
+    "failures": []
+  },
+  {
+    "structure": "operations",
+    "mutations": 91,
+    "failures": []
+  },
+  {
+    "structure": "drafts",
+    "mutations": 14,
+    "failures": []
+  }
+]

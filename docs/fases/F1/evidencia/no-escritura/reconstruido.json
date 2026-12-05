@@ -1,0 +1,41 @@
+{
+  "command": [
+    "/Users/igoribanez/Documents/Personal/DSDD/.venv/bin/python",
+    "/Users/igoribanez/orca/workspaces/DSDD/visual-snapshot/scripts/workflow.py",
+    "--root",
+    "/private/tmp/dsdd-visual-f1/fx-small/docs",
+    "--state-dir",
+    "/private/tmp/dsdd-visual-f1/fx-small/state",
+    "--json",
+    "snapshot"
+  ],
+  "exits": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "before_count": 95,
+  "after_count": 95,
+  "changed": [],
+  "operations_before": 3,
+  "operations_after": 3,
+  "locks_before": 7,
+  "locks_after": 7
+}

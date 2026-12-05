@@ -1,0 +1,16 @@
+{
+  "matches": {
+    "main_head": true,
+    "main_status": true,
+    "other_status": true,
+    "other_files": true,
+    "state": true,
+    "cache": true,
+    "content": true,
+    "other_branches": true,
+    "other_worktrees": true
+  },
+  "resources_before": 915,
+  "resources_after": 955,
+  "growth": 40
+}

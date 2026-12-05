@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><title>F0 S1: tablero</title>
+<style>
+* { box-sizing: border-box } html,body { margin:0; width:100%; overflow:hidden; font:14px system-ui }
+#board { height:100vh; width:100%; overflow:auto; background:#e9edf4 }
+table { border-collapse:separate; border-spacing:0; table-layout:fixed; width:1600px }
+th,td { min-width:200px; width:200px; padding:8px; border:1px solid #c9d2de; vertical-align:top; background:#f6f8fb }
+thead th { position:sticky; top:0; z-index:2; background:#173658; color:white; height:42px }
+tbody th { position:sticky; left:0; z-index:1; background:#d8e6f4; text-align:left }
+thead th:first-child { left:0; z-index:3 }
+.card { background:white; border:1px solid #9aacc2; border-radius:5px; padding:9px; margin:5px 0; min-height:40px }
+</style>
+<div id="board"><table><thead><tr><th>Lane</th><th>Pendiente</th><th>Plan</th><th>Preparada</th><th>Implementando</th><th>Implementada</th><th>Integrada</th><th>Cancelada</th></tr></thead><tbody id="rows"></tbody></table></div>
+<script>
+const rows=document.getElementById('rows');
+for(let r=1;r<=3;r++){const tr=document.createElement('tr'); const th=document.createElement('th');th.textContent=`Lane ${r}`;tr.append(th);for(let c=1;c<=7;c++){const td=document.createElement('td');for(let i=1;i<=8;i++){const card=document.createElement('div');card.className='card';card.textContent=`Tarea ${r}.${c}.${i}`;td.append(card)}tr.append(td)}rows.append(tr)}
+</script></html>

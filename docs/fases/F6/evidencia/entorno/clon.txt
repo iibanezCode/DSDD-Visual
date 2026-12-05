@@ -1,0 +1,3 @@
+Cloning into '/private/tmp/dsdd-visual-f6/dsdd-pin'...
+done.
+HEAD is now at d598d18 fix: rechazar revisiones móviles en lecturas

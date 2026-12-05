@@ -1,0 +1,9 @@
+{
+  "actual": 38,
+  "F5": 36,
+  "perdidos": [],
+  "nuevos": [
+    "test_fast_failure_counts_over_limit (test_measure_cycle.PercentileTests.test_fast_failure_counts_over_limit)",
+    "test_nearest_rank_for_30_and_60 (test_measure_cycle.PercentileTests.test_nearest_rank_for_30_and_60)"
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "checks": {
+    "expected_counts": true
+  },
+  "summary": {
+    "states": {
+      "planned": 2,
+      "pending": 10
+    },
+    "proposals": 2,
+    "tasks": 12,
+    "findings": [],
+    "sprints": {
+      "alpha": [
+        {
+          "id": "sprint-1",
+          "implicit": false,
+          "tasks": [
+            {
+              "task": "T01",
+              "repo": "server",
+              "state": "planned",
+              "commit": "83e08a6ddf8870539079c993b98930d972ceba3d"
+            },
+            {
+              "task": "T03",
+              "repo": "server",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T05",
+              "repo": "server",
+              "state": "pending",
+              "commit": null
+            }
+          ],
+          "ready_to_test": false,
+          "commits": {}
+        },
+        {
+          "id": "sprint-2",
+          "implicit": false,
+          "tasks": [
+            {
+              "task": "T02",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T04",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T06",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            }
+          ],
+          "ready_to_test": false,
+          "commits": {}
+        }
+      ],
+      "beta": [
+        {
+          "id": "sprint-1",
+          "implicit": false,
+          "tasks": [
+            {
+              "task": "T01",
+              "repo": "server",
+              "state": "planned",
+              "commit": "73961d80187672323f1f94e21098d953965ce2ea"
+            },
+            {
+              "task": "T03",
+              "repo": "server",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T05",
+              "repo": "server",
+              "state": "pending",
+              "commit": null
+            }
+          ],
+          "ready_to_test": false,
+          "commits": {}
+        },
+        {
+          "id": "sprint-2",
+          "implicit": false,
+          "tasks": [
+            {
+              "task": "T02",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T04",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T06",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            }
+          ],
+          "ready_to_test": false,
+          "commits": {}
+        }
+      ]
+    },
+    "blocked_pending": 8
+  }
+}

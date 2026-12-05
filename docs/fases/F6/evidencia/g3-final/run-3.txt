@@ -1,0 +1,43 @@
+test_static_routes_documented (test_api_doc.ApiDocTests.test_static_routes_documented) ... ok
+test_invalid_ranges (test_config.ConfigTests.test_invalid_ranges) ... ok
+test_precedence_and_unknown_host (test_config.ConfigTests.test_precedence_and_unknown_host) ... ok
+test_authoritative_absence_removes_task (test_contract_merge.ContractMergeTests.test_authoritative_absence_removes_task) ... ok
+test_each_collection_rejects_duplicate_identity (test_contract_merge.ContractMergeTests.test_each_collection_rejects_duplicate_identity) ... ok
+test_findings_error_preserves_old_finding_and_unknown_blockers (test_contract_merge.ContractMergeTests.test_findings_error_preserves_old_finding_and_unknown_blockers) ... ok
+test_null_collection_keeps_old_and_empty_removes (test_contract_merge.ContractMergeTests.test_null_collection_keeps_old_and_empty_removes) ... ok
+test_proposal_error_preserves_its_tasks_only (test_contract_merge.ContractMergeTests.test_proposal_error_preserves_its_tasks_only) ... ok
+test_task_error_preserves_stage_but_not_derivatives (test_contract_merge.ContractMergeTests.test_task_error_preserves_stage_but_not_derivatives) ... ok
+test_unknown_fields_are_ignored_and_future_ready_is_explicit (test_contract_merge.ContractMergeTests.test_unknown_fields_are_ignored_and_future_ready_is_explicit) ... ok
+test_unknown_phases_and_product_identity (test_contract_merge.ContractMergeTests.test_unknown_phases_and_product_identity) ... ok
+test_unstable_snapshot_does_not_advance_last_complete (test_contract_merge.ContractMergeTests.test_unstable_snapshot_does_not_advance_last_complete) ... ok
+test_unsupported_version_and_duplicate (test_contract_merge.ContractMergeTests.test_unsupported_version_and_duplicate) ... ok
+test_valid_and_partial_examples (test_contract_merge.ContractMergeTests.test_valid_and_partial_examples) ... ok
+test_light_and_dark_token_contrast (test_contrast.ContrastTests.test_light_and_dark_token_contrast) ... ok
+test_backoff_caps_and_success_resets (test_cycle.CycleTests.test_backoff_caps_and_success_resets) ... ok
+test_failure_retains_view_and_persistent_backoff (test_cycle.CycleTests.test_failure_retains_view_and_persistent_backoff) ... ok
+test_identity_change_preserves_previous_units_as_stale (test_cycle.CycleTests.test_identity_change_preserves_previous_units_as_stale) ... ok
+test_no_overlapping_cycles (test_cycle.CycleTests.test_no_overlapping_cycles) ... ok
+test_refresh_rate_limit (test_cycle.CycleTests.test_refresh_rate_limit) ... ok
+test_unsupported_version_rejected_before_merge (test_cycle.CycleTests.test_unsupported_version_rejected_before_merge) ... ok
+test_accessible_structure (test_index_structure.IndexTests.test_accessible_structure) ... ok
+test_each_example_has_prior_classification (test_invalid_examples.InvalidExamples.test_each_example_has_prior_classification) ... ok
+test_fast_failure_counts_over_limit (test_measure_cycle.PercentileTests.test_fast_failure_counts_over_limit) ... ok
+test_nearest_rank_for_30_and_60 (test_measure_cycle.PercentileTests.test_nearest_rank_for_30_and_60) ... ok
+test_model_in_node (test_model_js.ModelJsTests.test_model_in_node) ... ok
+test_fence_and_bounded_report (test_report.ReportTests.test_fence_and_bounded_report) ... ok
+test_large_stdout_terminates (test_runner.RunnerTests.test_large_stdout_terminates) ... ok
+test_stderr_is_bounded_and_marked (test_runner.RunnerTests.test_stderr_is_bounded_and_marked) ... ok
+test_timeout_terminates_child_group (test_runner.RunnerTests.test_timeout_terminates_child_group) ... ok
+test_timeouts_and_budget (test_runner.RunnerTests.test_timeouts_and_budget) ... ok
+test_truncated_output_not_accepted (test_runner.RunnerTests.test_truncated_output_not_accepted) ... ok
+test_hosts_origins_and_headers (test_server.ServerTests.test_hosts_origins_and_headers) ... ok
+test_routes_and_methods (test_server.ServerTests.test_routes_and_methods) ... ok
+test_security_headers_on_errors (test_server.ServerTests.test_security_headers_on_errors) ... ok
+test_whitelist_types_and_headers (test_server_static.StaticRoutesTests.test_whitelist_types_and_headers) ... ok
+test_no_html_interpretation_or_inline_handlers (test_static_safety.StaticSafetyTests.test_no_html_interpretation_or_inline_handlers) ... ok
+test_cases_have_real_contract (test_view_cases.ViewCasesTests.test_cases_have_real_contract) ... ok
+
+----------------------------------------------------------------------
+Ran 38 tests in 3.189s
+
+OK

@@ -1,0 +1,25 @@
+{
+  "expected": "visor-timeout en 30 s; vista anterior conservada y servicio accesible",
+  "initial_tasks": 40,
+  "refresh": {
+    "accepted": true
+  },
+  "elapsed_s": 32.122702959226444,
+  "last_cycle": {
+    "started_at": "2026-12-05T14:22:22.686331+00:00",
+    "duration_ms": 32065,
+    "ok": false,
+    "error_code": "visor-timeout",
+    "exit_code": -9
+  },
+  "overall": "failed",
+  "tasks_after": 40,
+  "service_accessible": true,
+  "pids": [
+    84311,
+    84312
+  ],
+  "alive_after": [],
+  "viewer_exit": 0,
+  "stderr": ""
+}

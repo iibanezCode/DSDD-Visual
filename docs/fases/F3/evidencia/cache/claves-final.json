@@ -1,0 +1,1292 @@
+{
+  "exit": 0,
+  "unique_entries": 131,
+  "moving_ref_entries": [],
+  "entries": [
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/client",
+      "args": [
+        "ls-tree",
+        "-z",
+        "1a912179283668f8e0c54ec6dec21229d5458e95",
+        "--",
+        "docs/plans/alpha/T02/findings.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/client",
+      "args": [
+        "ls-tree",
+        "-z",
+        "1a912179283668f8e0c54ec6dec21229d5458e95",
+        "--",
+        "docs/plans/alpha/T02/plan.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/client",
+      "args": [
+        "ls-tree",
+        "-z",
+        "1a912179283668f8e0c54ec6dec21229d5458e95",
+        "--",
+        "docs/plans/alpha/T04/findings.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/client",
+      "args": [
+        "ls-tree",
+        "-z",
+        "1a912179283668f8e0c54ec6dec21229d5458e95",
+        "--",
+        "docs/plans/alpha/T04/plan.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/client",
+      "args": [
+        "ls-tree",
+        "-z",
+        "1a912179283668f8e0c54ec6dec21229d5458e95",
+        "--",
+        "docs/plans/alpha/T06/findings.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/client",
+      "args": [
+        "ls-tree",
+        "-z",
+        "1a912179283668f8e0c54ec6dec21229d5458e95",
+        "--",
+        "docs/plans/alpha/T06/plan.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/client",
+      "args": [
+        "ls-tree",
+        "-z",
+        "1a912179283668f8e0c54ec6dec21229d5458e95",
+        "--",
+        "docs/plans/alpha/T08/findings.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/client",
+      "args": [
+        "ls-tree",
+        "-z",
+        "1a912179283668f8e0c54ec6dec21229d5458e95",
+        "--",
+        "docs/plans/alpha/T08/plan.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/client",
+      "args": [
+        "ls-tree",
+        "-z",
+        "1a912179283668f8e0c54ec6dec21229d5458e95",
+        "--",
+        "docs/plans/alpha/T10/findings.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/client",
+      "args": [
+        "ls-tree",
+        "-z",
+        "1a912179283668f8e0c54ec6dec21229d5458e95",
+        "--",
+        "docs/plans/alpha/T10/plan.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/client",
+      "args": [
+        "ls-tree",
+        "-z",
+        "1a912179283668f8e0c54ec6dec21229d5458e95",
+        "--",
+        "docs/plans/alpha/T12/findings.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/client",
+      "args": [
+        "ls-tree",
+        "-z",
+        "1a912179283668f8e0c54ec6dec21229d5458e95",
+        "--",
+        "docs/plans/alpha/T12/plan.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/client",
+      "args": [
+        "ls-tree",
+        "-z",
+        "1a912179283668f8e0c54ec6dec21229d5458e95",
+        "--",
+        "docs/plans/alpha/T14/findings.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/client",
+      "args": [
+        "ls-tree",
+        "-z",
+        "1a912179283668f8e0c54ec6dec21229d5458e95",
+        "--",
+        "docs/plans/alpha/T14/plan.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/client",
+      "args": [
+        "ls-tree",
+        "-z",
+        "1a912179283668f8e0c54ec6dec21229d5458e95",
+        "--",
+        "docs/plans/alpha/T16/findings.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/client",
+      "args": [
+        "ls-tree",
+        "-z",
+        "1a912179283668f8e0c54ec6dec21229d5458e95",
+        "--",
+        "docs/plans/alpha/T16/plan.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/client",
+      "args": [
+        "ls-tree",
+        "-z",
+        "1a912179283668f8e0c54ec6dec21229d5458e95",
+        "--",
+        "docs/plans/alpha/T18/findings.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/client",
+      "args": [
+        "ls-tree",
+        "-z",
+        "1a912179283668f8e0c54ec6dec21229d5458e95",
+        "--",
+        "docs/plans/alpha/T18/plan.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/client",
+      "args": [
+        "ls-tree",
+        "-z",
+        "1a912179283668f8e0c54ec6dec21229d5458e95",
+        "--",
+        "docs/plans/alpha/T20/findings.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/client",
+      "args": [
+        "ls-tree",
+        "-z",
+        "1a912179283668f8e0c54ec6dec21229d5458e95",
+        "--",
+        "docs/plans/alpha/T20/plan.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/client",
+      "args": [
+        "ls-tree",
+        "-z",
+        "1a912179283668f8e0c54ec6dec21229d5458e95",
+        "--",
+        "docs/plans/beta/T02/findings.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/client",
+      "args": [
+        "ls-tree",
+        "-z",
+        "1a912179283668f8e0c54ec6dec21229d5458e95",
+        "--",
+        "docs/plans/beta/T02/plan.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/client",
+      "args": [
+        "ls-tree",
+        "-z",
+        "1a912179283668f8e0c54ec6dec21229d5458e95",
+        "--",
+        "docs/plans/beta/T04/findings.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/client",
+      "args": [
+        "ls-tree",
+        "-z",
+        "1a912179283668f8e0c54ec6dec21229d5458e95",
+        "--",
+        "docs/plans/beta/T04/plan.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/client",
+      "args": [
+        "ls-tree",
+        "-z",
+        "1a912179283668f8e0c54ec6dec21229d5458e95",
+        "--",
+        "docs/plans/beta/T06/findings.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/client",
+      "args": [
+        "ls-tree",
+        "-z",
+        "1a912179283668f8e0c54ec6dec21229d5458e95",
+        "--",
+        "docs/plans/beta/T06/plan.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/client",
+      "args": [
+        "ls-tree",
+        "-z",
+        "1a912179283668f8e0c54ec6dec21229d5458e95",
+        "--",
+        "docs/plans/beta/T08/findings.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/client",
+      "args": [
+        "ls-tree",
+        "-z",
+        "1a912179283668f8e0c54ec6dec21229d5458e95",
+        "--",
+        "docs/plans/beta/T08/plan.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/client",
+      "args": [
+        "ls-tree",
+        "-z",
+        "1a912179283668f8e0c54ec6dec21229d5458e95",
+        "--",
+        "docs/plans/beta/T10/findings.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/client",
+      "args": [
+        "ls-tree",
+        "-z",
+        "1a912179283668f8e0c54ec6dec21229d5458e95",
+        "--",
+        "docs/plans/beta/T10/plan.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/client",
+      "args": [
+        "ls-tree",
+        "-z",
+        "1a912179283668f8e0c54ec6dec21229d5458e95",
+        "--",
+        "docs/plans/beta/T12/findings.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/client",
+      "args": [
+        "ls-tree",
+        "-z",
+        "1a912179283668f8e0c54ec6dec21229d5458e95",
+        "--",
+        "docs/plans/beta/T12/plan.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/client",
+      "args": [
+        "ls-tree",
+        "-z",
+        "1a912179283668f8e0c54ec6dec21229d5458e95",
+        "--",
+        "docs/plans/beta/T14/findings.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/client",
+      "args": [
+        "ls-tree",
+        "-z",
+        "1a912179283668f8e0c54ec6dec21229d5458e95",
+        "--",
+        "docs/plans/beta/T14/plan.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/client",
+      "args": [
+        "ls-tree",
+        "-z",
+        "1a912179283668f8e0c54ec6dec21229d5458e95",
+        "--",
+        "docs/plans/beta/T16/findings.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/client",
+      "args": [
+        "ls-tree",
+        "-z",
+        "1a912179283668f8e0c54ec6dec21229d5458e95",
+        "--",
+        "docs/plans/beta/T16/plan.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/client",
+      "args": [
+        "ls-tree",
+        "-z",
+        "1a912179283668f8e0c54ec6dec21229d5458e95",
+        "--",
+        "docs/plans/beta/T18/findings.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/client",
+      "args": [
+        "ls-tree",
+        "-z",
+        "1a912179283668f8e0c54ec6dec21229d5458e95",
+        "--",
+        "docs/plans/beta/T18/plan.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/client",
+      "args": [
+        "ls-tree",
+        "-z",
+        "1a912179283668f8e0c54ec6dec21229d5458e95",
+        "--",
+        "docs/plans/beta/T20/findings.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/client",
+      "args": [
+        "rev-parse",
+        "--verify",
+        "--end-of-options",
+        "1a912179283668f8e0c54ec6dec21229d5458e95^{commit}"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/docs",
+      "args": [
+        "cat-file",
+        "blob",
+        "16c5d61199e402b706903b667fccb05bb7a6493d"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/docs",
+      "args": [
+        "cat-file",
+        "blob",
+        "57a2d7b3e719a6c908bd29e74dd3cc57d7f1caf8"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/docs",
+      "args": [
+        "cat-file",
+        "blob",
+        "9f049628b979f097902426257dc18d0ba512839a"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/docs",
+      "args": [
+        "cat-file",
+        "blob",
+        "d8867c59cb45a734ecc2c3dc94edb024f5b103a6"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/docs",
+      "args": [
+        "log",
+        "-1",
+        "--format=%H",
+        "1208d17f188106d716858cd1e2f30fff9a8835f7",
+        "--",
+        "propose/alpha/propose.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/docs",
+      "args": [
+        "log",
+        "-1",
+        "--format=%H",
+        "1208d17f188106d716858cd1e2f30fff9a8835f7",
+        "--",
+        "propose/beta/propose.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/docs",
+      "args": [
+        "ls-tree",
+        "-r",
+        "--name-only",
+        "-z",
+        "1208d17f188106d716858cd1e2f30fff9a8835f7",
+        "--",
+        "propose"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/docs",
+      "args": [
+        "ls-tree",
+        "-r",
+        "--name-only",
+        "-z",
+        "1208d17f188106d716858cd1e2f30fff9a8835f7",
+        "--",
+        "propose/beta/spec-deltas"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/docs",
+      "args": [
+        "ls-tree",
+        "-r",
+        "--name-only",
+        "-z",
+        "1208d17f188106d716858cd1e2f30fff9a8835f7",
+        "--",
+        "release"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/docs",
+      "args": [
+        "ls-tree",
+        "-r",
+        "--name-only",
+        "-z",
+        "6cb3717958711aa6b6af38c9fd71ac1f799ff5d4",
+        "--",
+        "propose/alpha/spec-deltas"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/docs",
+      "args": [
+        "ls-tree",
+        "-r",
+        "--name-only",
+        "-z",
+        "99000851196d6ce6eca7b14360301663973af4b9",
+        "--",
+        "specs"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/docs",
+      "args": [
+        "ls-tree",
+        "-r",
+        "--name-only",
+        "-z",
+        "de49b3da035db52c9ddaecdfaf7bb1bce03c28a8",
+        "--",
+        "specs"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/docs",
+      "args": [
+        "ls-tree",
+        "-z",
+        "1208d17f188106d716858cd1e2f30fff9a8835f7",
+        "--",
+        "propose/alpha/propose.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/docs",
+      "args": [
+        "ls-tree",
+        "-z",
+        "1208d17f188106d716858cd1e2f30fff9a8835f7",
+        "--",
+        "propose/beta/propose.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/docs",
+      "args": [
+        "ls-tree",
+        "-z",
+        "1208d17f188106d716858cd1e2f30fff9a8835f7",
+        "--",
+        "propose/beta/spec-deltas/delta_BETA.md"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/docs",
+      "args": [
+        "ls-tree",
+        "-z",
+        "6cb3717958711aa6b6af38c9fd71ac1f799ff5d4",
+        "--",
+        "propose/alpha/spec-deltas/delta_ALPHA.md"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/docs",
+      "args": [
+        "rev-parse",
+        "--verify",
+        "--end-of-options",
+        "1208d17f188106d716858cd1e2f30fff9a8835f7^{commit}"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/docs",
+      "args": [
+        "rev-parse",
+        "--verify",
+        "--end-of-options",
+        "6cb3717958711aa6b6af38c9fd71ac1f799ff5d4^{commit}"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/docs",
+      "args": [
+        "rev-parse",
+        "--verify",
+        "--end-of-options",
+        "99000851196d6ce6eca7b14360301663973af4b9^{commit}"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/docs",
+      "args": [
+        "rev-parse",
+        "--verify",
+        "--end-of-options",
+        "de49b3da035db52c9ddaecdfaf7bb1bce03c28a8^{commit}"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "cat-file",
+        "blob",
+        "02da9ced137f54c9b557e2ff88468b177edffd3d"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "cat-file",
+        "blob",
+        "10e0bae737d4f2a36182ac1b9a142f81b8db63d9"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "cat-file",
+        "blob",
+        "20ad564e514822843fb51ff63c4aeef6f2d3dedc"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "cat-file",
+        "blob",
+        "3d5020241065eca624e8f29e95c5a32fcfaffeb8"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "cat-file",
+        "blob",
+        "d13b15dc7328a14e0c47919036d5dd7a85d1cc2f"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "cat-file",
+        "blob",
+        "e3841a71e3e0e2507873f5be22bbc30062ff29e2"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "cat-file",
+        "blob",
+        "f85bf67533f804f36ee85b55e59f5b11630a05a2"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "11cf277accefeba5d0670672fd37a6dc3d9e1098",
+        "--",
+        "docs/plans/alpha/T01/findings.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "11cf277accefeba5d0670672fd37a6dc3d9e1098",
+        "--",
+        "docs/plans/alpha/T01/plan.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "56a143798d5fba37586efdfd75b9844c7d629398",
+        "--",
+        "docs/plans/beta/T01/findings.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "56a143798d5fba37586efdfd75b9844c7d629398",
+        "--",
+        "docs/plans/beta/T01/plan.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "7ec2fa119359dc9dd1903a96d26471b0216bcc4b",
+        "--",
+        "docs/plans/alpha/T05/findings.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "7ec2fa119359dc9dd1903a96d26471b0216bcc4b",
+        "--",
+        "docs/plans/alpha/T05/plan.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "88a77c6dfabb3a1cd741e6fc7e9f348947415689",
+        "--",
+        "docs/plans/alpha/T09/findings.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "88a77c6dfabb3a1cd741e6fc7e9f348947415689",
+        "--",
+        "docs/plans/alpha/T09/plan.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "eb4a2002c28deaa4da4a6556781d000d4ce5d886",
+        "--",
+        "docs/plans/alpha/T07/findings.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "eb4a2002c28deaa4da4a6556781d000d4ce5d886",
+        "--",
+        "docs/plans/alpha/T07/plan.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "f10908fabc7b83bb2fb2437169fbcf1fb78f8d7f",
+        "--",
+        "docs/plans/alpha/T01/findings.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "f10908fabc7b83bb2fb2437169fbcf1fb78f8d7f",
+        "--",
+        "docs/plans/alpha/T01/plan.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "f10908fabc7b83bb2fb2437169fbcf1fb78f8d7f",
+        "--",
+        "docs/plans/alpha/T03/findings.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "f10908fabc7b83bb2fb2437169fbcf1fb78f8d7f",
+        "--",
+        "docs/plans/alpha/T03/plan.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "f10908fabc7b83bb2fb2437169fbcf1fb78f8d7f",
+        "--",
+        "docs/plans/alpha/T05/findings.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "f10908fabc7b83bb2fb2437169fbcf1fb78f8d7f",
+        "--",
+        "docs/plans/alpha/T05/plan.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "f10908fabc7b83bb2fb2437169fbcf1fb78f8d7f",
+        "--",
+        "docs/plans/alpha/T07/findings.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "f10908fabc7b83bb2fb2437169fbcf1fb78f8d7f",
+        "--",
+        "docs/plans/alpha/T07/plan.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "f10908fabc7b83bb2fb2437169fbcf1fb78f8d7f",
+        "--",
+        "docs/plans/alpha/T09/findings.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "f10908fabc7b83bb2fb2437169fbcf1fb78f8d7f",
+        "--",
+        "docs/plans/alpha/T09/plan.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "f10908fabc7b83bb2fb2437169fbcf1fb78f8d7f",
+        "--",
+        "docs/plans/alpha/T11/findings.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "f10908fabc7b83bb2fb2437169fbcf1fb78f8d7f",
+        "--",
+        "docs/plans/alpha/T11/plan.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "f10908fabc7b83bb2fb2437169fbcf1fb78f8d7f",
+        "--",
+        "docs/plans/alpha/T13/findings.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "f10908fabc7b83bb2fb2437169fbcf1fb78f8d7f",
+        "--",
+        "docs/plans/alpha/T13/plan.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "f10908fabc7b83bb2fb2437169fbcf1fb78f8d7f",
+        "--",
+        "docs/plans/alpha/T15/findings.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "f10908fabc7b83bb2fb2437169fbcf1fb78f8d7f",
+        "--",
+        "docs/plans/alpha/T15/plan.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "f10908fabc7b83bb2fb2437169fbcf1fb78f8d7f",
+        "--",
+        "docs/plans/alpha/T17/findings.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "f10908fabc7b83bb2fb2437169fbcf1fb78f8d7f",
+        "--",
+        "docs/plans/alpha/T17/plan.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "f10908fabc7b83bb2fb2437169fbcf1fb78f8d7f",
+        "--",
+        "docs/plans/alpha/T19/findings.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "f10908fabc7b83bb2fb2437169fbcf1fb78f8d7f",
+        "--",
+        "docs/plans/alpha/T19/plan.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "f10908fabc7b83bb2fb2437169fbcf1fb78f8d7f",
+        "--",
+        "docs/plans/beta/T01/findings.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "f10908fabc7b83bb2fb2437169fbcf1fb78f8d7f",
+        "--",
+        "docs/plans/beta/T01/plan.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "f10908fabc7b83bb2fb2437169fbcf1fb78f8d7f",
+        "--",
+        "docs/plans/beta/T03/findings.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "f10908fabc7b83bb2fb2437169fbcf1fb78f8d7f",
+        "--",
+        "docs/plans/beta/T03/plan.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "f10908fabc7b83bb2fb2437169fbcf1fb78f8d7f",
+        "--",
+        "docs/plans/beta/T05/findings.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "f10908fabc7b83bb2fb2437169fbcf1fb78f8d7f",
+        "--",
+        "docs/plans/beta/T05/plan.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "f10908fabc7b83bb2fb2437169fbcf1fb78f8d7f",
+        "--",
+        "docs/plans/beta/T07/findings.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "f10908fabc7b83bb2fb2437169fbcf1fb78f8d7f",
+        "--",
+        "docs/plans/beta/T07/plan.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "f10908fabc7b83bb2fb2437169fbcf1fb78f8d7f",
+        "--",
+        "docs/plans/beta/T09/findings.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "f10908fabc7b83bb2fb2437169fbcf1fb78f8d7f",
+        "--",
+        "docs/plans/beta/T09/plan.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "f10908fabc7b83bb2fb2437169fbcf1fb78f8d7f",
+        "--",
+        "docs/plans/beta/T11/findings.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "f10908fabc7b83bb2fb2437169fbcf1fb78f8d7f",
+        "--",
+        "docs/plans/beta/T11/plan.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "f10908fabc7b83bb2fb2437169fbcf1fb78f8d7f",
+        "--",
+        "docs/plans/beta/T13/findings.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "f10908fabc7b83bb2fb2437169fbcf1fb78f8d7f",
+        "--",
+        "docs/plans/beta/T13/plan.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "f10908fabc7b83bb2fb2437169fbcf1fb78f8d7f",
+        "--",
+        "docs/plans/beta/T15/findings.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "f10908fabc7b83bb2fb2437169fbcf1fb78f8d7f",
+        "--",
+        "docs/plans/beta/T15/plan.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "f10908fabc7b83bb2fb2437169fbcf1fb78f8d7f",
+        "--",
+        "docs/plans/beta/T17/findings.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "f10908fabc7b83bb2fb2437169fbcf1fb78f8d7f",
+        "--",
+        "docs/plans/beta/T17/plan.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "f10908fabc7b83bb2fb2437169fbcf1fb78f8d7f",
+        "--",
+        "docs/plans/beta/T19/findings.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "f10908fabc7b83bb2fb2437169fbcf1fb78f8d7f",
+        "--",
+        "docs/plans/beta/T19/plan.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "f9b8b4790fde880a49f162d187f264ee903b1890",
+        "--",
+        "docs/plans/alpha/T03/findings.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "ls-tree",
+        "-z",
+        "f9b8b4790fde880a49f162d187f264ee903b1890",
+        "--",
+        "docs/plans/alpha/T03/plan.yaml"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "merge-base",
+        "--is-ancestor",
+        "11cf277accefeba5d0670672fd37a6dc3d9e1098",
+        "f10908fabc7b83bb2fb2437169fbcf1fb78f8d7f"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "merge-base",
+        "--is-ancestor",
+        "1a912179283668f8e0c54ec6dec21229d5458e95",
+        "f10908fabc7b83bb2fb2437169fbcf1fb78f8d7f"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "merge-base",
+        "--is-ancestor",
+        "f10908fabc7b83bb2fb2437169fbcf1fb78f8d7f",
+        "f10908fabc7b83bb2fb2437169fbcf1fb78f8d7f"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "rev-parse",
+        "--verify",
+        "--end-of-options",
+        "11cf277accefeba5d0670672fd37a6dc3d9e1098^{commit}"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "rev-parse",
+        "--verify",
+        "--end-of-options",
+        "56a143798d5fba37586efdfd75b9844c7d629398^{commit}"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "rev-parse",
+        "--verify",
+        "--end-of-options",
+        "7ec2fa119359dc9dd1903a96d26471b0216bcc4b^{commit}"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "rev-parse",
+        "--verify",
+        "--end-of-options",
+        "88a77c6dfabb3a1cd741e6fc7e9f348947415689^{commit}"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "rev-parse",
+        "--verify",
+        "--end-of-options",
+        "e3442414bdc9f4b2a553c2647cefe7d7a6723da6^1^{commit}"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "rev-parse",
+        "--verify",
+        "--end-of-options",
+        "eb4a2002c28deaa4da4a6556781d000d4ce5d886^{commit}"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "rev-parse",
+        "--verify",
+        "--end-of-options",
+        "f10908fabc7b83bb2fb2437169fbcf1fb78f8d7f^{commit}"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "rev-parse",
+        "--verify",
+        "--end-of-options",
+        "f9b8b4790fde880a49f162d187f264ee903b1890^{commit}"
+      ]
+    },
+    {
+      "repo": "/private/tmp/dsdd-visual-f3/e19/server",
+      "args": [
+        "show",
+        "-s",
+        "--format=%B",
+        "e3442414bdc9f4b2a553c2647cefe7d7a6723da6"
+      ]
+    }
+  ]
+}

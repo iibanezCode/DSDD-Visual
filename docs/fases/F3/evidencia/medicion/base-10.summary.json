@@ -1,0 +1,27 @@
+{
+  "runs": 10,
+  "median_s": 5.323676333,
+  "p95_s": 5.762712375,
+  "max_s": 5.762712375,
+  "over_10s_or_failed": 0,
+  "failed": 0,
+  "command": [
+    "/Users/igoribanez/Documents/Personal/DSDD/.venv/bin/python",
+    "-m",
+    "dsdd.cli",
+    "--root",
+    "/private/tmp/dsdd-visual-f3/e19/docs",
+    "--state-dir",
+    "/private/tmp/dsdd-visual-f3/e19/state",
+    "--json",
+    "snapshot"
+  ],
+  "checkout": "/Users/igoribanez/orca/workspaces/DSDD/visual-snapshot",
+  "commit": "38823f6bda615ec8c5628fc6f9bf79bb6c0efc07",
+  "status": "",
+  "python": "3.15.2 (main, Oct 25 2026, 16:57:51) [Clang 21.0.0 (clang-2100.3.34.2)]",
+  "pyyaml": "6.0.3",
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "cache": "warm after first; no runs discarded",
+  "includes_uv_startup": false
+}

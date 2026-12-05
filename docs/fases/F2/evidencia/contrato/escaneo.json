@@ -1,0 +1,79 @@
+[
+  {
+    "fixture": "small",
+    "schema_valid": true,
+    "differences": [],
+    "not_implemented": [],
+    "phases_ready": [],
+    "consistency": {
+      "checked": false
+    },
+    "tasks": 4
+  },
+  {
+    "fixture": "barrier",
+    "schema_valid": true,
+    "differences": [],
+    "not_implemented": [],
+    "phases_ready": [],
+    "consistency": {
+      "checked": false
+    },
+    "tasks": 4
+  },
+  {
+    "fixture": "delivery",
+    "schema_valid": true,
+    "differences": [],
+    "not_implemented": [],
+    "phases_ready": [],
+    "consistency": {
+      "checked": false
+    },
+    "tasks": 1
+  },
+  {
+    "fixture": "custom-ops",
+    "schema_valid": true,
+    "differences": [],
+    "not_implemented": [],
+    "phases_ready": [],
+    "consistency": {
+      "checked": false
+    },
+    "tasks": 16
+  },
+  {
+    "fixture": "e19",
+    "schema_valid": true,
+    "differences": [],
+    "not_implemented": [],
+    "phases_ready": [],
+    "consistency": {
+      "checked": false
+    },
+    "tasks": 40
+  },
+  {
+    "fixture": "closed",
+    "schema_valid": true,
+    "differences": [],
+    "not_implemented": [],
+    "phases_ready": [],
+    "consistency": {
+      "checked": false
+    },
+    "tasks": 4
+  },
+  {
+    "fixture": "blocking",
+    "schema_valid": true,
+    "differences": [],
+    "not_implemented": [],
+    "phases_ready": [],
+    "consistency": {
+      "checked": false
+    },
+    "tasks": 4
+  }
+]

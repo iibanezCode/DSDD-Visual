@@ -1,0 +1,14 @@
+{
+  "home": [
+    "agreement.yaml",
+    "client",
+    "delta_CORE.md",
+    "docs",
+    "product.yaml",
+    "server",
+    "server-plan.md",
+    "server-plan.yaml",
+    "skill-result.json",
+    "state"
+  ]
+}

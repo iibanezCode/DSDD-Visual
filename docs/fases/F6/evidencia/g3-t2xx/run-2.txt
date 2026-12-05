@@ -1,0 +1,6 @@
+test_model_in_node (test_model_js.ModelJsTests.test_model_in_node) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.155s
+
+OK

@@ -1,0 +1,68 @@
+{
+  "status": {
+    "old": {
+      "command": [
+        "/Users/igoribanez/Documents/Personal/DSDD/.venv/bin/python",
+        "/private/tmp/dsdd-visual-f1-val/checkout/scripts/workflow.py",
+        "--root",
+        "/private/tmp/dsdd-visual-f2/delivery/docs",
+        "--state-dir",
+        "/private/tmp/dsdd-visual-f2/delivery/state",
+        "--json",
+        "status"
+      ],
+      "exit": 0,
+      "stdout": "{\n  \"product\": \"fixture\",\n  \"proposal\": null,\n  \"task\": null,\n  \"repo\": null,\n  \"harness\": {\n    \"recorded\": {\n      \"version\": \"0.1.0\",\n      \"local_changes\": false\n    },\n    \"executed\": {\n      \"version\": \"0.1.0\",\n      \"local_changes\": false\n    },\n    \"version_changed\": false\n  },\n  \"spec_modules\": {},\n  \"tasks\": [\n    {\n      \"proposal\": \"alpha\",\n      \"task\": \"T01\",\n      \"repo\": \"server\",\n      \"state\": \"integrated\",\n      \"commit\": \"4e4013b8579b40e96085858c6c6d5306cfbaf42d\",\n      \"blockers\": []\n    }\n  ],\n  \"sprints\": [\n    {\n      \"proposal\": \"alpha\",\n      \"sprints\": [\n        {\n          \"id\": \"implicit\",\n          \"implicit\": true,\n          \"tasks\": [\n            {\n              \"task\": \"T01\",\n              \"repo\": \"server\",\n              \"state\": \"integrated\",\n              \"commit\": \"4e4013b8579b40e96085858c6c6d5306cfbaf42d\"\n            }\n          ],\n          \"ready_to_test\": true,\n          \"commits\": {\n            \"server\": {\n              \"sha\": \"4e4013b8579b40e96085858c6c6d5306cfbaf42d\",\n              \"includes_later_sprint\": false\n            }\n          },\n          \"push_reminders\": []\n        }\n      ]\n    }\n  ],\n  \"operations\": [],\n  \"actions\": [],\n  \"recommended\": null,\n  \"findings\": []\n}\n",
+      "stderr": ""
+    },
+    "new": {
+      "command": [
+        "/Users/igoribanez/Documents/Personal/DSDD/.venv/bin/python",
+        "/Users/igoribanez/orca/workspaces/DSDD/visual-snapshot/scripts/workflow.py",
+        "--root",
+        "/private/tmp/dsdd-visual-f2/delivery/docs",
+        "--state-dir",
+        "/private/tmp/dsdd-visual-f2/delivery/state",
+        "--json",
+        "status"
+      ],
+      "exit": 0,
+      "stdout": "{\n  \"product\": \"fixture\",\n  \"proposal\": null,\n  \"task\": null,\n  \"repo\": null,\n  \"harness\": {\n    \"recorded\": {\n      \"version\": \"0.1.0\",\n      \"local_changes\": false\n    },\n    \"executed\": {\n      \"version\": \"0.1.0\",\n      \"local_changes\": false\n    },\n    \"version_changed\": false\n  },\n  \"spec_modules\": {},\n  \"tasks\": [\n    {\n      \"proposal\": \"alpha\",\n      \"task\": \"T01\",\n      \"repo\": \"server\",\n      \"state\": \"integrated\",\n      \"commit\": \"4e4013b8579b40e96085858c6c6d5306cfbaf42d\",\n      \"blockers\": []\n    }\n  ],\n  \"sprints\": [\n    {\n      \"proposal\": \"alpha\",\n      \"sprints\": [\n        {\n          \"id\": \"implicit\",\n          \"implicit\": true,\n          \"tasks\": [\n            {\n              \"task\": \"T01\",\n              \"repo\": \"server\",\n              \"state\": \"integrated\",\n              \"commit\": \"4e4013b8579b40e96085858c6c6d5306cfbaf42d\"\n            }\n          ],\n          \"ready_to_test\": true,\n          \"commits\": {\n            \"server\": {\n              \"sha\": \"4e4013b8579b40e96085858c6c6d5306cfbaf42d\",\n              \"includes_later_sprint\": false\n            }\n          },\n          \"push_reminders\": []\n        }\n      ]\n    }\n  ],\n  \"operations\": [],\n  \"actions\": [],\n  \"recommended\": null,\n  \"findings\": []\n}\n",
+      "stderr": ""
+    },
+    "identical": true
+  },
+  "validate": {
+    "old": {
+      "command": [
+        "/Users/igoribanez/Documents/Personal/DSDD/.venv/bin/python",
+        "/private/tmp/dsdd-visual-f1-val/checkout/scripts/workflow.py",
+        "--root",
+        "/private/tmp/dsdd-visual-f2/delivery/docs",
+        "--state-dir",
+        "/private/tmp/dsdd-visual-f2/delivery/state",
+        "--json",
+        "validate"
+      ],
+      "exit": 0,
+      "stdout": "{\n  \"product\": \"fixture\",\n  \"valid\": true,\n  \"diagnostics\": [],\n  \"actions\": []\n}\n",
+      "stderr": ""
+    },
+    "new": {
+      "command": [
+        "/Users/igoribanez/Documents/Personal/DSDD/.venv/bin/python",
+        "/Users/igoribanez/orca/workspaces/DSDD/visual-snapshot/scripts/workflow.py",
+        "--root",
+        "/private/tmp/dsdd-visual-f2/delivery/docs",
+        "--state-dir",
+        "/private/tmp/dsdd-visual-f2/delivery/state",
+        "--json",
+        "validate"
+      ],
+      "exit": 0,
+      "stdout": "{\n  \"product\": \"fixture\",\n  \"valid\": true,\n  \"diagnostics\": [],\n  \"actions\": []\n}\n",
+      "stderr": ""
+    },
+    "identical": true
+  }
+}

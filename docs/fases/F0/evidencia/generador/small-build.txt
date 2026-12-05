@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/Users/igoribanez/Documents/Personal/DSDD-Visual/fixtures/build_fixture.py", line 64, in <module>
+    try: build()
+         ~~~~~^^
+  File "/Users/igoribanez/Documents/Personal/DSDD-Visual/fixtures/build_fixture.py", line 62, in build
+    result={'preset':a.preset,'base_sha':git.run(checkout,'rev-parse','HEAD').strip(),'elapsed_seconds':time.monotonic()-start,'expected':{'proposals':len(names),'tasks':len(names)*count},'integration_shas':{name:git.run(out/name,'rev-parse','HEAD').strip() for name in ('docs','server','client')}}
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'CompletedProcess' object has no attribute 'strip'. Did you mean '.stderr.strip' instead of '.strip'?

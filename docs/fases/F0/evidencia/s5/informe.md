@@ -1,0 +1,5 @@
+# S5 · Bloqueos de deliver
+
+El fixture `delivery2` contiene una proposal con una task integrada y una suite automática de server; `fixtures/probe_delivery.py delivery2` conservó comandos, salidas, operaciones completas y status en `resultados2.json`. Un primer intento (`resultados.json`) configuró inadvertidamente una suite client sin cobertura: quedó bloqueado por esa suite y se corrigió reconstruyendo otro fixture.
+
+La previsualización devolvió 0. La ejecución sin `--confirm` devolvió 3 y persistió `state: blocked` con `blocker: Delivery selection requires explicit confirmation before publication`. Tras usar el token de selección, la ejecución devolvió 3 y persistió `state: blocked` con `blocker: Delivery closure requires explicit confirmation of the presented results`; no se confirmó el cierre. En ambos, `status.operations` incluye el ID, comando `deliver`, estado, texto `blocker`, `pending: null` y acción de reanudación. Los dos tipos comparten estado y estructura; con lo observado no se distinguen sin interpretar el texto o consultar más contexto. No se modificó DSDD.

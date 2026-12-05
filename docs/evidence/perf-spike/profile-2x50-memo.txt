@@ -1,0 +1,20 @@
+memo findings                      wall= 17.87s git_calls=  1148 distinct=  550 git_time= 17.76s tasks=100
+memo findings+task_status          wall= 16.44s git_calls=  1062 distinct=  550 git_time= 16.34s tasks=100
+memo findings+status+git.run       wall=  8.43s git_calls=   550 distinct=  550 git_time=  8.34s
+   List reduced from 403 to 32 due to restriction <'dsdd/(queries|tasks|proposals|git)\\.py'>
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.002    0.002  489.957  489.957 /Users/igoribanez/Documents/Personal/DSDD/src/dsdd/queries.py:46(status)
+    31293    1.758    0.000  486.904    0.016 /Users/igoribanez/Documents/Personal/DSDD/src/dsdd/git.py:16(run)
+      101    0.330    0.003  481.401    4.766 /Users/igoribanez/Documents/Personal/DSDD/src/dsdd/proposals.py:357(findings)
+       99    0.001    0.000  473.312    4.781 /Users/igoribanez/Documents/Personal/DSDD/src/dsdd/tasks.py:58(blockers)
+    15731    0.144    0.000  243.761    0.015 /Users/igoribanez/Documents/Personal/DSDD/src/dsdd/git.py:54(resolve)
+     5384    0.088    0.000  171.507    0.032 /Users/igoribanez/Documents/Personal/DSDD/src/dsdd/git.py:63(blob)
+    10101    0.394    0.000  157.984    0.016 /Users/igoribanez/Documents/Personal/DSDD/src/dsdd/git.py:83(refs)
+      120    0.004    0.000    8.057    0.067 /Users/igoribanez/Documents/Personal/DSDD/src/dsdd/tasks.py:43(task_status)
+        2    0.001    0.001    6.702    3.351 /Users/igoribanez/Documents/Personal/DSDD/src/dsdd/queries.py:21(sprint_progress)
+      241    0.001    0.000    4.201    0.017 /Users/igoribanez/Documents/Personal/DSDD/src/dsdd/tasks.py:39(state_at)
+        1    0.000    0.000    0.384    0.384 /Users/igoribanez/Documents/Personal/DSDD/src/dsdd/proposals.py:75(all_frozen)
+        2    0.000    0.000    0.368    0.184 /Users/igoribanez/Documents/Personal/DSDD/src/dsdd/proposals.py:52(frozen)
+     5177    0.038    0.000    0.175    0.000 /Users/igoribanez/Documents/Personal/DSDD/src/dsdd/proposals.py:349(task_prefix)
+     5170    0.041    0.000    0.170    0.000 /Users/igoribanez/Documents/Personal/DSDD/src/dsdd/proposals.py:353(task_ref)
+supplementary reads: propose.yaml x2, plan.yaml x4, operation records x13: 0.32s with 19 git calls

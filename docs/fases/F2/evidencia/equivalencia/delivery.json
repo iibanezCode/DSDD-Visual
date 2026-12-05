@@ -1,0 +1,212 @@
+{
+  "fixture": "/private/tmp/dsdd-visual-f2/delivery",
+  "results": {
+    "status": {
+      "command": [
+        "/Users/igoribanez/Documents/Personal/DSDD/.venv/bin/python",
+        "-m",
+        "dsdd.cli",
+        "--root",
+        "/private/tmp/dsdd-visual-f2/delivery/docs",
+        "--state-dir",
+        "/private/tmp/dsdd-visual-f2/delivery/state",
+        "--json",
+        "status"
+      ],
+      "exit": 0,
+      "stderr": "",
+      "data": {
+        "product": "fixture",
+        "proposal": null,
+        "task": null,
+        "repo": null,
+        "harness": {
+          "recorded": {
+            "version": "0.1.0",
+            "local_changes": false
+          },
+          "executed": {
+            "version": "0.1.0",
+            "local_changes": false
+          },
+          "version_changed": false
+        },
+        "spec_modules": {},
+        "tasks": [
+          {
+            "proposal": "alpha",
+            "task": "T01",
+            "repo": "server",
+            "state": "integrated",
+            "commit": "4e4013b8579b40e96085858c6c6d5306cfbaf42d",
+            "blockers": []
+          }
+        ],
+        "sprints": [
+          {
+            "proposal": "alpha",
+            "sprints": [
+              {
+                "id": "implicit",
+                "implicit": true,
+                "tasks": [
+                  {
+                    "task": "T01",
+                    "repo": "server",
+                    "state": "integrated",
+                    "commit": "4e4013b8579b40e96085858c6c6d5306cfbaf42d"
+                  }
+                ],
+                "ready_to_test": true,
+                "commits": {
+                  "server": {
+                    "sha": "4e4013b8579b40e96085858c6c6d5306cfbaf42d",
+                    "includes_later_sprint": false
+                  }
+                },
+                "push_reminders": []
+              }
+            ]
+          }
+        ],
+        "operations": [],
+        "actions": [],
+        "recommended": null,
+        "findings": []
+      }
+    },
+    "snapshot": {
+      "command": [
+        "/Users/igoribanez/Documents/Personal/DSDD/.venv/bin/python",
+        "-m",
+        "dsdd.cli",
+        "--root",
+        "/private/tmp/dsdd-visual-f2/delivery/docs",
+        "--state-dir",
+        "/private/tmp/dsdd-visual-f2/delivery/state",
+        "--json",
+        "snapshot"
+      ],
+      "exit": 0,
+      "stderr": "",
+      "data": {
+        "schema": {
+          "name": "dsdd.snapshot",
+          "version": 0,
+          "experimental": true
+        },
+        "generated_at": "2026-12-05T09:06:57.803510+00:00",
+        "duration_ms": 911,
+        "harness": {
+          "version": "0.1.0",
+          "local_changes": false,
+          "commit": "38823f6bda615ec8c5628fc6f9bf79bb6c0efc07",
+          "dirty_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "product": {
+          "name": "fixture",
+          "root": "/private/tmp/dsdd-visual-f2/delivery/docs",
+          "docs_repo": "docs",
+          "actor": "Release owner",
+          "repos": [
+            "server",
+            "client"
+          ]
+        },
+        "consistency": {
+          "checked": false
+        },
+        "components": {
+          "product": {
+            "status": "ok",
+            "errors": []
+          },
+          "proposals": {
+            "status": "ok",
+            "errors": []
+          },
+          "tasks": {
+            "status": "ok",
+            "errors": []
+          },
+          "sprints": {
+            "status": "ok",
+            "errors": []
+          },
+          "plans": {
+            "status": "ok",
+            "errors": []
+          },
+          "findings": {
+            "status": "ok",
+            "errors": []
+          },
+          "operations": {
+            "status": "ok",
+            "errors": []
+          },
+          "drafts": {
+            "status": "ok",
+            "errors": []
+          }
+        },
+        "proposals": [
+          {
+            "id": "alpha",
+            "status": "ok",
+            "title": "alpha proposal",
+            "opened": "2026-12-05",
+            "revision": "f30222a7c1dca0a30e95df1e9d8705f3359472b9",
+            "sprints": [
+              {
+                "id": "implicit",
+                "implicit": true,
+                "integrated": 1,
+                "total": 1,
+                "cancelled": 0,
+                "ready_to_test": true,
+                "note": null
+              }
+            ],
+            "findings_status": "ok"
+          }
+        ],
+        "tasks": [
+          {
+            "key": "alpha/T01/server",
+            "proposal": "alpha",
+            "id": "T01",
+            "repo": "server",
+            "title": "ALPHA task 1",
+            "status": "ok",
+            "state": "integrated",
+            "commit": "4e4013b8579b40e96085858c6c6d5306cfbaf42d",
+            "priority": 0,
+            "depends_on": [],
+            "sprint": "implicit",
+            "blockers": [],
+            "blockers_incomplete": false,
+            "action": null,
+            "action_unknown": false,
+            "phases": {
+              "total": 1,
+              "completed": [
+                "skeleton"
+              ],
+              "pending": [],
+              "blocked_by": {},
+              "current": null
+            },
+            "plan_status": "ok",
+            "phase_findings": [],
+            "operations": []
+          }
+        ],
+        "findings": [],
+        "operations": [],
+        "opening": []
+      }
+    }
+  },
+  "differences": []
+}

@@ -1,0 +1,140 @@
+[
+  {
+    "label": "preview",
+    "command": [
+      "/Users/igoribanez/Documents/Personal/DSDD/.venv/bin/python",
+      "/private/tmp/dsdd-visual-f0/baseline/scripts/workflow.py",
+      "--root",
+      "/private/tmp/dsdd-visual-f0/delivery/docs",
+      "--state-dir",
+      "/private/tmp/dsdd-visual-f0/delivery/state",
+      "--json",
+      "deliver",
+      "release",
+      "--propose",
+      "alpha",
+      "--preview"
+    ],
+    "exit": 0,
+    "stdout": "{\n  \"release\": \"release\",\n  \"state\": \"preview\",\n  \"proposals\": {\n    \"alpha\": \"5c8ffc99ae658370f86fde712db4a1f2dc231250\"\n  },\n  \"candidates\": {\n    \"server\": \"72716c26464055a82897673e63923c35dedb6289\",\n    \"client\": \"1a912179283668f8e0c54ec6dec21229d5458e95\"\n  },\n  \"matrix\": [\n    {\n      \"case\": \"ALPHA-001\",\n      \"point\": \"api\",\n      \"mode\": \"automated\",\n      \"status\": \"pending\",\n      \"platform\": \"API\",\n      \"steps\": \"request\",\n      \"expected\": \"ready\",\n      \"inclusion\": \"approved proposal\",\n      \"attempts\": [],\n      \"manual\": null,\n      \"exceptions\": [],\n      \"links\": [\n        {\n          \"repo\": \"server\",\n          \"suite\": \"default\",\n          \"classname\": \"Service\",\n          \"name\": \"test_ALPHA_001\",\n          \"status\": \"pending\",\n          \"accepted_with_exception\": false,\n          \"attempt\": null\n        }\n      ]\n    }\n  ],\n  \"case_summary\": [\n    {\n      \"case\": \"ALPHA-001\",\n      \"platform\": \"API\",\n      \"status\": \"pending\",\n      \"points\": [\n        {\n          \"case\": \"ALPHA-001\",\n          \"point\": \"api\",\n          \"mode\": \"automated\",\n          \"status\": \"pending\",\n          \"platform\": \"API\",\n          \"steps\": \"request\",\n          \"expected\": \"ready\",\n          \"inclusion\": \"approved proposal\",\n          \"attempts\": [],\n          \"manual\": null,\n          \"exceptions\": [],\n          \"links\": [\n            {\n              \"repo\": \"server\",\n              \"suite\": \"default\",\n              \"classname\": \"Service\",\n              \"name\": \"test_ALPHA_001\",\n              \"status\": \"pending\",\n              \"accepted_with_exception\": false,\n              \"attempt\": null\n            }\n          ]\n        }\n      ]\n    }\n  ],\n  \"unlinked_failures\": [],\n  \"blockers\": [\n    \"ALPHA-001/api: pending\",\n    \"client/default: incomplete suite\",\n    \"server/default: incomplete suite\"\n  ],\n  \"untraced\": {\n    \"server\": null,\n    \"client\": null\n  },\n  \"trace_diagnostics\": [],\n  \"trace_corrections\": [],\n  \"configuration_specs_sha\": \"5c8ffc99ae658370f86fde712db4a1f2dc231250\",\n  \"selection\": {\n    \"actor\": \"Release owner\",\n    \"candidates\": {\n      \"server\": \"72716c26464055a82897673e63923c35dedb6289\",\n      \"client\": \"1a912179283668f8e0c54ec6dec21229d5458e95\"\n    },\n    \"proposals\": {\n      \"alpha\": \"5c8ffc99ae658370f86fde712db4a1f2dc231250\"\n    },\n    \"points\": [\n      \"ALPHA-001/api\"\n    ],\n    \"point_definitions\": {\n      \"ALPHA-001/api\": {\n        \"case\": \"ALPHA-001\",\n        \"point\": \"api\",\n        \"mode\": \"automated\",\n        \"platform\": \"API\",\n        \"steps\": \"request\",\n        \"expected\": \"ready\",\n        \"participants\": [\n          \"server\"\n        ],\n        \"links\": [\n          {\n            \"repo\": \"server\",\n            \"suite\": \"default\",\n            \"classname\": \"Service\",\n            \"name\": \"test_ALPHA_001\"\n          }\n        ],\n        \"contract\": null\n      }\n    },\n    \"inclusion_reasons\": {\n      \"ALPHA-001/api\": \"approved proposal\"\n    },\n    \"contracts\": {},\n    \"suites\": {\n      \"client/default\": {\n        \"repo\": \"client\",\n        \"name\": \"default\",\n        \"command\": [\n          \"/Users/igoribanez/Documents/Personal/DSDD/.venv/bin/python\",\n          \"run_tests.py\"\n        ],\n        \"complete\": [\n          0\n        ],\n        \"junit\": [\n          \"report.xml\"\n        ],\n        \"requires\": [],\n        \"resources\": [],\n        \"environment\": [],\n        \"regression\": true\n      },\n      \"server/default\": {\n        \"repo\": \"server\",\n        \"name\": \"default\",\n        \"command\": [\n          \"/Users/igoribanez/Documents/Personal/DSDD/.venv/bin/python\",\n          \"run_tests.py\"\n        ],\n        \"complete\": [\n          0\n        ],\n        \"junit\": [\n          \"report.xml\"\n        ],\n        \"requires\": [],\n        \"resources\": [],\n        \"environment\": [],\n        \"regression\": true\n      }\n    }\n  },\n  \"confirmation_token\": \"adf2a9b1b1d6acdc646699ca192b82dd72add75d9db1f1b6cc902278c4ea39f9\",\n  \"confirmation_required\": true,\n  \"closure_confirmation_token\": null,\n  \"closure_confirmation_required\": true,\n  \"selection_change\": null,\n  \"suites\": [\n    {\n      \"repo\": \"client\",\n      \"suite\": \"default\",\n      \"attempt\": null,\n      \"complete\": false\n    },\n    {\n      \"repo\": \"server\",\n      \"suite\": \"default\",\n      \"attempt\": null,\n      \"complete\": false\n    }\n  ]\n}\n",
+    "stderr": ""
+  },
+  {
+    "label": "selection-block",
+    "command": [
+      "/Users/igoribanez/Documents/Personal/DSDD/.venv/bin/python",
+      "/private/tmp/dsdd-visual-f0/baseline/scripts/workflow.py",
+      "--root",
+      "/private/tmp/dsdd-visual-f0/delivery/docs",
+      "--state-dir",
+      "/private/tmp/dsdd-visual-f0/delivery/state",
+      "--json",
+      "deliver",
+      "release",
+      "--propose",
+      "alpha"
+    ],
+    "exit": 3,
+    "stdout": "{\n  \"release\": \"release\",\n  \"state\": \"blocked\",\n  \"proposals\": {\n    \"alpha\": \"5c8ffc99ae658370f86fde712db4a1f2dc231250\"\n  },\n  \"candidates\": {\n    \"server\": \"72716c26464055a82897673e63923c35dedb6289\",\n    \"client\": \"1a912179283668f8e0c54ec6dec21229d5458e95\"\n  },\n  \"matrix\": [\n    {\n      \"case\": \"ALPHA-001\",\n      \"point\": \"api\",\n      \"mode\": \"automated\",\n      \"status\": \"passed\",\n      \"platform\": \"API\",\n      \"steps\": \"request\",\n      \"expected\": \"ready\",\n      \"inclusion\": \"approved proposal\",\n      \"attempts\": [\n        \"a276a4d9deb14b01\"\n      ],\n      \"manual\": null,\n      \"exceptions\": [],\n      \"links\": [\n        {\n          \"repo\": \"server\",\n          \"suite\": \"default\",\n          \"classname\": \"Service\",\n          \"name\": \"test_ALPHA_001\",\n          \"status\": \"passed\",\n          \"accepted_with_exception\": false,\n          \"attempt\": \"a276a4d9deb14b01\"\n        }\n      ]\n    }\n  ],\n  \"case_summary\": [\n    {\n      \"case\": \"ALPHA-001\",\n      \"platform\": \"API\",\n      \"status\": \"passed\",\n      \"points\": [\n        {\n          \"case\": \"ALPHA-001\",\n          \"point\": \"api\",\n          \"mode\": \"automated\",\n          \"status\": \"passed\",\n          \"platform\": \"API\",\n          \"steps\": \"request\",\n          \"expected\": \"ready\",\n          \"inclusion\": \"approved proposal\",\n          \"attempts\": [\n            \"a276a4d9deb14b01\"\n          ],\n          \"manual\": null,\n          \"exceptions\": [],\n          \"links\": [\n            {\n              \"repo\": \"server\",\n              \"suite\": \"default\",\n              \"classname\": \"Service\",\n              \"name\": \"test_ALPHA_001\",\n              \"status\": \"passed\",\n              \"accepted_with_exception\": false,\n              \"attempt\": \"a276a4d9deb14b01\"\n            }\n          ]\n        }\n      ]\n    }\n  ],\n  \"unlinked_failures\": [],\n  \"blockers\": [\n    \"client/default: incomplete suite\",\n    \"Delivery selection requires explicit confirmation before publication\"\n  ],\n  \"untraced\": {\n    \"server\": null,\n    \"client\": null\n  },\n  \"trace_diagnostics\": [],\n  \"trace_corrections\": [],\n  \"configuration_specs_sha\": \"5c8ffc99ae658370f86fde712db4a1f2dc231250\",\n  \"selection\": {\n    \"actor\": \"Release owner\",\n    \"candidates\": {\n      \"server\": \"72716c26464055a82897673e63923c35dedb6289\",\n      \"client\": \"1a912179283668f8e0c54ec6dec21229d5458e95\"\n    },\n    \"proposals\": {\n      \"alpha\": \"5c8ffc99ae658370f86fde712db4a1f2dc231250\"\n    },\n    \"points\": [\n      \"ALPHA-001/api\"\n    ],\n    \"point_definitions\": {\n      \"ALPHA-001/api\": {\n        \"case\": \"ALPHA-001\",\n        \"point\": \"api\",\n        \"mode\": \"automated\",\n        \"platform\": \"API\",\n        \"steps\": \"request\",\n        \"expected\": \"ready\",\n        \"participants\": [\n          \"server\"\n        ],\n        \"links\": [\n          {\n            \"repo\": \"server\",\n            \"suite\": \"default\",\n            \"classname\": \"Service\",\n            \"name\": \"test_ALPHA_001\"\n          }\n        ],\n        \"contract\": null\n      }\n    },\n    \"inclusion_reasons\": {\n      \"ALPHA-001/api\": \"approved proposal\"\n    },\n    \"contracts\": {},\n    \"suites\": {\n      \"client/default\": {\n        \"repo\": \"client\",\n        \"name\": \"default\",\n        \"command\": [\n          \"/Users/igoribanez/Documents/Personal/DSDD/.venv/bin/python\",\n          \"run_tests.py\"\n        ],\n        \"complete\": [\n          0\n        ],\n        \"junit\": [\n          \"report.xml\"\n        ],\n        \"requires\": [],\n        \"resources\": [],\n        \"environment\": [],\n        \"regression\": true\n      },\n      \"server/default\": {\n        \"repo\": \"server\",\n        \"name\": \"default\",\n        \"command\": [\n          \"/Users/igoribanez/Documents/Personal/DSDD/.venv/bin/python\",\n          \"run_tests.py\"\n        ],\n        \"complete\": [\n          0\n        ],\n        \"junit\": [\n          \"report.xml\"\n        ],\n        \"requires\": [],\n        \"resources\": [],\n        \"environment\": [],\n        \"regression\": true\n      }\n    }\n  },\n  \"confirmation_token\": \"adf2a9b1b1d6acdc646699ca192b82dd72add75d9db1f1b6cc902278c4ea39f9\",\n  \"confirmation_required\": true,\n  \"closure_confirmation_token\": \"26b1d928a5c89f68b4b73bf07ff1394d081a0b186045f4117e8b47bcf2f81a31\",\n  \"closure_confirmation_required\": true,\n  \"selection_change\": null,\n  \"suites\": [\n    {\n      \"repo\": \"client\",\n      \"suite\": \"default\",\n      \"attempt\": \"c0f360b6804144c6\",\n      \"complete\": false\n    },\n    {\n      \"repo\": \"server\",\n      \"suite\": \"default\",\n      \"attempt\": \"a276a4d9deb14b01\",\n      \"complete\": true\n    }\n  ],\n  \"editable_matrix\": \"release/release/matrix.yaml\",\n  \"results_snapshot\": \"release/release/results/1249d5894500524459eda26b1eaf03ce98e7f8b0d1aca28bfb11f6459233a1bb.yaml\",\n  \"issues\": \"/private/tmp/dsdd-visual-f0/delivery/state/delivery/c0a418b26d1f120c2601313f-release/release/release/issues.md\",\n  \"evidence_commit\": \"fef75c5fbb3dac9843b2b5bc304f5ce0eb05783b\",\n  \"operation\": \"593c17a5aac545df\"\n}\n",
+    "stderr": "",
+    "operation_record": {
+      "id": "593c17a5aac545df",
+      "command": "deliver",
+      "args": [
+        "--root",
+        "/private/tmp/dsdd-visual-f0/delivery/docs",
+        "--state-dir",
+        "/private/tmp/dsdd-visual-f0/delivery/state",
+        "--json",
+        "deliver",
+        "release",
+        "--propose",
+        "alpha"
+      ],
+      "cwd": "/private/tmp/dsdd-visual-f0/delivery/docs",
+      "product": "/private/tmp/dsdd-visual-f0/delivery/docs",
+      "updated": "2026-12-05T01:10:48.349170+00:00",
+      "state": "blocked",
+      "steps": {},
+      "answers": {},
+      "blocker": "client/default: incomplete suite; Delivery selection requires explicit confirmation before publication"
+    }
+  },
+  {
+    "label": "status-selection",
+    "command": [
+      "/Users/igoribanez/Documents/Personal/DSDD/.venv/bin/python",
+      "/private/tmp/dsdd-visual-f0/baseline/scripts/workflow.py",
+      "--root",
+      "/private/tmp/dsdd-visual-f0/delivery/docs",
+      "--state-dir",
+      "/private/tmp/dsdd-visual-f0/delivery/state",
+      "--json",
+      "status"
+    ],
+    "exit": 0,
+    "stdout": "{\n  \"product\": \"fixture\",\n  \"proposal\": null,\n  \"task\": null,\n  \"repo\": null,\n  \"harness\": {\n    \"recorded\": {\n      \"version\": \"0.1.0\",\n      \"local_changes\": false\n    },\n    \"executed\": {\n      \"version\": \"0.1.0\",\n      \"local_changes\": false\n    },\n    \"version_changed\": false\n  },\n  \"spec_modules\": {},\n  \"tasks\": [\n    {\n      \"proposal\": \"alpha\",\n      \"task\": \"T01\",\n      \"repo\": \"server\",\n      \"state\": \"integrated\",\n      \"commit\": \"72716c26464055a82897673e63923c35dedb6289\",\n      \"blockers\": []\n    }\n  ],\n  \"sprints\": [\n    {\n      \"proposal\": \"alpha\",\n      \"sprints\": [\n        {\n          \"id\": \"implicit\",\n          \"implicit\": true,\n          \"tasks\": [\n            {\n              \"task\": \"T01\",\n              \"repo\": \"server\",\n              \"state\": \"integrated\",\n              \"commit\": \"72716c26464055a82897673e63923c35dedb6289\"\n            }\n          ],\n          \"ready_to_test\": true,\n          \"commits\": {\n            \"server\": {\n              \"sha\": \"72716c26464055a82897673e63923c35dedb6289\",\n              \"includes_later_sprint\": false\n            }\n          },\n          \"push_reminders\": []\n        }\n      ]\n    }\n  ],\n  \"operations\": [\n    {\n      \"id\": \"593c17a5aac545df\",\n      \"command\": \"deliver\",\n      \"state\": \"blocked\",\n      \"blocker\": \"client/default: incomplete suite; Delivery selection requires explicit confirmation before publication\",\n      \"pending\": null,\n      \"action\": {\n        \"id\": \"resume/593c17a5aac545df\",\n        \"command\": \"workflow.py resume 593c17a5aac545df\",\n        \"reason\": \"Continue a saved operation\"\n      }\n    }\n  ],\n  \"actions\": [],\n  \"recommended\": null,\n  \"findings\": []\n}\n",
+    "stderr": ""
+  },
+  {
+    "label": "closure-block",
+    "command": [
+      "/Users/igoribanez/Documents/Personal/DSDD/.venv/bin/python",
+      "/private/tmp/dsdd-visual-f0/baseline/scripts/workflow.py",
+      "--root",
+      "/private/tmp/dsdd-visual-f0/delivery/docs",
+      "--state-dir",
+      "/private/tmp/dsdd-visual-f0/delivery/state",
+      "--json",
+      "deliver",
+      "release",
+      "--propose",
+      "alpha",
+      "--confirm",
+      "adf2a9b1b1d6acdc646699ca192b82dd72add75d9db1f1b6cc902278c4ea39f9"
+    ],
+    "exit": 3,
+    "stdout": "{\n  \"release\": \"release\",\n  \"state\": \"blocked\",\n  \"proposals\": {\n    \"alpha\": \"5c8ffc99ae658370f86fde712db4a1f2dc231250\"\n  },\n  \"candidates\": {\n    \"server\": \"72716c26464055a82897673e63923c35dedb6289\",\n    \"client\": \"1a912179283668f8e0c54ec6dec21229d5458e95\"\n  },\n  \"matrix\": [\n    {\n      \"case\": \"ALPHA-001\",\n      \"point\": \"api\",\n      \"mode\": \"automated\",\n      \"status\": \"passed\",\n      \"platform\": \"API\",\n      \"steps\": \"request\",\n      \"expected\": \"ready\",\n      \"inclusion\": \"approved proposal\",\n      \"attempts\": [\n        \"a276a4d9deb14b01\"\n      ],\n      \"manual\": null,\n      \"exceptions\": [],\n      \"links\": [\n        {\n          \"repo\": \"server\",\n          \"suite\": \"default\",\n          \"classname\": \"Service\",\n          \"name\": \"test_ALPHA_001\",\n          \"status\": \"passed\",\n          \"accepted_with_exception\": false,\n          \"attempt\": \"a276a4d9deb14b01\"\n        }\n      ]\n    }\n  ],\n  \"case_summary\": [\n    {\n      \"case\": \"ALPHA-001\",\n      \"platform\": \"API\",\n      \"status\": \"passed\",\n      \"points\": [\n        {\n          \"case\": \"ALPHA-001\",\n          \"point\": \"api\",\n          \"mode\": \"automated\",\n          \"status\": \"passed\",\n          \"platform\": \"API\",\n          \"steps\": \"request\",\n          \"expected\": \"ready\",\n          \"inclusion\": \"approved proposal\",\n          \"attempts\": [\n            \"a276a4d9deb14b01\"\n          ],\n          \"manual\": null,\n          \"exceptions\": [],\n          \"links\": [\n            {\n              \"repo\": \"server\",\n              \"suite\": \"default\",\n              \"classname\": \"Service\",\n              \"name\": \"test_ALPHA_001\",\n              \"status\": \"passed\",\n              \"accepted_with_exception\": false,\n              \"attempt\": \"a276a4d9deb14b01\"\n            }\n          ]\n        }\n      ]\n    }\n  ],\n  \"unlinked_failures\": [],\n  \"blockers\": [\n    \"client/default: incomplete suite\"\n  ],\n  \"untraced\": {\n    \"server\": null,\n    \"client\": null\n  },\n  \"trace_diagnostics\": [],\n  \"trace_corrections\": [],\n  \"configuration_specs_sha\": \"5c8ffc99ae658370f86fde712db4a1f2dc231250\",\n  \"selection\": {\n    \"actor\": \"Release owner\",\n    \"candidates\": {\n      \"server\": \"72716c26464055a82897673e63923c35dedb6289\",\n      \"client\": \"1a912179283668f8e0c54ec6dec21229d5458e95\"\n    },\n    \"proposals\": {\n      \"alpha\": \"5c8ffc99ae658370f86fde712db4a1f2dc231250\"\n    },\n    \"points\": [\n      \"ALPHA-001/api\"\n    ],\n    \"point_definitions\": {\n      \"ALPHA-001/api\": {\n        \"case\": \"ALPHA-001\",\n        \"point\": \"api\",\n        \"mode\": \"automated\",\n        \"platform\": \"API\",\n        \"steps\": \"request\",\n        \"expected\": \"ready\",\n        \"participants\": [\n          \"server\"\n        ],\n        \"links\": [\n          {\n            \"repo\": \"server\",\n            \"suite\": \"default\",\n            \"classname\": \"Service\",\n            \"name\": \"test_ALPHA_001\"\n          }\n        ],\n        \"contract\": null\n      }\n    },\n    \"inclusion_reasons\": {\n      \"ALPHA-001/api\": \"approved proposal\"\n    },\n    \"contracts\": {},\n    \"suites\": {\n      \"client/default\": {\n        \"repo\": \"client\",\n        \"name\": \"default\",\n        \"command\": [\n          \"/Users/igoribanez/Documents/Personal/DSDD/.venv/bin/python\",\n          \"run_tests.py\"\n        ],\n        \"complete\": [\n          0\n        ],\n        \"junit\": [\n          \"report.xml\"\n        ],\n        \"requires\": [],\n        \"resources\": [],\n        \"environment\": [],\n        \"regression\": true\n      },\n      \"server/default\": {\n        \"repo\": \"server\",\n        \"name\": \"default\",\n        \"command\": [\n          \"/Users/igoribanez/Documents/Personal/DSDD/.venv/bin/python\",\n          \"run_tests.py\"\n        ],\n        \"complete\": [\n          0\n        ],\n        \"junit\": [\n          \"report.xml\"\n        ],\n        \"requires\": [],\n        \"resources\": [],\n        \"environment\": [],\n        \"regression\": true\n      }\n    }\n  },\n  \"confirmation_token\": \"adf2a9b1b1d6acdc646699ca192b82dd72add75d9db1f1b6cc902278c4ea39f9\",\n  \"confirmation_required\": false,\n  \"closure_confirmation_token\": \"26b1d928a5c89f68b4b73bf07ff1394d081a0b186045f4117e8b47bcf2f81a31\",\n  \"closure_confirmation_required\": true,\n  \"selection_change\": null,\n  \"suites\": [\n    {\n      \"repo\": \"client\",\n      \"suite\": \"default\",\n      \"attempt\": \"c0f360b6804144c6\",\n      \"complete\": false\n    },\n    {\n      \"repo\": \"server\",\n      \"suite\": \"default\",\n      \"attempt\": \"a276a4d9deb14b01\",\n      \"complete\": true\n    }\n  ],\n  \"editable_matrix\": \"release/release/matrix.yaml\",\n  \"results_snapshot\": \"release/release/results/127991de4c088dd8163399289bdf2e7155bc35949241a97d28562c2a4f782d0f.yaml\",\n  \"issues\": \"/private/tmp/dsdd-visual-f0/delivery/state/delivery/c0a418b26d1f120c2601313f-release/release/release/issues.md\",\n  \"evidence_commit\": \"41b120f30db8b6e9a93e8e00e1e26f679932ea6d\",\n  \"operation\": \"090cd9c65cf6443b\"\n}\n",
+    "stderr": "",
+    "operation_record": {
+      "id": "090cd9c65cf6443b",
+      "command": "deliver",
+      "args": [
+        "--root",
+        "/private/tmp/dsdd-visual-f0/delivery/docs",
+        "--state-dir",
+        "/private/tmp/dsdd-visual-f0/delivery/state",
+        "--json",
+        "deliver",
+        "release",
+        "--propose",
+        "alpha",
+        "--confirm",
+        "adf2a9b1b1d6acdc646699ca192b82dd72add75d9db1f1b6cc902278c4ea39f9"
+      ],
+      "cwd": "/private/tmp/dsdd-visual-f0/delivery/docs",
+      "product": "/private/tmp/dsdd-visual-f0/delivery/docs",
+      "updated": "2026-12-05T01:10:51.041259+00:00",
+      "state": "blocked",
+      "steps": {},
+      "answers": {},
+      "blocker": "client/default: incomplete suite"
+    }
+  },
+  {
+    "label": "status-closure",
+    "command": [
+      "/Users/igoribanez/Documents/Personal/DSDD/.venv/bin/python",
+      "/private/tmp/dsdd-visual-f0/baseline/scripts/workflow.py",
+      "--root",
+      "/private/tmp/dsdd-visual-f0/delivery/docs",
+      "--state-dir",
+      "/private/tmp/dsdd-visual-f0/delivery/state",
+      "--json",
+      "status"
+    ],
+    "exit": 0,
+    "stdout": "{\n  \"product\": \"fixture\",\n  \"proposal\": null,\n  \"task\": null,\n  \"repo\": null,\n  \"harness\": {\n    \"recorded\": {\n      \"version\": \"0.1.0\",\n      \"local_changes\": false\n    },\n    \"executed\": {\n      \"version\": \"0.1.0\",\n      \"local_changes\": false\n    },\n    \"version_changed\": false\n  },\n  \"spec_modules\": {},\n  \"tasks\": [\n    {\n      \"proposal\": \"alpha\",\n      \"task\": \"T01\",\n      \"repo\": \"server\",\n      \"state\": \"integrated\",\n      \"commit\": \"72716c26464055a82897673e63923c35dedb6289\",\n      \"blockers\": []\n    }\n  ],\n  \"sprints\": [\n    {\n      \"proposal\": \"alpha\",\n      \"sprints\": [\n        {\n          \"id\": \"implicit\",\n          \"implicit\": true,\n          \"tasks\": [\n            {\n              \"task\": \"T01\",\n              \"repo\": \"server\",\n              \"state\": \"integrated\",\n              \"commit\": \"72716c26464055a82897673e63923c35dedb6289\"\n            }\n          ],\n          \"ready_to_test\": true,\n          \"commits\": {\n            \"server\": {\n              \"sha\": \"72716c26464055a82897673e63923c35dedb6289\",\n              \"includes_later_sprint\": false\n            }\n          },\n          \"push_reminders\": []\n        }\n      ]\n    }\n  ],\n  \"operations\": [\n    {\n      \"id\": \"090cd9c65cf6443b\",\n      \"command\": \"deliver\",\n      \"state\": \"blocked\",\n      \"blocker\": \"client/default: incomplete suite\",\n      \"pending\": null,\n      \"action\": {\n        \"id\": \"resume/090cd9c65cf6443b\",\n        \"command\": \"workflow.py resume 090cd9c65cf6443b\",\n        \"reason\": \"Continue a saved operation\"\n      }\n    },\n    {\n      \"id\": \"593c17a5aac545df\",\n      \"command\": \"deliver\",\n      \"state\": \"blocked\",\n      \"blocker\": \"client/default: incomplete suite; Delivery selection requires explicit confirmation before publication\",\n      \"pending\": null,\n      \"action\": {\n        \"id\": \"resume/593c17a5aac545df\",\n        \"command\": \"workflow.py resume 593c17a5aac545df\",\n        \"reason\": \"Continue a saved operation\"\n      }\n    }\n  ],\n  \"actions\": [],\n  \"recommended\": null,\n  \"findings\": []\n}\n",
+    "stderr": ""
+  }
+]

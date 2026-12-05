@@ -1,0 +1,24 @@
+test_invalid_ranges (test_config.ConfigTests.test_invalid_ranges) ... ok
+test_precedence_and_unknown_host (test_config.ConfigTests.test_precedence_and_unknown_host) ... ok
+test_authoritative_absence_removes_task (test_contract_merge.ContractMergeTests.test_authoritative_absence_removes_task) ... ok
+test_null_collection_keeps_old_and_empty_removes (test_contract_merge.ContractMergeTests.test_null_collection_keeps_old_and_empty_removes) ... ok
+test_proposal_error_preserves_its_tasks_only (test_contract_merge.ContractMergeTests.test_proposal_error_preserves_its_tasks_only) ... ok
+test_task_error_preserves_stage_but_not_derivatives (test_contract_merge.ContractMergeTests.test_task_error_preserves_stage_but_not_derivatives) ... ok
+test_unknown_fields_are_ignored_and_future_ready_is_explicit (test_contract_merge.ContractMergeTests.test_unknown_fields_are_ignored_and_future_ready_is_explicit) ... ok
+test_unknown_phases_and_product_identity (test_contract_merge.ContractMergeTests.test_unknown_phases_and_product_identity) ... ok
+test_unsupported_version_and_duplicate (test_contract_merge.ContractMergeTests.test_unsupported_version_and_duplicate) ... ok
+test_valid_and_partial_examples (test_contract_merge.ContractMergeTests.test_valid_and_partial_examples) ... ok
+test_failure_retains_view_and_persistent_backoff (test_cycle.CycleTests.test_failure_retains_view_and_persistent_backoff) ... ok
+test_no_overlapping_cycles (test_cycle.CycleTests.test_no_overlapping_cycles) ... ok
+test_each_example_has_prior_classification (test_invalid_examples.InvalidExamples.test_each_example_has_prior_classification) ... ok
+test_large_stdout_terminates (test_runner.RunnerTests.test_large_stdout_terminates) ... ok
+test_timeout_terminates_child_group (test_runner.RunnerTests.test_timeout_terminates_child_group) ... ok
+test_timeouts_and_budget (test_runner.RunnerTests.test_timeouts_and_budget) ... ok
+test_truncated_output_not_accepted (test_runner.RunnerTests.test_truncated_output_not_accepted) ... ok
+test_hosts_origins_and_headers (test_server.ServerTests.test_hosts_origins_and_headers) ... ok
+test_routes_and_methods (test_server.ServerTests.test_routes_and_methods) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 2.034s
+
+OK

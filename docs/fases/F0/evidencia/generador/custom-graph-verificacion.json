@@ -1,0 +1,76 @@
+{
+  "checks": {
+    "expected_counts": true,
+    "expected_states": true,
+    "explicit_sprints": true,
+    "finding_count": true,
+    "draft_proposals": true,
+    "extra_refs": true
+  },
+  "summary": {
+    "states": {
+      "pending": 6
+    },
+    "proposals": 1,
+    "tasks": 6,
+    "findings": [],
+    "sprints": {
+      "alpha": [
+        {
+          "id": "sprint-1",
+          "implicit": false,
+          "tasks": [
+            {
+              "task": "T01",
+              "repo": "server",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T02",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T03",
+              "repo": "server",
+              "state": "pending",
+              "commit": null
+            }
+          ],
+          "ready_to_test": false,
+          "commits": {}
+        },
+        {
+          "id": "sprint-2",
+          "implicit": false,
+          "tasks": [
+            {
+              "task": "T04",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T05",
+              "repo": "server",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T06",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            }
+          ],
+          "ready_to_test": false,
+          "commits": {}
+        }
+      ]
+    },
+    "operations": [],
+    "blocked_pending": 2
+  }
+}

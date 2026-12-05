@@ -1,0 +1,3 @@
+/Users/igoribanez/Documents/Personal/DSDD               8b2a58b [main]
+/Users/igoribanez/orca/workspaces/DSDD/DSDD-2           8b2a58b [simplify-audit]
+/Users/igoribanez/orca/workspaces/DSDD/visual-snapshot  4bce551 [visual-snapshot]

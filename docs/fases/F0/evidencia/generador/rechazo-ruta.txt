@@ -1,0 +1,3 @@
+usage: build_fixture.py [-h] --dsdd DSDD --out OUT --preset {small,e19}
+build_fixture.py: error: output must be a new directory below /private/tmp/dsdd-visual-f0
+exit=2

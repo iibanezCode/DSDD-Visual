@@ -1,0 +1,30 @@
+{
+  "checkout": "/private/tmp/dsdd-visual-f0/baseline-linked",
+  "head": "8b2a58b5ae3cf92352866833d7c455b54770070e",
+  "before": "",
+  "runs": [
+    {
+      "run": 1,
+      "exit": 0,
+      "tests": 158,
+      "seconds": 541.365,
+      "result": "OK",
+      "anomalies": []
+    },
+    {
+      "run": 2,
+      "exit": 0,
+      "tests": 158,
+      "seconds": 485.912,
+      "result": "OK",
+      "anomalies": []
+    }
+  ],
+  "import": "/private/tmp/dsdd-visual-f0/baseline-linked/src/dsdd/__init__.py",
+  "after": "",
+  "different_failure_ids": [],
+  "intermittents": [],
+  "checkout_type": "detached worktree linked to disposable clone",
+  "environment": "isolated DSDD_STATE_DIR, DSDD_HOOK_STATE and TMPDIR; PYTHONDONTWRITEBYTECODE=1; PYTHONPATH points to linked worktree src",
+  "concurrent_load": "fixture and concurrency probes ran concurrently"
+}

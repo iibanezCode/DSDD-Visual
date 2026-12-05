@@ -1,0 +1,40 @@
+{
+  "summary": "Tareas desconocidas · Avisos, bloqueos y estados desconocidos · Pregunta pendiente: 0, Rol pendiente: 0, Operación bloqueada: 0, Interrumpida: 0, En curso: 0 · Sprints listos: 0, no listos: 1, desconocidos: 0",
+  "columns": [
+    {
+      "id": "pending",
+      "label": "Pendiente",
+      "count": 0
+    },
+    {
+      "id": "planning",
+      "label": "Planificando",
+      "count": 0
+    },
+    {
+      "id": "planned",
+      "label": "Planificada",
+      "count": 0
+    },
+    {
+      "id": "implementing",
+      "label": "Implementando",
+      "count": 0
+    },
+    {
+      "id": "implemented",
+      "label": "Implementada",
+      "count": 0
+    },
+    {
+      "id": "integrated",
+      "label": "Integrada",
+      "count": 0
+    },
+    {
+      "id": "cancelled",
+      "label": "Cancelada",
+      "count": 0
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+219695db181ca43a52f7c673239d5a6f6b093b0be194fc2e23f1d4695cdf4e67  fixtures/build_fixture_f6.py
+34f5e1faf10fb1ef7293fa34ee7fdf8c128d7aa2e8a627febe3428ccd7253ee3  /private/tmp/dsdd-visual-f5/build.py

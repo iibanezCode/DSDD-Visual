@@ -1,0 +1,9 @@
+{
+  "exit": 3,
+  "stdout": "",
+  "cwd": "/private/tmp/dsdd-visual-f6/a4",
+  "args": [
+    "--state-dir",
+    "/private/tmp/dsdd-visual-f6/a4/multiple-state"
+  ]
+}

@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/Users/igoribanez/Documents/Personal/DSDD-Visual/fixtures/build_f1_fixture.py", line 6, in <module>
+    exec(compile(text, str(source), "exec"), {"__name__": "__main__", "__file__": str(source)})
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/igoribanez/Documents/Personal/DSDD-Visual/fixtures/build_fixture.py", line 184, in <module>
+    try: build()
+         ~~~~~^^
+  File "/Users/igoribanez/Documents/Personal/DSDD-Visual/fixtures/build_fixture.py", line 157, in build
+    if data.get('state')!='waiting-role': raise RuntimeError(f'expected role request: {data}')
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: expected role request: {'state': 'blocked', 'error': 'T05 must be implemented in server', 'operation': '47eb590197ed4b2d', 'pending': None, 'exit_code': 3}

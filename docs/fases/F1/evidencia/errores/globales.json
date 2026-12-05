@@ -1,0 +1,46 @@
+[
+  {
+    "case": "invalid-manifest",
+    "cwd": "/private/tmp/dsdd-visual-f1/global-errors/invalid",
+    "command": [
+      "/Users/igoribanez/Documents/Personal/DSDD/.venv/bin/python",
+      "/Users/igoribanez/orca/workspaces/DSDD/visual-snapshot/scripts/workflow.py",
+      "--state-dir",
+      "/private/tmp/dsdd-visual-f1/global-errors/state",
+      "--root",
+      "/private/tmp/dsdd-visual-f1/global-errors/invalid",
+      "snapshot"
+    ],
+    "exit": 2,
+    "stdout": "{\n  \"error\": \"/private/tmp/dsdd-visual-f1/global-errors/invalid/product.yaml: expected standalone DSDD schema 1\",\n  \"exit_code\": 2\n}\n",
+    "stderr": ""
+  },
+  {
+    "case": "missing-product",
+    "cwd": "/private/tmp/dsdd-visual-f1/global-errors/empty",
+    "command": [
+      "/Users/igoribanez/Documents/Personal/DSDD/.venv/bin/python",
+      "/Users/igoribanez/orca/workspaces/DSDD/visual-snapshot/scripts/workflow.py",
+      "--state-dir",
+      "/private/tmp/dsdd-visual-f1/global-errors/state",
+      "snapshot"
+    ],
+    "exit": 3,
+    "stdout": "{\n  \"error\": \"Cannot discover a DSDD product. Use --root or run setup.\",\n  \"exit_code\": 3\n}\n",
+    "stderr": ""
+  },
+  {
+    "case": "multiple-products",
+    "cwd": "/private/tmp/dsdd-visual-f0",
+    "command": [
+      "/Users/igoribanez/Documents/Personal/DSDD/.venv/bin/python",
+      "/Users/igoribanez/orca/workspaces/DSDD/visual-snapshot/scripts/workflow.py",
+      "--state-dir",
+      "/private/tmp/dsdd-visual-f1/global-errors/multiple-state",
+      "snapshot"
+    ],
+    "exit": 3,
+    "stdout": "{\n  \"error\": \"Multiple products match. Select --root: /private/tmp/dsdd-visual-f0/small2/docs, /private/tmp/dsdd-visual-f0/small3/docs\",\n  \"exit_code\": 3\n}\n",
+    "stderr": ""
+  }
+]

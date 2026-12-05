@@ -1,0 +1,12 @@
+{
+  "cycles": 30,
+  "expected": 30,
+  "min_interval_s": 10.002088,
+  "max_interval_s": 10.010113,
+  "failures": 0,
+  "slow": 0,
+  "intervals_under_10": 0,
+  "fixture_identical": true,
+  "changed_files": [],
+  "process_exit": 0
+}

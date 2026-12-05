@@ -1,0 +1,63 @@
+{
+  "1-small": {
+    "attempts": 179,
+    "total_calls": 179,
+    "complete_barrier_sweep": true,
+    "with_before_after_observed": true,
+    "counts": {
+      "identico-despues": 33,
+      "identico-antes": 146
+    }
+  },
+  "2": {
+    "attempts": 166,
+    "total_calls": 166,
+    "complete_barrier_sweep": true,
+    "with_before_after_observed": true,
+    "counts": {
+      "identico-despues": 29,
+      "identico-antes": 137
+    }
+  },
+  "3": {
+    "attempts": 179,
+    "total_calls": 179,
+    "complete_barrier_sweep": true,
+    "with_before_after_observed": true,
+    "counts": {
+      "identico-despues": 29,
+      "identico-antes": 150
+    }
+  },
+  "4": {
+    "attempts": 166,
+    "total_calls": 166,
+    "complete_barrier_sweep": true,
+    "with_before_after_observed": true,
+    "counts": {
+      "identico-despues": 105,
+      "error": 35,
+      "identico-antes": 26
+    }
+  },
+  "5": {
+    "attempts": 179,
+    "total_calls": 179,
+    "complete_barrier_sweep": true,
+    "with_before_after_observed": true,
+    "counts": {
+      "identico-despues": 29,
+      "mixto": 125,
+      "identico-antes": 25
+    }
+  },
+  "6-process": {
+    "attempts": 50,
+    "total_calls": null,
+    "complete_barrier_sweep": null,
+    "with_before_after_observed": true,
+    "counts": {
+      "identico-despues": 50
+    }
+  }
+}

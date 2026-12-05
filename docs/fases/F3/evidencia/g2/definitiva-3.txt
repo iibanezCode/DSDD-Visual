@@ -1,0 +1,19 @@
+test_aba_is_a_documented_limit (test_snapshot_consistency.ConsistencyTests.test_aba_is_a_documented_limit) ... ok
+test_budget_can_stop_before_retry_and_return_unstable (test_snapshot_consistency.ConsistencyTests.test_budget_can_stop_before_retry_and_return_unstable) ... ok
+test_cache_is_attempt_local (test_snapshot_consistency.ConsistencyTests.test_cache_is_attempt_local) ... ok
+test_deadline_kills_git_process_group (test_snapshot_consistency.ConsistencyTests.test_deadline_kills_git_process_group) ... ok
+test_discarded_attempt_does_not_leak_errors (test_snapshot_consistency.ConsistencyTests.test_discarded_attempt_does_not_leak_errors) ... ok
+test_eight_inflight_git_processes_are_collected (test_snapshot_consistency.ConsistencyTests.test_eight_inflight_git_processes_are_collected) ... ok
+test_file_replacement_deletion_and_metadata_aba (test_snapshot_consistency.ConsistencyTests.test_file_replacement_deletion_and_metadata_aba) ... ok
+test_integration_ref_advance_retries_with_head_elsewhere (test_snapshot_consistency.ConsistencyTests.test_integration_ref_advance_retries_with_head_elsewhere) ... ok
+test_invalid_cli_flag_values_rejected (test_snapshot_consistency.ConsistencyTests.test_invalid_cli_flag_values_rejected) ... ok
+test_missing_ref_and_sha_peel (test_snapshot_consistency.ConsistencyTests.test_missing_ref_and_sha_peel) ... ok
+test_persistent_movement_yields_unstable (test_snapshot_consistency.ConsistencyTests.test_persistent_movement_yields_unstable) ... ok
+test_ref_creation_movement_and_deletion (test_snapshot_consistency.ConsistencyTests.test_ref_creation_movement_and_deletion) ... ok
+test_refs_and_local_state_changes_detected (test_snapshot_consistency.ConsistencyTests.test_refs_and_local_state_changes_detected) ... ok
+test_unpinned_reads_rejected_and_functions_restored (test_snapshot_consistency.ConsistencyTests.test_unpinned_reads_rejected_and_functions_restored) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 4.333s
+
+OK

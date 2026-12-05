@@ -1,0 +1,36 @@
+{
+  "preset": "custom",
+  "base_sha": "8b2a58b5ae3cf92352866833d7c455b54770070e",
+  "elapsed_seconds": 7.441525291884318,
+  "expected": {
+    "proposals": 1,
+    "tasks": 6,
+    "states": {
+      "pending": 4,
+      "planning": 2
+    }
+  },
+  "integration_shas": {
+    "docs": "2943465834ecc192b3fac9b7cc55815b884256af",
+    "server": "1a912179283668f8e0c54ec6dec21229d5458e95",
+    "client": "1a912179283668f8e0c54ec6dec21229d5458e95"
+  },
+  "parameters": {
+    "proposals": 1,
+    "tasks_per_proposal": 6,
+    "dependency_stride": 0,
+    "explicit_sprints": 0,
+    "planned_per_proposal": 0,
+    "task_states": [],
+    "findings": [],
+    "close_findings": false,
+    "extra_refs": 0,
+    "operations": [
+      "role",
+      "question",
+      "blocked",
+      "interrupted"
+    ],
+    "draft_proposals": 0
+  }
+}

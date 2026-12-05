@@ -1,0 +1,3 @@
+Apple M3 Pro
+12 logical CPUs
+Obtained with sysctl -n machdep.cpu.brand_string hw.ncpu outside sandbox; the identical command inside sandbox returned EPERM.

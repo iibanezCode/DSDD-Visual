@@ -1,0 +1,24 @@
+ docs/snapshot.md                                   |  25 ++
+ docs/workflow.md                                   |   1 +
+ .../snapshot-examples/invalid/blockers-array.json  | 159 +++++++
+ .../invalid/component-status.json                  | 159 +++++++
+ .../snapshot-examples/invalid/duplicate-key.json   | 177 ++++++++
+ .../invalid/error-missing-scope.json               | 166 +++++++
+ .../invalid/missing-consistency.json               | 156 +++++++
+ .../snapshot-examples/invalid/missing-product.json | 149 ++++++
+ .../invalid/unsupported-version.json               | 159 +++++++
+ .../snapshot-examples/invalid/wrong-type.json      | 159 +++++++
+ reference/snapshot-examples/partial/proposal.json  |  87 ++++
+ reference/snapshot-examples/partial/release.json   |  75 ++++
+ reference/snapshot-examples/partial/task.json      | 174 +++++++
+ reference/snapshot-examples/valid/empty.json       |  67 +++
+ reference/snapshot-examples/valid/explicit.json    | 159 +++++++
+ reference/snapshot-examples/valid/implicit.json    | 159 +++++++
+ reference/snapshot-schema.json                     | 499 +++++++++++++++++++++
+ src/dsdd/cli.py                                    |  19 +-
+ src/dsdd/snapshot.py                               | 192 ++++++++
+ tests/snapshot_schema_support.py                   |  51 +++
+ tests/test_snapshot.py                             | 126 ++++++
+ tests/test_snapshot_integration.py                 | 100 +++++
+ tests/test_snapshot_schema.py                      |  26 ++
+ 23 files changed, 3043 insertions(+), 1 deletion(-)

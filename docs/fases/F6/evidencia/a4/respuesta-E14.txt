@@ -1,0 +1,17 @@
+**Causa:** No es un fallo del harness. El harness arrancó bien (commit fijado, `uv` y Python correctos) y devolvió un error controlado: `Cannot discover a DSDD product` (exit 3). Es decir, no encontró ningún producto DSDD en la carpeta analizada.
+
+Los datos del informe lo confirman:
+- La carpeta es `.../a4/empty`, con nombre literal "empty" (vacía o sin la estructura de un producto DSDD).
+- `Raíz solicitada: None`, así que no se pasó `--root`.
+- `Candidatos locales: ninguno`, así que no hay ningún producto detectable por autodescubrimiento.
+- `--state-dir` apunta a `empty-state`, que tampoco aporta configuración previa de setup.
+
+El mensaje "harness-failed" es solo la etiqueta genérica del visor para cualquier exit distinto de 0.
+
+**Qué haría, en orden:**
+1. Comprobar si la carpeta realmente está vacía: `ls -la /private/tmp/dsdd-visual-f6/a4/empty`. Si es un caso de prueba intencionado ("empty"), este resultado es el esperado y no hay nada que arreglar; solo habría que hacer que el visor lo muestre como "sin producto" en lugar de error.
+2. Si debería contener un producto, localizar su raíz real y reintentar con `--root <ruta>` en el mismo comando.
+3. Si es un producto nuevo, ejecutar el setup del harness para crearlo y registrar el estado en `empty-state`, y luego repetir el `snapshot`.
+4. Para mejorar la herramienta: distinguir en el visor el exit 3 de "no hay producto" de los fallos reales del harness, y ofrecer en el diagnóstico la sugerencia concreta (`--root` o setup) en vez del texto genérico de "comprueba la ruta".
+
+¿Quieres que ejecute el paso 1 y, según lo que haya, pruebe el reintento con `--root`?

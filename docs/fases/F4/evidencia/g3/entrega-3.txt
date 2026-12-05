@@ -1,0 +1,29 @@
+test_large_stdout_terminates (test_runner.RunnerTests.test_large_stdout_terminates) ... ok
+test_stderr_is_bounded_and_marked (test_runner.RunnerTests.test_stderr_is_bounded_and_marked) ... ok
+test_timeout_terminates_child_group (test_runner.RunnerTests.test_timeout_terminates_child_group) ... ok
+test_timeouts_and_budget (test_runner.RunnerTests.test_timeouts_and_budget) ... ok
+test_truncated_output_not_accepted (test_runner.RunnerTests.test_truncated_output_not_accepted) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.726s
+
+OK
+test_backoff_caps_and_success_resets (test_cycle.CycleTests.test_backoff_caps_and_success_resets) ... ok
+test_failure_retains_view_and_persistent_backoff (test_cycle.CycleTests.test_failure_retains_view_and_persistent_backoff) ... ok
+test_identity_change_preserves_previous_units_as_stale (test_cycle.CycleTests.test_identity_change_preserves_previous_units_as_stale) ... ok
+test_no_overlapping_cycles (test_cycle.CycleTests.test_no_overlapping_cycles) ... ok
+test_refresh_rate_limit (test_cycle.CycleTests.test_refresh_rate_limit) ... ok
+test_unsupported_version_rejected_before_merge (test_cycle.CycleTests.test_unsupported_version_rejected_before_merge) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.158s
+
+OK
+test_hosts_origins_and_headers (test_server.ServerTests.test_hosts_origins_and_headers) ... ok
+test_routes_and_methods (test_server.ServerTests.test_routes_and_methods) ... ok
+test_security_headers_on_errors (test_server.ServerTests.test_security_headers_on_errors) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 1.541s
+
+OK

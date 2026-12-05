@@ -1,0 +1,45 @@
+{
+  "session": "refs-200",
+  "load_before": [
+    5.1181640625,
+    3.08837890625,
+    2.59814453125
+  ],
+  "start_time": 1796480842.625411,
+  "fixture": "/private/tmp/dsdd-visual-f6/e19-refs-200",
+  "dsdd": "/private/tmp/dsdd-visual-f6/dsdd-pin",
+  "cycles_requested": 10,
+  "startup_s": 1.5651149170007557,
+  "initial_counts": {
+    "pending": 40
+  },
+  "harness": {
+    "version": "0.1.0",
+    "local_changes": false,
+    "commit": "d598d18aa522a1152371d7b8d2ac8b72c1ed3383",
+    "dirty_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "proposals": 2,
+  "tasks": 40,
+  "summary": {
+    "n": 10,
+    "median_s": 1.5125465,
+    "p95_s": 1.583859,
+    "max_s": 1.583859,
+    "over_10_s": 0,
+    "failures": 0
+  },
+  "refresh_rejections": [],
+  "unstable_or_retried": 0,
+  "process_exit": 0,
+  "stderr": "",
+  "fixture_identical": true,
+  "changed_files": [],
+  "fixture_files": 317,
+  "load_after": [
+    4.1962890625,
+    3.0615234375,
+    2.60400390625
+  ],
+  "end_time": 1796480871.8034549
+}

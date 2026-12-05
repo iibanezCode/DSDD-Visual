@@ -1,0 +1,24 @@
+test_large_stdout_terminates (test_runner.RunnerTests.test_large_stdout_terminates) ... ok
+test_timeout_terminates_child_group (test_runner.RunnerTests.test_timeout_terminates_child_group) ... ok
+test_timeouts_and_budget (test_runner.RunnerTests.test_timeouts_and_budget) ... ok
+test_truncated_output_not_accepted (test_runner.RunnerTests.test_truncated_output_not_accepted) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.661s
+
+OK
+test_failure_retains_view_and_persistent_backoff (test_cycle.CycleTests.test_failure_retains_view_and_persistent_backoff) ... ok
+test_identity_change_preserves_previous_units_as_stale (test_cycle.CycleTests.test_identity_change_preserves_previous_units_as_stale) ... ok
+test_no_overlapping_cycles (test_cycle.CycleTests.test_no_overlapping_cycles) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.040s
+
+OK
+test_hosts_origins_and_headers (test_server.ServerTests.test_hosts_origins_and_headers) ... ok
+test_routes_and_methods (test_server.ServerTests.test_routes_and_methods) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 1.031s
+
+OK

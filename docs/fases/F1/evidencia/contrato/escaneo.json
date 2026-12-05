@@ -1,0 +1,44 @@
+[
+  {
+    "file": "DSDD-Visual/docs/fases/F1/evidencia/equivalencia/barrier-reconstruido.json",
+    "tasks": 4,
+    "schema_valid": true,
+    "unknowns_ok": true,
+    "differences": []
+  },
+  {
+    "file": "DSDD-Visual/docs/fases/F1/evidencia/equivalencia/closed-reconstruido.json",
+    "tasks": 4,
+    "schema_valid": true,
+    "unknowns_ok": true,
+    "differences": []
+  },
+  {
+    "file": "DSDD-Visual/docs/fases/F1/evidencia/equivalencia/custom-reconstruido.json",
+    "tasks": 16,
+    "schema_valid": true,
+    "unknowns_ok": true,
+    "differences": []
+  },
+  {
+    "file": "DSDD-Visual/docs/fases/F1/evidencia/equivalencia/delivery-reconstruido.json",
+    "tasks": 1,
+    "schema_valid": true,
+    "unknowns_ok": true,
+    "differences": []
+  },
+  {
+    "file": "DSDD-Visual/docs/fases/F1/evidencia/equivalencia/e19-reconstruido.json",
+    "tasks": 40,
+    "schema_valid": true,
+    "unknowns_ok": true,
+    "differences": []
+  },
+  {
+    "file": "DSDD-Visual/docs/fases/F1/evidencia/equivalencia/small-reconstruido.json",
+    "tasks": 4,
+    "schema_valid": true,
+    "unknowns_ok": true,
+    "differences": []
+  }
+]

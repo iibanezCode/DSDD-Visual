@@ -1,0 +1,3 @@
+# Instalación con red y caché de sistema fría
+
+No ejecutadas. Para probar una instalación con caché vacía se necesita una red que pueda descargar las dependencias de compilación y ejecución; debe usarse una caché y directorios de herramienta nuevos dentro de `/private/tmp/dsdd-visual-f6/`, registrar las descargas y repetir luego con `UV_OFFLINE=1`. La purga de caché del sistema requiere privilegios y afecta al ordenador completo; no se ha ejecutado. La prueba con caché vacía y sin red falló con el mensaje esperado por falta de setuptools; la instalación offline desde caché preparada sí arrancó.

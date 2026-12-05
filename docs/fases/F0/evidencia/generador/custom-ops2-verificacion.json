@@ -1,0 +1,127 @@
+{
+  "checks": {
+    "expected_counts": true,
+    "expected_states": true,
+    "finding_count": true,
+    "operation_role": true,
+    "operation_question": true,
+    "operation_blocked": true,
+    "operation_interrupted": true,
+    "extra_refs": true
+  },
+  "summary": {
+    "states": {
+      "planning": 2,
+      "pending": 4
+    },
+    "proposals": 1,
+    "tasks": 6,
+    "findings": [],
+    "sprints": {
+      "alpha": [
+        {
+          "id": "implicit",
+          "implicit": true,
+          "tasks": [
+            {
+              "task": "T01",
+              "repo": "server",
+              "state": "planning",
+              "commit": "1a912179283668f8e0c54ec6dec21229d5458e95"
+            },
+            {
+              "task": "T02",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T03",
+              "repo": "server",
+              "state": "planning",
+              "commit": "1a912179283668f8e0c54ec6dec21229d5458e95"
+            },
+            {
+              "task": "T04",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T05",
+              "repo": "server",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T06",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            }
+          ],
+          "ready_to_test": false,
+          "commits": {}
+        }
+      ]
+    },
+    "operations": [
+      {
+        "id": "44dd5174981e4fb8",
+        "command": "synthetic-interrupted",
+        "state": "interrupted",
+        "blocker": "Synthetic fixture interruption",
+        "pending": null,
+        "action": {
+          "id": "resume/44dd5174981e4fb8",
+          "command": "workflow.py resume 44dd5174981e4fb8",
+          "reason": "Continue a saved operation"
+        }
+      },
+      {
+        "id": "f08225dbc2f34020",
+        "command": "plan",
+        "state": "blocked",
+        "blocker": "alpha/T99 has no task in server",
+        "pending": null,
+        "action": {
+          "id": "resume/f08225dbc2f34020",
+          "command": "workflow.py resume f08225dbc2f34020",
+          "reason": "Continue a saved operation"
+        }
+      },
+      {
+        "id": "bd85f8ef7f314bde",
+        "command": "plan",
+        "state": "blocked",
+        "blocker": "Proceed?\nfixture\nRecommendation: yes",
+        "pending": {
+          "id": "fixture-question",
+          "question": "Proceed?",
+          "evidence": "fixture",
+          "recommendation": "yes",
+          "role": "plan-verifier",
+          "fingerprint": "7a147ae63b40c6b000cceda2db8372e269d4c42b540f3cfc924b5b4f397a5e48"
+        },
+        "action": {
+          "id": "resume/bd85f8ef7f314bde",
+          "command": "workflow.py resume bd85f8ef7f314bde",
+          "reason": "Continue a saved operation"
+        }
+      },
+      {
+        "id": "8bb95cdaa9ba4b06",
+        "command": "plan",
+        "state": "waiting-role",
+        "blocker": "Awaiting plan-verifier for request ff6ef6d9b84ff32d8f0eebd3",
+        "pending": null,
+        "action": {
+          "id": "resume/8bb95cdaa9ba4b06",
+          "command": "workflow.py resume 8bb95cdaa9ba4b06",
+          "reason": "Continue a saved operation"
+        }
+      }
+    ],
+    "blocked_pending": 0
+  }
+}

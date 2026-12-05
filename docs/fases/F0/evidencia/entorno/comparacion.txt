@@ -1,0 +1,10 @@
+main_head: IGUAL
+main_status: IGUAL
+other_status: IGUAL
+other_files: IGUAL
+branches: IGUAL
+worktrees: IGUAL
+state: IGUAL
+cache: IGUAL
+suite_resources_count: 363 -> 469
+La ruta de recursos es /tmp/dsdd-suite-resources-<uid>; su aumento de 106 entradas se conserva para no borrar datos ajenos. El clon aislado /private/tmp/dsdd-visual-f0/baseline queda en el scratch y no añade worktree ni rama al repositorio de DSDD. Se abrió y cerró una pestaña de Orca y se detuvo el servidor 127.0.0.1:18743. Los fixtures y las cachés temporales quedan en /private/tmp/dsdd-visual-f0 para la auditoría. El árbol del clon está limpio y no contiene __pycache__ (véanse baseline-status.txt, baseline-diff.txt y ../uv/pycache.txt). La entrada .DS_Store del visor existía antes de F0 y se preservó.

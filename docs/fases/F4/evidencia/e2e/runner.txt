@@ -1,0 +1,8 @@
+{
+  "code": "json-invalid",
+  "exit": 2,
+  "stderr": "error: Could not acquire lock\n  cause: Could not create temporary file\n  cause: Operation not permitted (os error 1) at path \"/Users/igoribanez/.cache/uv/.tmpkSlgI7\"\n",
+  "tasks": 0,
+  "consistency": null,
+  "harness": null
+}

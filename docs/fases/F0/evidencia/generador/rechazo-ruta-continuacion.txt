@@ -1,0 +1,15 @@
+usage: build_fixture.py [-h] --dsdd DSDD --out OUT
+                        --preset {small,e19,delivery,barrier,custom}
+                        [--exercise-client] [--proposals PROPOSALS]
+                        [--tasks-per-proposal TASKS_PER_PROPOSAL]
+                        [--dependency-stride DEPENDENCY_STRIDE]
+                        [--depends PROPOSAL:TASK:DEPENDENCY]
+                        [--explicit-sprints EXPLICIT_SPRINTS]
+                        [--planned-per-proposal PLANNED_PER_PROPOSAL]
+                        [--task-state PROPOSAL:TASK:STATE]
+                        [--finding PROPOSAL:TASK[:PHASE]] [--close-findings]
+                        [--extra-refs EXTRA_REFS]
+                        [--operation {role,question,blocked,interrupted}]
+                        [--draft-proposals DRAFT_PROPOSALS]
+build_fixture.py: error: output must be a new directory below an F0 scratch directory
+exit=2

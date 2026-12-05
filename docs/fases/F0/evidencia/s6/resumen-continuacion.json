@@ -1,0 +1,222 @@
+{
+  "c1-fresh-harness": {
+    "file": "DSDD-Visual/docs/fases/F0/evidencia/s6/fresh-c1-small.jsonl",
+    "n": 179,
+    "total_calls": 179,
+    "counts": {
+      "identico-despues": 33,
+      "identico-antes": 146
+    },
+    "rates": {
+      "identico-despues": 0.18435754189944134,
+      "identico-antes": 0.8156424581005587
+    },
+    "distinct_errors": [],
+    "mixed_barriers": []
+  },
+  "c2-fresh-harness": {
+    "file": "DSDD-Visual/docs/fases/F0/evidencia/s6/fresh-c2.jsonl",
+    "n": 166,
+    "total_calls": 166,
+    "counts": {
+      "identico-despues": 29,
+      "identico-antes": 137
+    },
+    "rates": {
+      "identico-despues": 0.1746987951807229,
+      "identico-antes": 0.8253012048192772
+    },
+    "distinct_errors": [],
+    "mixed_barriers": []
+  },
+  "c3-fresh-harness": {
+    "file": "DSDD-Visual/docs/fases/F0/evidencia/s6/fresh-c3.jsonl",
+    "n": 179,
+    "total_calls": 179,
+    "counts": {
+      "identico-despues": 29,
+      "identico-antes": 150
+    },
+    "rates": {
+      "identico-despues": 0.16201117318435754,
+      "identico-antes": 0.8379888268156425
+    },
+    "distinct_errors": [],
+    "mixed_barriers": []
+  },
+  "c4-fresh-harness": {
+    "file": "DSDD-Visual/docs/fases/F0/evidencia/s6/fresh-c4.jsonl",
+    "n": 166,
+    "total_calls": 166,
+    "counts": {
+      "identico-despues": 105,
+      "error": 35,
+      "identico-antes": 26
+    },
+    "rates": {
+      "identico-despues": 0.6325301204819277,
+      "error": 0.21084337349397592,
+      "identico-antes": 0.1566265060240964
+    },
+    "distinct_errors": [
+      "{\"error\": \"Invalid local state at /private/tmp/dsdd-visual-f0/fresh-c4/state/operations/ffffffffffffffff.json: Expecting value: line 1 column 7 (char 6)\", \"exit_code\": 2}"
+    ],
+    "mixed_barriers": []
+  },
+  "c5-fresh-harness": {
+    "file": "DSDD-Visual/docs/fases/F0/evidencia/s6/fresh-c5.jsonl",
+    "n": 179,
+    "total_calls": 179,
+    "counts": {
+      "identico-despues": 29,
+      "mixto": 125,
+      "identico-antes": 25
+    },
+    "rates": {
+      "identico-despues": 0.16201117318435754,
+      "mixto": 0.6983240223463687,
+      "identico-antes": 0.13966480446927373
+    },
+    "distinct_errors": [],
+    "mixed_barriers": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154
+    ]
+  },
+  "C6-fresh-process": {
+    "file": "DSDD-Visual/docs/fases/F0/evidencia/s6/fresh-c6-process.jsonl",
+    "n": 50,
+    "total_calls": null,
+    "counts": {
+      "identico-despues": 50
+    },
+    "rates": {
+      "identico-despues": 1.0
+    },
+    "distinct_errors": [],
+    "mixed_barriers": []
+  }
+}

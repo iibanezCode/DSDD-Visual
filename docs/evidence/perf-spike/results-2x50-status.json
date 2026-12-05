@@ -1,0 +1,2 @@
+{"fixture": "fx-2x50", "tasks": 100, "states": {"integrated": 1, "pending": 96, "planned": 2, "implemented": 1}, "findings": 1, "runs_s": [478.83], "median_s": 478.83, "unchanged": true, "json_bytes": 59452}
+finished

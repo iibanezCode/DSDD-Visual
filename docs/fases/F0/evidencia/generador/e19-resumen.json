@@ -1,0 +1,321 @@
+{
+  "checks": {
+    "expected_counts": true,
+    "implementing": true,
+    "integrated": true,
+    "implemented": true,
+    "planned": true,
+    "cancelled": true,
+    "blocked_pending": true,
+    "phase_finding": true,
+    "alpha_sprints": true,
+    "beta_implicit": true
+  },
+  "summary": {
+    "states": {
+      "integrated": 1,
+      "pending": 33,
+      "implemented": 1,
+      "planned": 1,
+      "implementing": 3,
+      "cancelled": 1
+    },
+    "proposals": 2,
+    "tasks": 40,
+    "findings": [
+      {
+        "id": "server-T07-F264548e67f6c485886dd6fe26cee1343",
+        "summary": "Blocking phase",
+        "evidence": "fixture",
+        "repo": "server",
+        "task": "T07",
+        "source": "04a3327359701878c18f4befd699439ec7a40fb0",
+        "affected": [
+          [
+            "T07",
+            "server"
+          ]
+        ],
+        "blocks": true,
+        "actor": "Release owner",
+        "phase": "finish"
+      }
+    ],
+    "sprints": {
+      "alpha": [
+        {
+          "id": "sprint-1",
+          "implicit": false,
+          "tasks": [
+            {
+              "task": "T01",
+              "repo": "server",
+              "state": "integrated",
+              "commit": "8b2c924777a35a2888191d60c0325f18d3cc538b"
+            },
+            {
+              "task": "T02",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T03",
+              "repo": "server",
+              "state": "implemented",
+              "commit": "41bb553f6c5c77911658a41a1f978b3ad03cfd36"
+            },
+            {
+              "task": "T04",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T05",
+              "repo": "server",
+              "state": "planned",
+              "commit": "1e3a0260e9aed9e376cca67071a760618a338ef1"
+            },
+            {
+              "task": "T06",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T07",
+              "repo": "server",
+              "state": "implementing",
+              "commit": "c71faef6959ed24e40d4ef6be7dd97c8650acfed"
+            },
+            {
+              "task": "T08",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T09",
+              "repo": "server",
+              "state": "implementing",
+              "commit": "8640af25a9868817fc874242f92cc5ce5219546d"
+            },
+            {
+              "task": "T10",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            }
+          ],
+          "ready_to_test": false,
+          "commits": {
+            "server": {
+              "sha": "8b2c924777a35a2888191d60c0325f18d3cc538b",
+              "includes_later_sprint": false
+            }
+          }
+        },
+        {
+          "id": "sprint-2",
+          "implicit": false,
+          "tasks": [
+            {
+              "task": "T11",
+              "repo": "server",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T12",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T13",
+              "repo": "server",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T14",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T15",
+              "repo": "server",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T16",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T17",
+              "repo": "server",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T18",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T19",
+              "repo": "server",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T20",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            }
+          ],
+          "ready_to_test": false,
+          "commits": {}
+        }
+      ],
+      "beta": [
+        {
+          "id": "implicit",
+          "implicit": true,
+          "tasks": [
+            {
+              "task": "T01",
+              "repo": "server",
+              "state": "implementing",
+              "commit": "1d18ffd494d8e513c4cd562a2265b9fe2d983919"
+            },
+            {
+              "task": "T02",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T03",
+              "repo": "server",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T04",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T05",
+              "repo": "server",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T06",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T07",
+              "repo": "server",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T08",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T09",
+              "repo": "server",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T10",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T11",
+              "repo": "server",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T12",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T13",
+              "repo": "server",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T14",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T15",
+              "repo": "server",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T16",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T17",
+              "repo": "server",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T18",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T19",
+              "repo": "server",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T20",
+              "repo": "client",
+              "state": "cancelled",
+              "commit": null
+            }
+          ],
+          "ready_to_test": false,
+          "commits": {}
+        }
+      ]
+    },
+    "blocked_pending": 10
+  }
+}

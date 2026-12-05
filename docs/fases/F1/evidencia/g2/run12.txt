@@ -1,0 +1,22 @@
+test_error_retryability (test_snapshot.SnapshotTests.test_error_retryability) ... ok
+test_harness_hash_tracks_versioned_and_untracked_content (test_snapshot.SnapshotTests.test_harness_hash_tracks_versioned_and_untracked_content) ... ok
+test_harness_outside_git (test_snapshot.SnapshotTests.test_harness_outside_git) ... ok
+test_one_unreadable_proposal_remains_visible (test_snapshot.SnapshotTests.test_one_unreadable_proposal_remains_visible) ... ok
+test_order_and_sprint_counts (test_snapshot.SnapshotTests.test_order_and_sprint_counts) ... ok
+test_partial_task_error_keeps_identity_and_unknowns (test_snapshot.SnapshotTests.test_partial_task_error_keeps_identity_and_unknowns) ... ok
+test_priority_order_is_stable (test_snapshot.SnapshotTests.test_priority_order_is_stable) ... ok
+test_real_empty_product_schema_and_no_writes (test_snapshot.SnapshotTests.test_real_empty_product_schema_and_no_writes) ... ok
+test_release_failure_does_not_invent_empty_proposals (test_snapshot.SnapshotTests.test_release_failure_does_not_invent_empty_proposals) ... ok
+test_release_listing_error_preserves_unknown (test_snapshot.SnapshotTests.test_release_listing_error_preserves_unknown) ... ok
+test_unexpected_error_is_global_four (test_snapshot.SnapshotTests.test_unexpected_error_is_global_four) ... ok
+test_unexpected_programming_error_propagates_from_source (test_snapshot.SnapshotTests.test_unexpected_programming_error_propagates_from_source) ... ok
+test_unrelated_key_error_is_not_converted_to_proposal_data (test_snapshot.SnapshotTests.test_unrelated_key_error_is_not_converted_to_proposal_data) ... ok
+test_unrelated_key_error_is_not_converted_to_task_data (test_snapshot.SnapshotTests.test_unrelated_key_error_is_not_converted_to_task_data) ... ok
+test_real_proposals_partial_errors_and_readonly (test_snapshot_integration.SnapshotIntegrationTests.test_real_proposals_partial_errors_and_readonly) ... ok
+test_examples (test_snapshot_schema.SnapshotSchemaTests.test_examples) ... ok
+test_non_string_identity_rejected_as_validation_error (test_snapshot_schema.SnapshotSchemaTests.test_non_string_identity_rejected_as_validation_error) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 25.075s
+
+OK

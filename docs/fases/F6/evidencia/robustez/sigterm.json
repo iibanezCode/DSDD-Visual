@@ -1,0 +1,11 @@
+{
+  "expected": "SIGTERM durante un ciclo termina el visor en menos de 10 s",
+  "refresh": {
+    "accepted": true
+  },
+  "observed_running": true,
+  "elapsed_s": 0.22676645801402628,
+  "exit": 0,
+  "stderr": "",
+  "under_10_s": true
+}

@@ -1,0 +1,955 @@
+[
+  {
+    "command": [
+      "/Applications/Orca.app/Contents/Resources/bin/orca",
+      "reload",
+      "--page",
+      "a0e4b635-65e7-43ce-8ace-c3c25eadda31",
+      "--json"
+    ],
+    "exit": 0,
+    "response": {
+      "id": "aab4bb0a-462d-46bc-a1de-f1c7d48f9b1f",
+      "ok": true,
+      "result": {
+        "url": "http://127.0.0.1:18743/board.html",
+        "title": "F0 S1: tablero",
+        "effects": {
+          "settled": true,
+          "page": {
+            "lines": [
+              "- table",
+              "  - rowgroup",
+              "    - row",
+              "      - columnheader \"Lane\" [ref=e33]",
+              "      - columnheader \"Pendiente\" [ref=e34]",
+              "      - columnheader \"Plan\" [ref=e35]",
+              "      - columnheader \"Preparada\" [ref=e36]",
+              "      - columnheader \"Implementando\" [ref=e37]",
+              "      - columnheader \"Implementada\" [ref=e38]",
+              "      - columnheader \"Integrada\" [ref=e39]",
+              "      - columnheader \"Cancelada\" [ref=e40]",
+              "  - rowgroup",
+              "    - row",
+              "      - rowheader \"Lane 1\" [ref=e41]",
+              "      - cell \"Tarea 1.1.1 Tarea 1.1.2 Tarea 1.1.3 Tarea 1.1.4 Tarea 1.1.5 Tarea 1.1.6 Tarea 1.1.7 Tarea 1.1.8\" [ref=e42]",
+              "        - StaticText \"Tarea 1.1.1\"",
+              "        - StaticText \"Tarea 1.1.2\"",
+              "        - StaticText \"Tarea 1.1.3\"",
+              "        - StaticText \"Tarea 1.1.4\"",
+              "        - StaticText \"Tarea 1.1.5\"",
+              "        - StaticText \"Tarea 1.1.6\"",
+              "        - StaticText \"Tarea 1.1.7\"",
+              "        - StaticText \"Tarea 1.1.8\"",
+              "      - cell \"Tarea 1.2.1 Tarea 1.2.2 Tarea 1.2.3 Tarea 1.2.4 Tarea 1.2.5 Tarea 1.2.6 Tarea 1.2.7 Tarea 1.2.8\" [ref=e43]",
+              "        - StaticText \"Tarea 1.2.1\"",
+              "        - StaticText \"Tarea 1.2.2\"",
+              "        - StaticText \"Tarea 1.2.3\"",
+              "        - StaticText \"Tarea 1.2.4\"",
+              "        - StaticText \"Tarea 1.2.5\"",
+              "        - StaticText \"Tarea 1.2.6\"",
+              "        - StaticText \"Tarea 1.2.7\"",
+              "        - StaticText \"Tarea 1.2.8\"",
+              "      - cell \"Tarea 1.3.1 Tarea 1.3.2 Tarea 1.3.3 Tarea 1.3.4 Tarea 1.3.5 Tarea 1.3.6 Tarea 1.3.7 Tarea 1.3.8\" [ref=e44]",
+              "        - StaticText \"Tarea 1.3.1\"",
+              "        - StaticText \"Tarea 1.3.2\"",
+              "        - StaticText \"Tarea 1.3.3\"",
+              "        - StaticText \"Tarea 1.3.4\"",
+              "        - StaticText \"Tarea 1.3.5\"",
+              "        - StaticText \"Tarea 1.3.6\"",
+              "        - StaticText \"Tarea 1.3.7\"",
+              "        - StaticText \"Tarea 1.3.8\"",
+              "      - cell \"Tarea 1.4.1 Tarea 1.4.2 Tarea 1.4.3 Tarea 1.4.4 Tarea 1.4.5 Tarea 1.4.6 Tarea 1.4.7 Tarea 1.4.8\" [ref=e45]",
+              "        - StaticText \"Tarea 1.4.1\"",
+              "        - StaticText \"Tarea 1.4.2\"",
+              "        - StaticText \"Tarea 1.4.3\"",
+              "        - StaticText \"Tarea 1.4.4\"",
+              "        - StaticText \"Tarea 1.4.5\"",
+              "        - StaticText \"Tarea 1.4.6\"",
+              "        - StaticText \"Tarea 1.4.7\"",
+              "        - StaticText \"Tarea 1.4.8\"",
+              "      - cell \"Tarea 1.5.1 Tarea 1.5.2 Tarea 1.5.3 Tarea 1.5.4 Tarea 1.5.5 Tarea 1.5.6 Tarea 1.5.7 Tarea 1.5.8\" [ref=e46]",
+              "        - StaticText \"Tarea 1.5.1\"",
+              "        - StaticText \"Tarea 1.5.2\"",
+              "        - StaticText \"Tarea 1.5.3\"",
+              "        - StaticText \"Tarea 1.5.4\"",
+              "        - StaticText \"Tarea 1.5.5\"",
+              "        - StaticText \"Tarea 1.5.6\"",
+              "        - StaticText \"Tarea 1.5.7\"",
+              "        - StaticText \"Tarea 1.5.8\"",
+              "      - cell \"Tarea 1.6.1 Tarea 1.6.2 Tarea 1.6.3 Tarea 1.6.4 Tarea 1.6.5 Tarea 1.6.6 Tarea 1.6.7 Tarea 1.6.8\" [ref=e47]",
+              "        - StaticText \"Tarea 1.6.1\"",
+              "        - StaticText \"Tarea 1.6.2\"",
+              "        - StaticText \"Tarea 1.6.3\"",
+              "        - StaticText \"Tarea 1.6.4\"",
+              "        - StaticText \"Tarea 1.6.5\"",
+              "        - StaticText \"Tarea 1.6.6\"",
+              "        - StaticText \"Tarea 1.6.7\"",
+              "        - StaticText \"Tarea 1.6.8\"",
+              "      - cell \"Tarea 1.7.1 Tarea 1.7.2 Tarea 1.7.3 Tarea 1.7.4 Tarea 1.7.5 Tarea 1.7.6 Tarea 1.7.7 Tarea 1.7.8\" [ref=e48]",
+              "        - StaticText \"Tarea 1.7.1\"",
+              "        - StaticText \"Tarea 1.7.2\"",
+              "        - StaticText \"Tarea 1.7.3\"",
+              "        - StaticText \"Tarea 1.7.4\"",
+              "        - StaticText \"Tarea 1.7.5\"",
+              "        - StaticText \"Tarea 1.7.6\"",
+              "        - StaticText \"Tarea 1.7.7\"",
+              "        - StaticText \"Tarea 1.7.8\"",
+              "    - row",
+              "      - rowheader \"Lane 2\" [ref=e49]",
+              "      - cell \"Tarea 2.1.1 Tarea 2.1.2 Tarea 2.1.3 Tarea 2.1.4 Tarea 2.1.5 Tarea 2.1.6 Tarea 2.1.7 Tarea 2.1.8\" [ref=e50]",
+              "        - StaticText \"Tarea 2.1.1\"",
+              "        - StaticText \"Tarea 2.1.2\"",
+              "        - StaticText \"Tarea 2.1.3\"",
+              "        - StaticText \"Tarea 2.1.4\"",
+              "        - StaticText \"Tarea 2.1.5\"",
+              "        - StaticText \"Tarea 2.1.6\"",
+              "        - StaticText \"Tarea 2.1.7\"",
+              "        - StaticText \"Tarea 2.1.8\"",
+              "      - cell \"Tarea 2.2.1 Tarea 2.2.2 Tarea 2.2.3 Tarea 2.2.4 Tarea 2.2.5 Tarea 2.2.6 Tarea 2.2.7 Tarea 2.2.8\" [ref=e51]",
+              "        - StaticText \"Tarea 2.2.1\"",
+              "        - StaticText \"Tarea 2.2.2\"",
+              "        - StaticText \"Tarea 2.2.3\"",
+              "        - StaticText \"Tarea 2.2.4\"",
+              "        - StaticText \"Tarea 2.2.5\"",
+              "        - StaticText \"Tarea 2.2.6\"",
+              "        - StaticText \"Tarea 2.2.7\"",
+              "        - StaticText \"Tarea 2.2.8\"",
+              "      - cell \"Tarea 2.3.1 Tarea 2.3.2 Tarea 2.3.3 Tarea 2.3.4 Tarea 2.3.5 Tarea 2.3.6 Tarea 2.3.7 Tarea 2.3.8\" [ref=e52]",
+              "        - StaticText \"Tarea 2.3.1\"",
+              "        - StaticText \"Tarea 2.3.2\"",
+              "        - StaticText \"Tarea 2.3.3\"",
+              "        - StaticText \"Tarea 2.3.4\"",
+              "        - StaticText \"Tarea 2.3.5\"",
+              "        - StaticText \"Tarea 2.3.6\"",
+              "        - StaticText \"Tarea 2.3.7\"",
+              "        - StaticText \"Tarea 2.3.8\"",
+              "      - cell \"Tarea 2.4.1 Tarea 2.4.2 Tarea 2.4.3 Tarea 2.4.4 Tarea 2.4.5 Tarea 2.4.6 Tarea 2.4.7 Tarea 2.4.8\" [ref=e53]",
+              "        - StaticText \"Tarea 2.4.1\"",
+              "        - StaticText \"Tarea 2.4.2\"",
+              "        - StaticText \"Tarea 2.4.3\"",
+              "        - StaticText \"Tarea 2.4.4\"",
+              "        - StaticText \"Tarea 2.4.5\"",
+              "        - StaticText \"Tarea 2.4.6\"",
+              "        - StaticText \"Tarea 2.4.7\"",
+              "        - StaticText \"Tarea 2.4.8\"",
+              "      - cell \"Tarea 2.5.1 Tarea 2.5.2 Tarea 2.5.3 Tarea 2.5.4 Tarea 2.5.5 Tarea 2.5.6 Tarea 2.5.7 Tarea 2.5.8\" [ref=e54]",
+              "        - StaticText \"Tarea 2.5.1\"",
+              "        - StaticText \"Tarea 2.5.2\"",
+              "        - StaticText \"Tarea 2.5.3\"",
+              "        - StaticText \"Tarea 2.5.4\"",
+              "        - StaticText \"Tarea 2.5.5\"",
+              "        - StaticText \"Tarea 2.5.6\"",
+              "        - StaticText \"Tarea 2.5.7\"",
+              "        - StaticText \"Tarea 2.5.8\"",
+              "      - cell \"Tarea 2.6.1 Tarea 2.6.2 Tarea 2.6.3 Tarea 2.6.4 Tarea 2.6.5 Tarea 2.6.6 Tarea 2.6.7 Tarea 2.6.8\" [ref=e55]",
+              "        - StaticText \"Tarea 2.6.1\"",
+              "        - StaticText \"Tarea 2.6.2\"",
+              "        - StaticText \"Tarea 2.6.3\"",
+              "        - StaticText \"Tarea 2.6.4\"",
+              "        - StaticText \"Tarea 2.6.5\"",
+              "        - StaticText \"Tarea 2.6.6\"",
+              "        - StaticText \"Tarea 2.6.7\"",
+              "        - StaticText \"Tarea 2.6.8\"",
+              "      - cell \"Tarea 2.7.1 Tarea 2.7.2 Tarea 2.7.3 Tarea 2.7.4 Tarea 2.7.5 Tarea 2.7.6 Tarea 2.7.7 Tarea 2.7.8\" [ref=e56]",
+              "        - StaticText \"Tarea 2.7.1\"",
+              "        - StaticText \"Tarea 2.7.2\"",
+              "        - StaticText \"Tarea 2.7.3\"",
+              "        - StaticText \"Tarea 2.7.4\"",
+              "        - StaticText \"Tarea 2.7.5\""
+            ],
+            "removedLines": 0,
+            "full": true,
+            "truncated": true
+          }
+        }
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    }
+  },
+  {
+    "command": [
+      "/Applications/Orca.app/Contents/Resources/bin/orca",
+      "viewport",
+      "--page",
+      "a0e4b635-65e7-43ce-8ace-c3c25eadda31",
+      "--width",
+      "600",
+      "--height",
+      "800",
+      "--json"
+    ],
+    "exit": 0,
+    "response": {
+      "id": "6031b24f-8ca5-4515-ae23-fdb68b852edf",
+      "ok": true,
+      "result": {
+        "width": 600,
+        "height": 800,
+        "deviceScaleFactor": 1,
+        "mobile": false
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    }
+  },
+  {
+    "command": [
+      "/Applications/Orca.app/Contents/Resources/bin/orca",
+      "eval",
+      "--page",
+      "a0e4b635-65e7-43ce-8ace-c3c25eadda31",
+      "--expression",
+      "document.querySelector(\"#board\").scrollTo(0,0)",
+      "--json"
+    ],
+    "exit": 0,
+    "response": {
+      "id": "8f3f85bf-73ea-43ba-b563-e4c195ece1b5",
+      "ok": true,
+      "result": {
+        "result": "{\"interrupted\":false}",
+        "origin": "http://127.0.0.1:18743/board.html"
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    }
+  },
+  {
+    "command": [
+      "/Applications/Orca.app/Contents/Resources/bin/orca",
+      "eval",
+      "--page",
+      "a0e4b635-65e7-43ce-8ace-c3c25eadda31",
+      "--expression",
+      "(()=>{const b=document.querySelector(\"#board\"),h=document.querySelector(\"thead th:nth-child(2)\"),l=document.querySelector(\"tbody th\"),r=b.getBoundingClientRect();return {innerWidth,scrollWidth:b.scrollWidth,clientWidth:b.clientWidth,scrollHeight:b.scrollHeight,clientHeight:b.clientHeight,documentScrollWidth:document.documentElement.scrollWidth,scrollLeft:b.scrollLeft,scrollTop:b.scrollTop,headerTop:h.getBoundingClientRect().top,containerTop:r.top,laneLeft:l.getBoundingClientRect().left,containerLeft:r.left}})()",
+      "--json"
+    ],
+    "exit": 0,
+    "response": {
+      "id": "4272c9af-3a4c-4426-9218-5e20a759ae3f",
+      "ok": true,
+      "result": {
+        "result": "{\"clientHeight\":800,\"clientWidth\":600,\"containerLeft\":0,\"containerTop\":0,\"documentScrollWidth\":600,\"headerTop\":0,\"innerWidth\":600,\"laneLeft\":0,\"scrollHeight\":1191,\"scrollLeft\":0,\"scrollTop\":0,\"scrollWidth\":1600}",
+        "origin": "http://127.0.0.1:18743/board.html"
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    }
+  },
+  {
+    "command": [
+      "/Applications/Orca.app/Contents/Resources/bin/orca",
+      "scroll",
+      "--page",
+      "a0e4b635-65e7-43ce-8ace-c3c25eadda31",
+      "--direction",
+      "right",
+      "--amount",
+      "400",
+      "--json"
+    ],
+    "exit": 1,
+    "response": {
+      "id": "local",
+      "ok": false,
+      "error": {
+        "code": "invalid_argument",
+        "message": "--direction must be \"up\" or \"down\""
+      },
+      "_meta": {
+        "runtimeId": null
+      }
+    }
+  },
+  {
+    "command": [
+      "/Applications/Orca.app/Contents/Resources/bin/orca",
+      "scroll",
+      "--page",
+      "a0e4b635-65e7-43ce-8ace-c3c25eadda31",
+      "--direction",
+      "down",
+      "--amount",
+      "400",
+      "--json"
+    ],
+    "exit": 0,
+    "response": {
+      "id": "d3397b1e-2873-40a7-b9d5-13508927d8f3",
+      "ok": true,
+      "result": {
+        "scrolled": true,
+        "effects": {
+          "settled": true,
+          "page": "unchanged"
+        }
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    }
+  },
+  {
+    "command": [
+      "/Applications/Orca.app/Contents/Resources/bin/orca",
+      "eval",
+      "--page",
+      "a0e4b635-65e7-43ce-8ace-c3c25eadda31",
+      "--expression",
+      "(()=>{const b=document.querySelector(\"#board\"),h=document.querySelector(\"thead th:nth-child(2)\"),l=document.querySelector(\"tbody th\"),r=b.getBoundingClientRect();return {innerWidth,scrollWidth:b.scrollWidth,clientWidth:b.clientWidth,scrollHeight:b.scrollHeight,clientHeight:b.clientHeight,documentScrollWidth:document.documentElement.scrollWidth,scrollLeft:b.scrollLeft,scrollTop:b.scrollTop,headerTop:h.getBoundingClientRect().top,containerTop:r.top,laneLeft:l.getBoundingClientRect().left,containerLeft:r.left}})()",
+      "--json"
+    ],
+    "exit": 0,
+    "response": {
+      "id": "265372d3-c316-44ae-a465-b519ed2f7768",
+      "ok": true,
+      "result": {
+        "result": "{\"clientHeight\":800,\"clientWidth\":600,\"containerLeft\":0,\"containerTop\":0,\"documentScrollWidth\":600,\"headerTop\":0,\"innerWidth\":600,\"laneLeft\":0,\"scrollHeight\":1191,\"scrollLeft\":0,\"scrollTop\":0,\"scrollWidth\":1600}",
+        "origin": "http://127.0.0.1:18743/board.html"
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    }
+  },
+  {
+    "command": [
+      "/Applications/Orca.app/Contents/Resources/bin/orca",
+      "eval",
+      "--page",
+      "a0e4b635-65e7-43ce-8ace-c3c25eadda31",
+      "--expression",
+      "document.querySelector(\"#board\").scrollBy(400,400)",
+      "--json"
+    ],
+    "exit": 0,
+    "response": {
+      "id": "074ab5a3-6e95-4ae0-8a99-c02871adba3b",
+      "ok": true,
+      "result": {
+        "result": "{\"interrupted\":false}",
+        "origin": "http://127.0.0.1:18743/board.html"
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    }
+  },
+  {
+    "command": [
+      "/Applications/Orca.app/Contents/Resources/bin/orca",
+      "eval",
+      "--page",
+      "a0e4b635-65e7-43ce-8ace-c3c25eadda31",
+      "--expression",
+      "(()=>{const b=document.querySelector(\"#board\"),h=document.querySelector(\"thead th:nth-child(2)\"),l=document.querySelector(\"tbody th\"),r=b.getBoundingClientRect();return {innerWidth,scrollWidth:b.scrollWidth,clientWidth:b.clientWidth,scrollHeight:b.scrollHeight,clientHeight:b.clientHeight,documentScrollWidth:document.documentElement.scrollWidth,scrollLeft:b.scrollLeft,scrollTop:b.scrollTop,headerTop:h.getBoundingClientRect().top,containerTop:r.top,laneLeft:l.getBoundingClientRect().left,containerLeft:r.left}})()",
+      "--json"
+    ],
+    "exit": 0,
+    "response": {
+      "id": "44ffb19c-6a20-4e57-89b8-5b1a943b1683",
+      "ok": true,
+      "result": {
+        "result": "{\"clientHeight\":800,\"clientWidth\":600,\"containerLeft\":0,\"containerTop\":0,\"documentScrollWidth\":600,\"headerTop\":0,\"innerWidth\":600,\"laneLeft\":0,\"scrollHeight\":1191,\"scrollLeft\":400,\"scrollTop\":391,\"scrollWidth\":1600}",
+        "origin": "http://127.0.0.1:18743/board.html"
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    }
+  },
+  {
+    "command": [
+      "/Applications/Orca.app/Contents/Resources/bin/orca",
+      "screenshot",
+      "--page",
+      "a0e4b635-65e7-43ce-8ace-c3c25eadda31",
+      "--path",
+      "/Users/igoribanez/Documents/Personal/DSDD-Visual/docs/fases/F0/evidencia/s1/screenshot-600.png",
+      "--json"
+    ],
+    "exit": 1,
+    "response": {
+      "id": "local",
+      "ok": false,
+      "error": {
+        "code": "invalid_argument",
+        "message": "Unknown flag --path for command: screenshot",
+        "data": {
+          "validFlags": [
+            "annotate",
+            "environment",
+            "format",
+            "help",
+            "if-changed",
+            "json",
+            "page",
+            "pairing-code",
+            "worktree"
+          ],
+          "suggestions": [
+            "page"
+          ],
+          "nextSteps": [
+            "Did you mean: --page",
+            "Valid flags: --annotate, --environment, --format, --help, --if-changed, --json, --page, --pairing-code, --worktree"
+          ]
+        }
+      },
+      "_meta": {
+        "runtimeId": null
+      }
+    }
+  },
+  {
+    "command": [
+      "/Applications/Orca.app/Contents/Resources/bin/orca",
+      "console",
+      "--page",
+      "a0e4b635-65e7-43ce-8ace-c3c25eadda31",
+      "--limit",
+      "50",
+      "--json"
+    ],
+    "exit": 0,
+    "response": {
+      "id": "8dc6f311-9f87-4d74-9a80-a2efa568d452",
+      "ok": true,
+      "result": {
+        "entries": [],
+        "truncated": false
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    }
+  },
+  {
+    "command": [
+      "/Applications/Orca.app/Contents/Resources/bin/orca",
+      "viewport",
+      "--page",
+      "a0e4b635-65e7-43ce-8ace-c3c25eadda31",
+      "--width",
+      "900",
+      "--height",
+      "800",
+      "--json"
+    ],
+    "exit": 0,
+    "response": {
+      "id": "ad4100a4-e8e9-490e-99c7-b835be13de9d",
+      "ok": true,
+      "result": {
+        "width": 900,
+        "height": 800,
+        "deviceScaleFactor": 1,
+        "mobile": false
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    }
+  },
+  {
+    "command": [
+      "/Applications/Orca.app/Contents/Resources/bin/orca",
+      "eval",
+      "--page",
+      "a0e4b635-65e7-43ce-8ace-c3c25eadda31",
+      "--expression",
+      "document.querySelector(\"#board\").scrollTo(0,0)",
+      "--json"
+    ],
+    "exit": 0,
+    "response": {
+      "id": "8df7245f-44f2-4735-b220-8a21abff1f52",
+      "ok": true,
+      "result": {
+        "result": "{\"interrupted\":false}",
+        "origin": "http://127.0.0.1:18743/board.html"
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    }
+  },
+  {
+    "command": [
+      "/Applications/Orca.app/Contents/Resources/bin/orca",
+      "eval",
+      "--page",
+      "a0e4b635-65e7-43ce-8ace-c3c25eadda31",
+      "--expression",
+      "(()=>{const b=document.querySelector(\"#board\"),h=document.querySelector(\"thead th:nth-child(2)\"),l=document.querySelector(\"tbody th\"),r=b.getBoundingClientRect();return {innerWidth,scrollWidth:b.scrollWidth,clientWidth:b.clientWidth,scrollHeight:b.scrollHeight,clientHeight:b.clientHeight,documentScrollWidth:document.documentElement.scrollWidth,scrollLeft:b.scrollLeft,scrollTop:b.scrollTop,headerTop:h.getBoundingClientRect().top,containerTop:r.top,laneLeft:l.getBoundingClientRect().left,containerLeft:r.left}})()",
+      "--json"
+    ],
+    "exit": 0,
+    "response": {
+      "id": "e93afa29-c3ec-4c96-a8a6-c42296059402",
+      "ok": true,
+      "result": {
+        "result": "{\"clientHeight\":800,\"clientWidth\":900,\"containerLeft\":0,\"containerTop\":0,\"documentScrollWidth\":900,\"headerTop\":0,\"innerWidth\":900,\"laneLeft\":0,\"scrollHeight\":1191,\"scrollLeft\":0,\"scrollTop\":0,\"scrollWidth\":1600}",
+        "origin": "http://127.0.0.1:18743/board.html"
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    }
+  },
+  {
+    "command": [
+      "/Applications/Orca.app/Contents/Resources/bin/orca",
+      "scroll",
+      "--page",
+      "a0e4b635-65e7-43ce-8ace-c3c25eadda31",
+      "--direction",
+      "right",
+      "--amount",
+      "400",
+      "--json"
+    ],
+    "exit": 1,
+    "response": {
+      "id": "local",
+      "ok": false,
+      "error": {
+        "code": "invalid_argument",
+        "message": "--direction must be \"up\" or \"down\""
+      },
+      "_meta": {
+        "runtimeId": null
+      }
+    }
+  },
+  {
+    "command": [
+      "/Applications/Orca.app/Contents/Resources/bin/orca",
+      "scroll",
+      "--page",
+      "a0e4b635-65e7-43ce-8ace-c3c25eadda31",
+      "--direction",
+      "down",
+      "--amount",
+      "400",
+      "--json"
+    ],
+    "exit": 0,
+    "response": {
+      "id": "f0343c09-4cf5-4cf3-b9f1-e3549d804d19",
+      "ok": true,
+      "result": {
+        "scrolled": true,
+        "effects": {
+          "settled": true,
+          "page": "unchanged"
+        }
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    }
+  },
+  {
+    "command": [
+      "/Applications/Orca.app/Contents/Resources/bin/orca",
+      "eval",
+      "--page",
+      "a0e4b635-65e7-43ce-8ace-c3c25eadda31",
+      "--expression",
+      "(()=>{const b=document.querySelector(\"#board\"),h=document.querySelector(\"thead th:nth-child(2)\"),l=document.querySelector(\"tbody th\"),r=b.getBoundingClientRect();return {innerWidth,scrollWidth:b.scrollWidth,clientWidth:b.clientWidth,scrollHeight:b.scrollHeight,clientHeight:b.clientHeight,documentScrollWidth:document.documentElement.scrollWidth,scrollLeft:b.scrollLeft,scrollTop:b.scrollTop,headerTop:h.getBoundingClientRect().top,containerTop:r.top,laneLeft:l.getBoundingClientRect().left,containerLeft:r.left}})()",
+      "--json"
+    ],
+    "exit": 0,
+    "response": {
+      "id": "dd719d5f-83d5-4ca4-9d45-17a5ea730f27",
+      "ok": true,
+      "result": {
+        "result": "{\"clientHeight\":800,\"clientWidth\":900,\"containerLeft\":0,\"containerTop\":0,\"documentScrollWidth\":900,\"headerTop\":0,\"innerWidth\":900,\"laneLeft\":0,\"scrollHeight\":1191,\"scrollLeft\":0,\"scrollTop\":0,\"scrollWidth\":1600}",
+        "origin": "http://127.0.0.1:18743/board.html"
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    }
+  },
+  {
+    "command": [
+      "/Applications/Orca.app/Contents/Resources/bin/orca",
+      "eval",
+      "--page",
+      "a0e4b635-65e7-43ce-8ace-c3c25eadda31",
+      "--expression",
+      "document.querySelector(\"#board\").scrollBy(400,400)",
+      "--json"
+    ],
+    "exit": 0,
+    "response": {
+      "id": "432afd9e-9bbb-46e5-8497-7437e8d01d72",
+      "ok": true,
+      "result": {
+        "result": "{\"interrupted\":false}",
+        "origin": "http://127.0.0.1:18743/board.html"
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    }
+  },
+  {
+    "command": [
+      "/Applications/Orca.app/Contents/Resources/bin/orca",
+      "eval",
+      "--page",
+      "a0e4b635-65e7-43ce-8ace-c3c25eadda31",
+      "--expression",
+      "(()=>{const b=document.querySelector(\"#board\"),h=document.querySelector(\"thead th:nth-child(2)\"),l=document.querySelector(\"tbody th\"),r=b.getBoundingClientRect();return {innerWidth,scrollWidth:b.scrollWidth,clientWidth:b.clientWidth,scrollHeight:b.scrollHeight,clientHeight:b.clientHeight,documentScrollWidth:document.documentElement.scrollWidth,scrollLeft:b.scrollLeft,scrollTop:b.scrollTop,headerTop:h.getBoundingClientRect().top,containerTop:r.top,laneLeft:l.getBoundingClientRect().left,containerLeft:r.left}})()",
+      "--json"
+    ],
+    "exit": 0,
+    "response": {
+      "id": "58c5fb26-25a6-441e-be4f-6644a9d4ba43",
+      "ok": true,
+      "result": {
+        "result": "{\"clientHeight\":800,\"clientWidth\":900,\"containerLeft\":0,\"containerTop\":0,\"documentScrollWidth\":900,\"headerTop\":0,\"innerWidth\":900,\"laneLeft\":0,\"scrollHeight\":1191,\"scrollLeft\":400,\"scrollTop\":391,\"scrollWidth\":1600}",
+        "origin": "http://127.0.0.1:18743/board.html"
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    }
+  },
+  {
+    "command": [
+      "/Applications/Orca.app/Contents/Resources/bin/orca",
+      "screenshot",
+      "--page",
+      "a0e4b635-65e7-43ce-8ace-c3c25eadda31",
+      "--path",
+      "/Users/igoribanez/Documents/Personal/DSDD-Visual/docs/fases/F0/evidencia/s1/screenshot-900.png",
+      "--json"
+    ],
+    "exit": 1,
+    "response": {
+      "id": "local",
+      "ok": false,
+      "error": {
+        "code": "invalid_argument",
+        "message": "Unknown flag --path for command: screenshot",
+        "data": {
+          "validFlags": [
+            "annotate",
+            "environment",
+            "format",
+            "help",
+            "if-changed",
+            "json",
+            "page",
+            "pairing-code",
+            "worktree"
+          ],
+          "suggestions": [
+            "page"
+          ],
+          "nextSteps": [
+            "Did you mean: --page",
+            "Valid flags: --annotate, --environment, --format, --help, --if-changed, --json, --page, --pairing-code, --worktree"
+          ]
+        }
+      },
+      "_meta": {
+        "runtimeId": null
+      }
+    }
+  },
+  {
+    "command": [
+      "/Applications/Orca.app/Contents/Resources/bin/orca",
+      "console",
+      "--page",
+      "a0e4b635-65e7-43ce-8ace-c3c25eadda31",
+      "--limit",
+      "50",
+      "--json"
+    ],
+    "exit": 0,
+    "response": {
+      "id": "f0b44191-9517-4642-9ffc-2330951abf16",
+      "ok": true,
+      "result": {
+        "entries": [],
+        "truncated": false
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    }
+  },
+  {
+    "command": [
+      "/Applications/Orca.app/Contents/Resources/bin/orca",
+      "viewport",
+      "--page",
+      "a0e4b635-65e7-43ce-8ace-c3c25eadda31",
+      "--width",
+      "1400",
+      "--height",
+      "800",
+      "--json"
+    ],
+    "exit": 0,
+    "response": {
+      "id": "d91b9a60-663e-4c72-859d-656606f271ab",
+      "ok": true,
+      "result": {
+        "width": 1400,
+        "height": 800,
+        "deviceScaleFactor": 1,
+        "mobile": false
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    }
+  },
+  {
+    "command": [
+      "/Applications/Orca.app/Contents/Resources/bin/orca",
+      "eval",
+      "--page",
+      "a0e4b635-65e7-43ce-8ace-c3c25eadda31",
+      "--expression",
+      "document.querySelector(\"#board\").scrollTo(0,0)",
+      "--json"
+    ],
+    "exit": 0,
+    "response": {
+      "id": "20fa53e9-ee8a-43e7-8920-ea72460b732b",
+      "ok": true,
+      "result": {
+        "result": "{\"interrupted\":false}",
+        "origin": "http://127.0.0.1:18743/board.html"
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    }
+  },
+  {
+    "command": [
+      "/Applications/Orca.app/Contents/Resources/bin/orca",
+      "eval",
+      "--page",
+      "a0e4b635-65e7-43ce-8ace-c3c25eadda31",
+      "--expression",
+      "(()=>{const b=document.querySelector(\"#board\"),h=document.querySelector(\"thead th:nth-child(2)\"),l=document.querySelector(\"tbody th\"),r=b.getBoundingClientRect();return {innerWidth,scrollWidth:b.scrollWidth,clientWidth:b.clientWidth,scrollHeight:b.scrollHeight,clientHeight:b.clientHeight,documentScrollWidth:document.documentElement.scrollWidth,scrollLeft:b.scrollLeft,scrollTop:b.scrollTop,headerTop:h.getBoundingClientRect().top,containerTop:r.top,laneLeft:l.getBoundingClientRect().left,containerLeft:r.left}})()",
+      "--json"
+    ],
+    "exit": 0,
+    "response": {
+      "id": "8ea74b2f-c0d5-4abe-8387-7c1119c83449",
+      "ok": true,
+      "result": {
+        "result": "{\"clientHeight\":800,\"clientWidth\":1400,\"containerLeft\":0,\"containerTop\":0,\"documentScrollWidth\":1400,\"headerTop\":0,\"innerWidth\":1400,\"laneLeft\":0,\"scrollHeight\":1191,\"scrollLeft\":0,\"scrollTop\":0,\"scrollWidth\":1600}",
+        "origin": "http://127.0.0.1:18743/board.html"
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    }
+  },
+  {
+    "command": [
+      "/Applications/Orca.app/Contents/Resources/bin/orca",
+      "scroll",
+      "--page",
+      "a0e4b635-65e7-43ce-8ace-c3c25eadda31",
+      "--direction",
+      "right",
+      "--amount",
+      "400",
+      "--json"
+    ],
+    "exit": 1,
+    "response": {
+      "id": "local",
+      "ok": false,
+      "error": {
+        "code": "invalid_argument",
+        "message": "--direction must be \"up\" or \"down\""
+      },
+      "_meta": {
+        "runtimeId": null
+      }
+    }
+  },
+  {
+    "command": [
+      "/Applications/Orca.app/Contents/Resources/bin/orca",
+      "scroll",
+      "--page",
+      "a0e4b635-65e7-43ce-8ace-c3c25eadda31",
+      "--direction",
+      "down",
+      "--amount",
+      "400",
+      "--json"
+    ],
+    "exit": 0,
+    "response": {
+      "id": "a6a33bdd-3e01-4bb9-968c-f71afe5e6712",
+      "ok": true,
+      "result": {
+        "scrolled": true,
+        "effects": {
+          "settled": true,
+          "page": "unchanged"
+        }
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    }
+  },
+  {
+    "command": [
+      "/Applications/Orca.app/Contents/Resources/bin/orca",
+      "eval",
+      "--page",
+      "a0e4b635-65e7-43ce-8ace-c3c25eadda31",
+      "--expression",
+      "(()=>{const b=document.querySelector(\"#board\"),h=document.querySelector(\"thead th:nth-child(2)\"),l=document.querySelector(\"tbody th\"),r=b.getBoundingClientRect();return {innerWidth,scrollWidth:b.scrollWidth,clientWidth:b.clientWidth,scrollHeight:b.scrollHeight,clientHeight:b.clientHeight,documentScrollWidth:document.documentElement.scrollWidth,scrollLeft:b.scrollLeft,scrollTop:b.scrollTop,headerTop:h.getBoundingClientRect().top,containerTop:r.top,laneLeft:l.getBoundingClientRect().left,containerLeft:r.left}})()",
+      "--json"
+    ],
+    "exit": 0,
+    "response": {
+      "id": "4b4460c2-c4c5-4b32-bbb2-d2aeb9c479ac",
+      "ok": true,
+      "result": {
+        "result": "{\"clientHeight\":800,\"clientWidth\":1400,\"containerLeft\":0,\"containerTop\":0,\"documentScrollWidth\":1400,\"headerTop\":0,\"innerWidth\":1400,\"laneLeft\":0,\"scrollHeight\":1191,\"scrollLeft\":0,\"scrollTop\":0,\"scrollWidth\":1600}",
+        "origin": "http://127.0.0.1:18743/board.html"
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    }
+  },
+  {
+    "command": [
+      "/Applications/Orca.app/Contents/Resources/bin/orca",
+      "eval",
+      "--page",
+      "a0e4b635-65e7-43ce-8ace-c3c25eadda31",
+      "--expression",
+      "document.querySelector(\"#board\").scrollBy(400,400)",
+      "--json"
+    ],
+    "exit": 0,
+    "response": {
+      "id": "5da50345-0339-4721-bbb7-494846c259a0",
+      "ok": true,
+      "result": {
+        "result": "{\"interrupted\":false}",
+        "origin": "http://127.0.0.1:18743/board.html"
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    }
+  },
+  {
+    "command": [
+      "/Applications/Orca.app/Contents/Resources/bin/orca",
+      "eval",
+      "--page",
+      "a0e4b635-65e7-43ce-8ace-c3c25eadda31",
+      "--expression",
+      "(()=>{const b=document.querySelector(\"#board\"),h=document.querySelector(\"thead th:nth-child(2)\"),l=document.querySelector(\"tbody th\"),r=b.getBoundingClientRect();return {innerWidth,scrollWidth:b.scrollWidth,clientWidth:b.clientWidth,scrollHeight:b.scrollHeight,clientHeight:b.clientHeight,documentScrollWidth:document.documentElement.scrollWidth,scrollLeft:b.scrollLeft,scrollTop:b.scrollTop,headerTop:h.getBoundingClientRect().top,containerTop:r.top,laneLeft:l.getBoundingClientRect().left,containerLeft:r.left}})()",
+      "--json"
+    ],
+    "exit": 0,
+    "response": {
+      "id": "d5530de8-a045-48aa-b21d-3460c8ccdd1f",
+      "ok": true,
+      "result": {
+        "result": "{\"clientHeight\":800,\"clientWidth\":1400,\"containerLeft\":0,\"containerTop\":0,\"documentScrollWidth\":1400,\"headerTop\":0,\"innerWidth\":1400,\"laneLeft\":0,\"scrollHeight\":1191,\"scrollLeft\":200,\"scrollTop\":391,\"scrollWidth\":1600}",
+        "origin": "http://127.0.0.1:18743/board.html"
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    }
+  },
+  {
+    "command": [
+      "/Applications/Orca.app/Contents/Resources/bin/orca",
+      "screenshot",
+      "--page",
+      "a0e4b635-65e7-43ce-8ace-c3c25eadda31",
+      "--path",
+      "/Users/igoribanez/Documents/Personal/DSDD-Visual/docs/fases/F0/evidencia/s1/screenshot-1400.png",
+      "--json"
+    ],
+    "exit": 1,
+    "response": {
+      "id": "local",
+      "ok": false,
+      "error": {
+        "code": "invalid_argument",
+        "message": "Unknown flag --path for command: screenshot",
+        "data": {
+          "validFlags": [
+            "annotate",
+            "environment",
+            "format",
+            "help",
+            "if-changed",
+            "json",
+            "page",
+            "pairing-code",
+            "worktree"
+          ],
+          "suggestions": [
+            "page"
+          ],
+          "nextSteps": [
+            "Did you mean: --page",
+            "Valid flags: --annotate, --environment, --format, --help, --if-changed, --json, --page, --pairing-code, --worktree"
+          ]
+        }
+      },
+      "_meta": {
+        "runtimeId": null
+      }
+    }
+  },
+  {
+    "command": [
+      "/Applications/Orca.app/Contents/Resources/bin/orca",
+      "console",
+      "--page",
+      "a0e4b635-65e7-43ce-8ace-c3c25eadda31",
+      "--limit",
+      "50",
+      "--json"
+    ],
+    "exit": 0,
+    "response": {
+      "id": "4355d2fb-fb29-42a1-a6da-4083cd712edd",
+      "ok": true,
+      "result": {
+        "entries": [],
+        "truncated": false
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    }
+  }
+]

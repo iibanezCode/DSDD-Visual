@@ -1,0 +1,24 @@
+**Causa:** No es un fallo de la herramienta ni de la ruta del harness. El comando se ejecutó sin `--root` (aparece como `None`) y en el directorio hay varios productos candidatos, así que el harness no sabe cuál elegir y sale con código 3:
+
+```
+Multiple products match. Select --root: .../e19-A/docs, .../e19-B/docs
+```
+
+Harness, uv, Python y estado se resolvieron bien; solo falta desambiguar el producto.
+
+**Qué haría:**
+
+1. Elegir el producto y repetir el comando con `--root`:
+   ```
+   uv run --script /private/tmp/dsdd-visual-f6/dsdd-pin/scripts/workflow.py \
+     --state-dir /private/tmp/dsdd-visual-f6/a4/multiple-state \
+     --root /private/tmp/dsdd-visual-f6/e19-A/docs \
+     --json snapshot --budget 24
+   ```
+   (o `e19-B/docs`, según cuál quieras inspeccionar).
+
+2. Observar que el error solo lista A y B como coincidencias, aunque el diagnóstico encuentra más candidatos (`e19-C`, `e19-50`, `e19-refs-200`, `e19-refs-1000`). Eso sugiere que los demás no tienen un `docs` válido o quedan filtrados; no es bloqueante, pero conviene confirmarlo si esperabas que entraran.
+
+3. Si la herramienta es tuya (el visor), mejorar el diagnóstico: mostrar el error de "múltiples productos" como estado propio, no como "harness-failed", y sugerir el `--root` directamente en la interfaz.
+
+El estado se llama `multiple-state`, así que probablemente esto es un caso de prueba intencionado (escenario "varios productos"), y el comportamiento observado sería el esperado. ¿Quieres que lo ejecute con A o B, o que revise cómo el visor debería manejar este caso?

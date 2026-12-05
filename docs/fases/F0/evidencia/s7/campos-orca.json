@@ -1,0 +1,78 @@
+{
+  "agent_list_shape": {
+    "id": "str",
+    "ok": "bool",
+    "result": {
+      "agents": [
+        {
+          "orcaSessionId": "str",
+          "kind": "str",
+          "agent": "str",
+          "state": "str",
+          "worktreeId": "str",
+          "workspace": "str",
+          "hostId": "str",
+          "paneKey": "str",
+          "title": "str",
+          "lastAssistantMessage": "str",
+          "updatedAt": "int"
+        }
+      ],
+      "truncated": "bool",
+      "hostScope": {
+        "hostIds": [
+          "str"
+        ],
+        "omittedHostIds": []
+      }
+    },
+    "_meta": {
+      "runtimeId": "str"
+    }
+  },
+  "terminal_list_shape": {
+    "id": "str",
+    "ok": "bool",
+    "result": {
+      "terminals": [],
+      "hostScope": {
+        "hostIds": [
+          "str"
+        ],
+        "omittedHostIds": []
+      },
+      "topologyRevisions": {},
+      "totalCount": "int",
+      "truncated": "bool"
+    },
+    "_meta": {
+      "runtimeId": "str"
+    }
+  },
+  "agent_show_shape": {
+    "id": "str",
+    "ok": "bool",
+    "result": {
+      "orcaSessionId": "str",
+      "kind": "str",
+      "places": [
+        {
+          "orcaSessionId": "str",
+          "kind": "str",
+          "agent": "str",
+          "state": "str",
+          "worktreeId": "str",
+          "workspace": "str",
+          "hostId": "str",
+          "paneKey": "str",
+          "title": "str",
+          "lastAssistantMessage": "str",
+          "updatedAt": "int"
+        }
+      ]
+    },
+    "_meta": {
+      "runtimeId": "str"
+    }
+  }
+}

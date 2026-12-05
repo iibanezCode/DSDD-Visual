@@ -1,0 +1,8 @@
+Resolved 1 package in 0.43ms
+   Building dsdd-visual @ file:///Users/igoribanez/Documents/Personal/DSDD-Visual
+error: Failed to build `dsdd-visual @ file:///Users/igoribanez/Documents/Personal/DSDD-Visual`
+  cause: Failed to resolve requirements from `build-system.requires`
+  cause: No solution found when resolving: `setuptools`
+  cause: Because setuptools was not found in the cache and you require setuptools, we can conclude that your requirements are unsatisfiable.
+
+hint: Packages were unavailable because the network was disabled. When the network is disabled, registry packages may only be read from the cache.

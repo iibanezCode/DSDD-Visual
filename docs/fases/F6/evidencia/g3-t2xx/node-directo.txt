@@ -1,0 +1,142 @@
+TAP version 13
+# Subtest: T200: siete columnas, planning con draft y estado crudo; lanes por manifiesto y repo ausente al final
+ok 1 - T200: siete columnas, planning con draft y estado crudo; lanes por manifiesto y repo ausente al final
+  ---
+  duration_ms: 11.052417
+  type: 'test'
+  ...
+# Subtest: T201: estado null o fuera de enum va a Otros, columna solo si hay alguno y sin sobrescribir
+ok 2 - T201: estado null o fuera de enum va a Otros, columna solo si hay alguno y sin sobrescribir
+  ---
+  duration_ms: 0.295542
+  type: 'test'
+  ...
+# Subtest: T202: dependencia con estado vivo y sin estado inventado si falta
+ok 3 - T202: dependencia con estado vivo y sin estado inventado si falta
+  ---
+  duration_ms: 0.1065
+  type: 'test'
+  ...
+# Subtest: T203: bloqueo finding con ref y kind desconocido o ausente como Sin clasificar
+ok 4 - T203: bloqueo finding con ref y kind desconocido o ausente como Sin clasificar
+  ---
+  duration_ms: 0.116875
+  type: 'test'
+  ...
+# Subtest: T204: blockers incompletos o null dan Bloqueos desconocidos y listan los parciales
+ok 5 - T204: blockers incompletos o null dan Bloqueos desconocidos y listan los parciales
+  ---
+  duration_ms: 0.126708
+  type: 'test'
+  ...
+# Subtest: T205: pregunta viva y rótulos de role/blocked/interrupted/running; no asociada solo en zona
+ok 6 - T205: pregunta viva y rótulos de role/blocked/interrupted/running; no asociada solo en zona
+  ---
+  duration_ms: 0.198416
+  type: 'test'
+  ...
+# Subtest: T206: operaciones de 5 s y 5 h, misma clase y orden, sin obsolescencia; running con nota D9
+ok 7 - T206: operaciones de 5 s y 5 h, misma clase y orden, sin obsolescencia; running con nota D9
+  ---
+  duration_ms: 0.213375
+  type: 'test'
+  ...
+# Subtest: T207: hallazgo de fase acreditado en tarjeta y no acreditado en zona global
+ok 8 - T207: hallazgo de fase acreditado en tarjeta y no acreditado en zona global
+  ---
+  duration_ms: 0.342417
+  type: 'test'
+  ...
+# Subtest: T207: task integrada o cancelada deja el hallazgo de fase solo en la zona global
+ok 9 - T207: task integrada o cancelada deja el hallazgo de fase solo en la zona global
+  ---
+  duration_ms: 0.353833
+  type: 'test'
+  ...
+# Subtest: T208: short recorta a 140 y primera línea; full acota a 4000 con recortado
+ok 10 - T208: short recorta a 140 y primera línea; full acota a 4000 con recortado
+  ---
+  duration_ms: 1.3995
+  type: 'test'
+  ...
+# Subtest: T209: safeText limpia controles, bidi y ceros, y admite null, número y objeto
+ok 11 - T209: safeText limpia controles, bidi y ceros, y admite null, número y objeto
+  ---
+  duration_ms: 3.099625
+  type: 'test'
+  ...
+# Subtest: T210: sprints implícitos, integrated/ready nulos y note literal sin tocar otras proposals
+ok 12 - T210: sprints implícitos, integrated/ready nulos y note literal sin tocar otras proposals
+  ---
+  duration_ms: 0.141375
+  type: 'test'
+  ...
+# Subtest: T211: fases ausentes, desconocidas y sin ready; current solo si viene
+ok 13 - T211: fases ausentes, desconocidas y sin ready; current solo si viene
+  ---
+  duration_ms: 0.07275
+  type: 'test'
+  ...
+# Subtest: T212: contadores solo con conocidos y desconocidos aparte
+ok 14 - T212: contadores solo con conocidos y desconocidos aparte
+  ---
+  duration_ms: 0.16525
+  type: 'test'
+  ...
+# Subtest: T213: componente en error avisa con last_ok_at y no finge zona conocida
+ok 15 - T213: componente en error avisa con last_ok_at y no finge zona conocida
+  ---
+  duration_ms: 0.138542
+  type: 'test'
+  ...
+# Subtest: T214: stale y stage_stale usan su read_at sin mezclarse con la edad de operaciones
+ok 16 - T214: stale y stage_stale usan su read_at sin mezclarse con la edad de operaciones
+  ---
+  duration_ms: 0.057125
+  type: 'test'
+  ...
+# Subtest: T215: describeStatus cubre etiquetas, lectura, avisos y backoff
+ok 17 - T215: describeStatus cubre etiquetas, lectura, avisos y backoff
+  ---
+  duration_ms: 0.12625
+  type: 'test'
+  ...
+# Subtest: T216: cycleError distingue códigos, duración/exit y backoff 0 frente a >0
+ok 18 - T216: cycleError distingue códigos, duración/exit y backoff 0 frente a >0
+  ---
+  duration_ms: 0.151166
+  type: 'test'
+  ...
+# Subtest: T217: formatAge con límites y valores inválidos
+ok 19 - T217: formatAge con límites y valores inválidos
+  ---
+  duration_ms: 0.035
+  type: 'test'
+  ...
+# Subtest: T218: view null es explícita
+ok 20 - T218: view null es explícita
+  ---
+  duration_ms: 0.0265
+  type: 'test'
+  ...
+# Subtest: T219: mismo id en proposals distintas no se mezcla ni resuelve mal la dependencia
+ok 21 - T219: mismo id en proposals distintas no se mezcla ni resuelve mal la dependencia
+  ---
+  duration_ms: 0.137417
+  type: 'test'
+  ...
+# Subtest: T2xx-ids: todos los IDs cubiertos aparecen en algún título declarado
+ok 22 - T2xx-ids: todos los IDs cubiertos aparecen en algún título declarado
+  ---
+  duration_ms: 0.079042
+  type: 'test'
+  ...
+1..22
+# tests 22
+# suites 0
+# pass 22
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 87.481875

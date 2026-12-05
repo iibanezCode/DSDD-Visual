@@ -1,0 +1,86 @@
+{
+  "checks": {
+    "expected_counts": true,
+    "expected_states": true,
+    "finding_count": true,
+    "extra_refs": true
+  },
+  "summary": {
+    "states": {
+      "planned": 1,
+      "pending": 3,
+      "implementing": 1,
+      "cancelled": 1
+    },
+    "proposals": 1,
+    "tasks": 6,
+    "findings": [
+      {
+        "id": "server-T03-Fc90de408db2a488fb01f1f6ed90fd0d1",
+        "summary": "Fixture finding",
+        "evidence": "fixture",
+        "repo": "server",
+        "task": "T03",
+        "source": "8c1932a0adf78346c37822fddde2a2c79e31b7c7",
+        "affected": [
+          [
+            "T03",
+            "server"
+          ]
+        ],
+        "blocks": true,
+        "actor": "Release owner",
+        "phase": "finish"
+      }
+    ],
+    "sprints": {
+      "alpha": [
+        {
+          "id": "implicit",
+          "implicit": true,
+          "tasks": [
+            {
+              "task": "T01",
+              "repo": "server",
+              "state": "planned",
+              "commit": "3e5b66d03369efaff5e9c3069b45b0b97d41311e"
+            },
+            {
+              "task": "T02",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T03",
+              "repo": "server",
+              "state": "implementing",
+              "commit": "2c0e938f0ddeb1bef828f996e9a585c8363a910c"
+            },
+            {
+              "task": "T04",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T05",
+              "repo": "server",
+              "state": "cancelled",
+              "commit": null
+            },
+            {
+              "task": "T06",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            }
+          ],
+          "ready_to_test": false,
+          "commits": {}
+        }
+      ]
+    },
+    "blocked_pending": 0
+  }
+}

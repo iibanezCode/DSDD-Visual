@@ -1,0 +1,19 @@
+{
+  "exit": 0,
+  "calls": 502,
+  "distinct": 273,
+  "seconds_in_git": 4.99054681439884,
+  "by_subcommand": {
+    "rev-parse": 278,
+    "ls-tree": 109,
+    "cat-file": 20,
+    "check-ref-format": 3,
+    "status": 1,
+    "diff": 2,
+    "ls-files": 1,
+    "log": 2,
+    "merge-base": 4,
+    "for-each-ref": 81,
+    "show": 1
+  }
+}

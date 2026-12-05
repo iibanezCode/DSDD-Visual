@@ -1,0 +1,17 @@
+{
+  "matches": {
+    "main_head": true,
+    "main_status": true,
+    "other_status": true,
+    "other_files": true,
+    "state": true,
+    "cache": true,
+    "untracked_content": true,
+    "other_branches": true,
+    "other_worktrees": true
+  },
+  "resources_before": 857,
+  "resources_after": 915,
+  "resources_growth": 58,
+  "expected_branch": "visual-snapshot: F1 HEAD 4bce551 to F2 HEAD 38823f6"
+}

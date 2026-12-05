@@ -1,0 +1,5 @@
+# Información para F6
+
+La vista usa `model.js`, `render.js` y `status.js`, sin framework, y los endpoints `GET /api/snapshot` y `GET /api/refresh`. El sondeo se realiza cada 3 s, el timeout de fetch es 8 s, el reloj de edad actualiza cada segundo y una selección activa puede aplazar el redibujado 30 s. Las operaciones no se clasifican por edad. `blockers.kind` desconocido se rotula sin clasificar: el esquema actual solo enumera dependency y finding, y el validador de F4 no valida ese campo. No se infiere `phases.ready`; `blocked_by: null` es desconocido.
+
+La prueba E19 aislada registra 40 tarjetas y conserva 407 archivos, incluidos los de Git. No es una medición de rendimiento F6 ni un producto real. F2–F5 siguen sin auditoría independiente. Consultar [el informe](informe-implementacion.md) para criterios incompletos, especialmente escenarios del navegador y la desviación geométrica de 1 px. El timeout externo de F4 sigue protegiendo discovery y lecturas que el budget interno de F3 no limita. La integración de la rama y las pruebas manuales siguen pendientes del usuario.

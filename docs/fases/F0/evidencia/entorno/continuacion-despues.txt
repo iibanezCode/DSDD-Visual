@@ -1,0 +1,63 @@
+{
+  "main_head": {
+    "exit": 0,
+    "output": "8b2a58b5ae3cf92352866833d7c455b54770070e\n"
+  },
+  "main_status": {
+    "sha256": "ab46fea3b5e646a8395f442ac63f40c5bc8bd03d8f6ec7d5a46a595b675cc2d0",
+    "entries": [
+      "?? docs/data-model-consolidation-plan.md",
+      "?? dsdd/"
+    ]
+  },
+  "other_status": {
+    "sha256": "337c4f8e82c48ac7a9017f2c4212f6fcb686bcf3549a358ae115815214ae37fb",
+    "entries": [
+      " M docs/workflow.md",
+      " M reference/roles.md",
+      "?? docs/skills-roles-model.md"
+    ]
+  },
+  "other_files": {
+    "docs/workflow.md": "bfaca2f5b2865ef6327d38e05141335336bfbc2d1e3fdec5f0da35e9b05acaf3",
+    "reference/roles.md": "02034f0b4c88fa8633bf2eb9308e6c7ccbfdbe215c1b7f056185a2e8d31c088b",
+    "docs/skills-roles-model.md": "bcb32cdcb4c6d89c1f3921ed473ab481539f6f52edb0c992f1efb9423b62c95f"
+  },
+  "branches": {
+    "exit": 0,
+    "output": "  DSDD-2              11687c1 docs: barrido final de la consolidación del data-model y medición\n* main                8b2a58b [origin/main] refactor: retirar código heredado y duplicado del harness\n+ simplify-audit      8b2a58b (/Users/igoribanez/orca/workspaces/DSDD/DSDD-2) refactor: retirar código heredado y duplicado del harness\n  remotes/origin/main 8b2a58b refactor: retirar código heredado y duplicado del harness\n"
+  },
+  "worktrees": {
+    "exit": 0,
+    "output": "worktree /Users/igoribanez/Documents/Personal/DSDD\nHEAD 8b2a58b5ae3cf92352866833d7c455b54770070e\nbranch refs/heads/main\n\nworktree /Users/igoribanez/orca/workspaces/DSDD/DSDD-2\nHEAD 8b2a58b5ae3cf92352866833d7c455b54770070e\nbranch refs/heads/simplify-audit\n\n"
+  },
+  "state": {
+    "count": 12,
+    "sha256": "1ff9279e6dec51c338f23f2df64c9361543deaa2342a146f8bcc028260d22f3b"
+  },
+  "cache": {
+    "count": 1,
+    "sha256": "3111361e8ea8b34d8937d60cef934ea37a14ab908dc34b66234f5c0b416fef1f"
+  },
+  "suite_resources_count": 574,
+  "git": {
+    "exit": 0,
+    "output": "git version 2.50.1 (Apple Git-155)\n"
+  },
+  "uv": {
+    "exit": 0,
+    "output": "uv 0.13.8 (Homebrew 2026-11-12 aarch64-apple-darwin)\n"
+  },
+  "python": {
+    "exit": 0,
+    "output": "Python 3.15.2\n"
+  },
+  "os": {
+    "exit": 0,
+    "output": "ProductName:\t\tmacOS\nProductVersion:\t\t27.0.1\nBuildVersion:\t\t26A434\n"
+  },
+  "cpu": {
+    "exit": 1,
+    "output": "sysctl: sysctl fmt -1 1024 1: Operation not permitted\n"
+  }
+}

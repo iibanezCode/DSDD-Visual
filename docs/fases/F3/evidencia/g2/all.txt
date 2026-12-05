@@ -1,0 +1,49 @@
+test_error_retryability (test_snapshot.SnapshotTests.test_error_retryability) ... ok
+test_harness_hash_tracks_versioned_and_untracked_content (test_snapshot.SnapshotTests.test_harness_hash_tracks_versioned_and_untracked_content) ... ok
+test_harness_outside_git (test_snapshot.SnapshotTests.test_harness_outside_git) ... ok
+test_one_unreadable_proposal_remains_visible (test_snapshot.SnapshotTests.test_one_unreadable_proposal_remains_visible) ... ok
+test_order_and_sprint_counts (test_snapshot.SnapshotTests.test_order_and_sprint_counts) ... ok
+test_partial_task_error_keeps_identity_and_unknowns (test_snapshot.SnapshotTests.test_partial_task_error_keeps_identity_and_unknowns) ... ok
+test_priority_order_is_stable (test_snapshot.SnapshotTests.test_priority_order_is_stable) ... ok
+test_real_empty_product_schema_and_no_writes (test_snapshot.SnapshotTests.test_real_empty_product_schema_and_no_writes) ... ok
+test_release_failure_does_not_invent_empty_proposals (test_snapshot.SnapshotTests.test_release_failure_does_not_invent_empty_proposals) ... ok
+test_release_listing_error_preserves_unknown (test_snapshot.SnapshotTests.test_release_listing_error_preserves_unknown) ... ok
+test_sprint_note_uses_plural_for_multiple_cancellations (test_snapshot.SnapshotTests.test_sprint_note_uses_plural_for_multiple_cancellations) ... ok
+test_unexpected_error_is_global_four (test_snapshot.SnapshotTests.test_unexpected_error_is_global_four) ... ok
+test_unexpected_programming_error_propagates_from_source (test_snapshot.SnapshotTests.test_unexpected_programming_error_propagates_from_source) ... ok
+test_unrelated_key_error_is_not_converted_to_proposal_data (test_snapshot.SnapshotTests.test_unrelated_key_error_is_not_converted_to_proposal_data) ... ok
+test_unrelated_key_error_is_not_converted_to_task_data (test_snapshot.SnapshotTests.test_unrelated_key_error_is_not_converted_to_task_data) ... ok
+test_aba_is_a_documented_limit (test_snapshot_consistency.ConsistencyTests.test_aba_is_a_documented_limit) ... ok
+test_budget_can_stop_before_retry_and_return_unstable (test_snapshot_consistency.ConsistencyTests.test_budget_can_stop_before_retry_and_return_unstable) ... ok
+test_cache_is_attempt_local (test_snapshot_consistency.ConsistencyTests.test_cache_is_attempt_local) ... ok
+test_deadline_kills_git_process_group (test_snapshot_consistency.ConsistencyTests.test_deadline_kills_git_process_group) ... ok
+test_discarded_attempt_does_not_leak_errors (test_snapshot_consistency.ConsistencyTests.test_discarded_attempt_does_not_leak_errors) ... ok
+test_eight_inflight_git_processes_are_collected (test_snapshot_consistency.ConsistencyTests.test_eight_inflight_git_processes_are_collected) ... ok
+test_file_replacement_deletion_and_metadata_aba (test_snapshot_consistency.ConsistencyTests.test_file_replacement_deletion_and_metadata_aba) ... ok
+test_integration_ref_advance_retries_with_head_elsewhere (test_snapshot_consistency.ConsistencyTests.test_integration_ref_advance_retries_with_head_elsewhere) ... ok
+test_invalid_cli_flag_values_rejected (test_snapshot_consistency.ConsistencyTests.test_invalid_cli_flag_values_rejected) ... ok
+test_missing_ref_and_sha_peel (test_snapshot_consistency.ConsistencyTests.test_missing_ref_and_sha_peel) ... ok
+test_persistent_movement_yields_unstable (test_snapshot_consistency.ConsistencyTests.test_persistent_movement_yields_unstable) ... ok
+test_ref_creation_movement_and_deletion (test_snapshot_consistency.ConsistencyTests.test_ref_creation_movement_and_deletion) ... ok
+test_refs_and_local_state_changes_detected (test_snapshot_consistency.ConsistencyTests.test_refs_and_local_state_changes_detected) ... ok
+test_unpinned_reads_rejected_and_functions_restored (test_snapshot_consistency.ConsistencyTests.test_unpinned_reads_rejected_and_functions_restored) ... ok
+test_ambiguous_findings_do_not_hide_other_proposal (test_snapshot_f2.DerivedSnapshotTests.test_ambiguous_findings_do_not_hide_other_proposal) ... ok
+test_drafts_skip_frozen_and_report_one_bad_record (test_snapshot_f2.DerivedSnapshotTests.test_drafts_skip_frozen_and_report_one_bad_record) ... ok
+test_f1_v1_02_regressions_have_field_paths (test_snapshot_f2.DerivedSnapshotTests.test_f1_v1_02_regressions_have_field_paths) ... ok
+test_findings_called_once_and_phase_does_not_block_task (test_snapshot_f2.DerivedSnapshotTests.test_findings_called_once_and_phase_does_not_block_task) ... ok
+test_operations_are_isolated_and_task_association_is_accredited (test_snapshot_f2.DerivedSnapshotTests.test_operations_are_isolated_and_task_association_is_accredited) ... ok
+test_unreadable_findings_leave_phase_blockers_unknown (test_snapshot_f2.DerivedSnapshotTests.test_unreadable_findings_leave_phase_blockers_unknown) ... ok
+test_draft_mutations (test_snapshot_f2.SystematicMutationTests.test_draft_mutations) ... ok
+test_findings_mutations (test_snapshot_f2.SystematicMutationTests.test_findings_mutations) ... ok
+test_operation_mutations (test_snapshot_f2.SystematicMutationTests.test_operation_mutations) ... ok
+test_plan_mutations (test_snapshot_f2.SystematicMutationTests.test_plan_mutations) ... ok
+test_proposal_mutations (test_snapshot_f2.SystematicMutationTests.test_proposal_mutations) ... ok
+test_release_mutations (test_snapshot_f2.SystematicMutationTests.test_release_mutations) ... ok
+test_real_proposals_partial_errors_and_readonly (test_snapshot_integration.SnapshotIntegrationTests.test_real_proposals_partial_errors_and_readonly) ... ok
+test_examples (test_snapshot_schema.SnapshotSchemaTests.test_examples) ... ok
+test_non_string_identity_rejected_as_validation_error (test_snapshot_schema.SnapshotSchemaTests.test_non_string_identity_rejected_as_validation_error) ... ok
+
+----------------------------------------------------------------------
+Ran 44 tests in 33.393s
+
+OK

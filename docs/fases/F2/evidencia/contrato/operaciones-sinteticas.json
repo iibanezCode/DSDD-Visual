@@ -1,0 +1,49 @@
+{
+  "kinds": {
+    "a": "running",
+    "b": "interrupted",
+    "c": "blocked"
+  },
+  "errors": [],
+  "operations": [
+    {
+      "id": "a",
+      "subcommand": "plan",
+      "line": null,
+      "state": "running",
+      "kind": "running",
+      "updated_at": "2026-01-01T00:00:00+00:00",
+      "age_s": 60,
+      "task": null,
+      "reason": null,
+      "short": null,
+      "pending": null
+    },
+    {
+      "id": "b",
+      "subcommand": "plan",
+      "line": null,
+      "state": "interrupted",
+      "kind": "interrupted",
+      "updated_at": "2026-01-01T00:00:00+00:00",
+      "age_s": 60,
+      "task": null,
+      "reason": null,
+      "short": null,
+      "pending": null
+    },
+    {
+      "id": "c",
+      "subcommand": "deliver",
+      "line": null,
+      "state": "blocked",
+      "kind": "blocked",
+      "updated_at": "2026-01-01T00:00:00+00:00",
+      "age_s": 60,
+      "task": null,
+      "reason": "Synthetic blocker",
+      "short": "Synthetic blocker",
+      "pending": null
+    }
+  ]
+}

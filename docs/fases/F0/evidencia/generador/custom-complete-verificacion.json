@@ -1,0 +1,240 @@
+{
+  "checks": {
+    "expected_counts": true,
+    "expected_states": true,
+    "explicit_sprints": true,
+    "finding_count": true,
+    "draft_proposals": true,
+    "operation_role": true,
+    "operation_question": true,
+    "operation_blocked": true,
+    "operation_interrupted": true,
+    "extra_refs": true
+  },
+  "summary": {
+    "states": {
+      "planning": 2,
+      "integrated": 1,
+      "implementing": 1,
+      "pending": 12
+    },
+    "proposals": 2,
+    "tasks": 16,
+    "findings": [
+      {
+        "id": "server-T03-Fcb42381c09ed4f49af943bd53420786f",
+        "summary": "Fixture finding",
+        "evidence": "fixture",
+        "repo": "server",
+        "task": "T03",
+        "source": "d3b8aee057ee68dd13fb78c231bc3101abfb1390",
+        "affected": [
+          [
+            "T03",
+            "server"
+          ]
+        ],
+        "blocks": true,
+        "actor": "Release owner",
+        "phase": "finish"
+      }
+    ],
+    "sprints": {
+      "alpha": [
+        {
+          "id": "sprint-1",
+          "implicit": false,
+          "tasks": [
+            {
+              "task": "T01",
+              "repo": "server",
+              "state": "planning",
+              "commit": "1a912179283668f8e0c54ec6dec21229d5458e95"
+            },
+            {
+              "task": "T03",
+              "repo": "server",
+              "state": "implementing",
+              "commit": "34246eece31390a6f65345fb63b96b104ae060cb"
+            },
+            {
+              "task": "T05",
+              "repo": "server",
+              "state": "planning",
+              "commit": "1a912179283668f8e0c54ec6dec21229d5458e95"
+            },
+            {
+              "task": "T07",
+              "repo": "server",
+              "state": "pending",
+              "commit": null
+            }
+          ],
+          "ready_to_test": false,
+          "commits": {}
+        },
+        {
+          "id": "sprint-2",
+          "implicit": false,
+          "tasks": [
+            {
+              "task": "T02",
+              "repo": "client",
+              "state": "integrated",
+              "commit": "0124a5a801e94c0271bff1d966528a6658838870"
+            },
+            {
+              "task": "T04",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T06",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T08",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            }
+          ],
+          "ready_to_test": false,
+          "commits": {
+            "client": {
+              "sha": "0124a5a801e94c0271bff1d966528a6658838870",
+              "includes_later_sprint": false
+            }
+          }
+        }
+      ],
+      "beta": [
+        {
+          "id": "sprint-1",
+          "implicit": false,
+          "tasks": [
+            {
+              "task": "T01",
+              "repo": "server",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T03",
+              "repo": "server",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T05",
+              "repo": "server",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T07",
+              "repo": "server",
+              "state": "pending",
+              "commit": null
+            }
+          ],
+          "ready_to_test": false,
+          "commits": {}
+        },
+        {
+          "id": "sprint-2",
+          "implicit": false,
+          "tasks": [
+            {
+              "task": "T02",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T04",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T06",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            },
+            {
+              "task": "T08",
+              "repo": "client",
+              "state": "pending",
+              "commit": null
+            }
+          ],
+          "ready_to_test": false,
+          "commits": {}
+        }
+      ]
+    },
+    "operations": [
+      {
+        "id": "6b95da9db8074924",
+        "command": "synthetic-interrupted",
+        "state": "interrupted",
+        "blocker": "Synthetic fixture interruption",
+        "pending": null,
+        "action": {
+          "id": "resume/6b95da9db8074924",
+          "command": "workflow.py resume 6b95da9db8074924",
+          "reason": "Continue a saved operation"
+        }
+      },
+      {
+        "id": "d300b9ebd0d84c15",
+        "command": "plan",
+        "state": "blocked",
+        "blocker": "alpha/T99 has no task in server",
+        "pending": null,
+        "action": {
+          "id": "resume/d300b9ebd0d84c15",
+          "command": "workflow.py resume d300b9ebd0d84c15",
+          "reason": "Continue a saved operation"
+        }
+      },
+      {
+        "id": "0c09bd2c722e42bd",
+        "command": "plan",
+        "state": "blocked",
+        "blocker": "Proceed?\nfixture\nRecommendation: yes",
+        "pending": {
+          "id": "fixture-question",
+          "question": "Proceed?",
+          "evidence": "fixture",
+          "recommendation": "yes",
+          "role": "plan-verifier",
+          "fingerprint": "c2de71d3b1ffe48345df1379413d2229db87cb2a422360ac871aeb0284d79fe6"
+        },
+        "action": {
+          "id": "resume/0c09bd2c722e42bd",
+          "command": "workflow.py resume 0c09bd2c722e42bd",
+          "reason": "Continue a saved operation"
+        }
+      },
+      {
+        "id": "73203429fe864052",
+        "command": "plan",
+        "state": "waiting-role",
+        "blocker": "Awaiting plan-verifier for request 76078aa081173db63d725f87",
+        "pending": null,
+        "action": {
+          "id": "resume/73203429fe864052",
+          "command": "workflow.py resume 73203429fe864052",
+          "reason": "Continue a saved operation"
+        }
+      }
+    ],
+    "blocked_pending": 0
+  }
+}
