@@ -31,6 +31,8 @@ def validate(value):
                 require(isinstance(item.get('proposal'),str),'invalid task proposal')
                 require(item.get('plan_status') in ('ok','none','error'),'invalid plan status')
                 for field in ('blockers','operations','phase_findings'):require(field in item and (item[field] is None or isinstance(item[field],list)),f'invalid task {field}')
+                for field,kind in (('blockers',dict),('operations',str),('phase_findings',str)):
+                    require(all(isinstance(x,kind) for x in item[field] or ()),f'invalid task {field} element')
                 for field in ('action','phases'):require(field in item and (item[field] is None or isinstance(item[field],dict)),f'invalid task {field}')
                 for field in ('blockers_incomplete','action_unknown'):require(type(item.get(field)) is bool,f'invalid task {field}')
     if value['proposals'] is not None:
