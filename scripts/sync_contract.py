@@ -3,8 +3,8 @@
 import argparse,hashlib,json,subprocess,sys
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-DSDD=Path('/Users/igoribanez/orca/workspaces/DSDD/visual-snapshot')
-PIN='d598d18aa522a1152371d7b8d2ac8b72c1ed3383'
+DSDD=Path('/Users/igoribanez/Documents/Personal/DSDD')
+PIN=json.loads((ROOT/'compat/dsdd.json').read_text())['sha']
 def git(*args):return subprocess.check_output(['git','-C',str(DSDD),*args])
 def main():
  global DSDD
