@@ -1,0 +1,22 @@
+{
+  "url": "http://127.0.0.1:64666/",
+  "api": {
+    "overall": "failed",
+    "report_kind": "harness-failed",
+    "report_has_markdown": true,
+    "view_is_null": true
+  },
+  "dom": {
+    "banners": "DSDD terminó con error; consulta el informe. (0.3 s, exit 2)Fallo persistente: reintentos espaciados (siguiente en ≤ 16 s)",
+    "hidden": true,
+    "link": "Informe de diagnóstico",
+    "pill": "Fallido",
+    "report": "",
+    "reportHead": [
+      ""
+    ]
+  },
+  "console_errors": [],
+  "pass": false,
+  "stderr_tail": "# Diagnóstico de DSDD Visual\nSe intentó leer una instantánea en modo de solo lectura.\n- Carpeta: /private/tmp/dsdd-visual-verif/fixtures/broken/docs\n- Raíz solicitada: None\n- Harness: /Users/igoribanez/Documents/Personal/DSDD\n- Estado: /private/tmp/dsdd-visual-verif/fixtures/broken/state\n- Visor: 0.1.0\n- Python: 3.15.2\n- Commit del harness: e8cb909ffaf7e65c1f9b10dc914e74c879b06f43\n- uv: uv 0.13.8 (Homebrew 2026-11-12 aarch64-apple-darwin)\n- DSDD_ROOT: /Users/igoribanez/Documents/Personal/DSDD\n- Candidatos locales: /private/tmp/dsdd-visual-verif/fixtures/broken/docs/product.yaml\n- Código: harness-failed; salida: 2\n## Comando\n```\nuv run --script /Users/igoribanez/Documents/Personal/DSDD/scripts/workflow.py --state-dir /private/tmp/dsdd-visual-verif/fixtures/broken/state --json snapshot --budget 24\n```\n## Salida\n```\n{\n  \"error\": \"/private/tmp/dsdd-visual-verif/fixtures/broken/docs/product.yaml: expected standalone DSDD schema 1\",\n  \"exit_code\": 2\n}\n\n```\n## Error\n```\n\n```\nComprueba la ruta del harness, el producto y la configuración antes de volver a intentarlo.\nEl primer ciclo falló pero el producto está identificado: el servicio sigue y reintenta con espera.\n"
+}

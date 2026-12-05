@@ -1,0 +1,636 @@
+[
+  {
+    "created": {
+      "id": "5c2775f6-6970-425a-8753-002119e38c4d",
+      "ok": true,
+      "result": {
+        "browserPageId": "df1a1f90-2637-4fc3-8144-2506ae364728"
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    },
+    "viewport-600": {
+      "id": "9c445d5e-d5d5-47b4-b363-df480182fcce",
+      "ok": true,
+      "result": {
+        "width": 600,
+        "height": 800,
+        "deviceScaleFactor": 1,
+        "mobile": false
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    },
+    "dom-600": {
+      "id": "82e76f24-5d7b-422f-8d05-843143401028",
+      "ok": true,
+      "result": {
+        "result": "{\"boardHeight\":462,\"boardWidth\":574,\"cards\":8,\"documentWidth\":600,\"headerSticky\":\"sticky\",\"hostile\":true,\"laneSticky\":\"sticky\",\"pwned\":\"undefined\",\"scripts\":3,\"scrollHeight\":872,\"scrollWidth\":1195,\"title\":\"Correcto · fixture — DSDD Visual\",\"viewport\":600}",
+        "origin": "http://127.0.0.1:64546/",
+        "browserPageId": "df1a1f90-2637-4fc3-8144-2506ae364728",
+        "checkedUrl": "http://127.0.0.1:64546/"
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    },
+    "screenshot-600": {
+      "id": "8efa6445-b06a-4a7d-9eda-191fe099b9c9",
+      "ok": true,
+      "result": {
+        "format": "png",
+        "path": "/var/folders/5r/jn4zj4ts61s7jhc5pz_jb1880000gn/T/orca-browser-screenshots/8efa6445-b06a-4a7d-9eda-191fe099b9c9-screenshot.png",
+        "expiresAt": "2026-12-06T19:32:54.579Z"
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    },
+    "viewport-900": {
+      "id": "27f04f6f-d978-4d00-9f47-0b3683157633",
+      "ok": true,
+      "result": {
+        "width": 900,
+        "height": 800,
+        "deviceScaleFactor": 1,
+        "mobile": false
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    },
+    "dom-900": {
+      "id": "e0914af6-2038-4371-95d8-afd91be8aa5d",
+      "ok": true,
+      "result": {
+        "result": "{\"boardHeight\":462,\"boardWidth\":850,\"cards\":8,\"documentWidth\":900,\"headerSticky\":\"sticky\",\"hostile\":true,\"laneSticky\":\"sticky\",\"pwned\":\"undefined\",\"scripts\":3,\"scrollHeight\":898,\"scrollWidth\":1495,\"title\":\"Correcto · fixture — DSDD Visual\",\"viewport\":900}",
+        "origin": "http://127.0.0.1:64546/",
+        "browserPageId": "df1a1f90-2637-4fc3-8144-2506ae364728",
+        "checkedUrl": "http://127.0.0.1:64546/"
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    },
+    "screenshot-900": {
+      "id": "e4ed52ec-b318-4ee5-bf00-6a21ae742db4",
+      "ok": true,
+      "result": {
+        "format": "png",
+        "path": "/var/folders/5r/jn4zj4ts61s7jhc5pz_jb1880000gn/T/orca-browser-screenshots/e4ed52ec-b318-4ee5-bf00-6a21ae742db4-screenshot.png",
+        "expiresAt": "2026-12-06T19:32:56.181Z"
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    },
+    "viewport-1400": {
+      "id": "784e590c-cee6-4942-ab92-79afb178ad6b",
+      "ok": true,
+      "result": {
+        "width": 1400,
+        "height": 800,
+        "deviceScaleFactor": 1,
+        "mobile": false
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    },
+    "dom-1400": {
+      "id": "bee1e423-9782-43e9-bdd8-6def52b2661b",
+      "ok": true,
+      "result": {
+        "result": "{\"boardHeight\":462,\"boardWidth\":1350,\"cards\":8,\"documentWidth\":1400,\"headerSticky\":\"sticky\",\"hostile\":true,\"laneSticky\":\"sticky\",\"pwned\":\"undefined\",\"scripts\":3,\"scrollHeight\":898,\"scrollWidth\":1495,\"title\":\"Correcto · fixture — DSDD Visual\",\"viewport\":1400}",
+        "origin": "http://127.0.0.1:64546/",
+        "browserPageId": "df1a1f90-2637-4fc3-8144-2506ae364728",
+        "checkedUrl": "http://127.0.0.1:64546/"
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    },
+    "screenshot-1400": {
+      "id": "af2fe990-287f-46b2-b8bc-a440b07f5596",
+      "ok": true,
+      "result": {
+        "format": "png",
+        "path": "/var/folders/5r/jn4zj4ts61s7jhc5pz_jb1880000gn/T/orca-browser-screenshots/af2fe990-287f-46b2-b8bc-a440b07f5596-screenshot.png",
+        "expiresAt": "2026-12-06T19:32:57.791Z"
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    },
+    "scroll": {
+      "id": "2afba226-f60a-46da-a23a-2b0744c16e51",
+      "ok": true,
+      "result": {
+        "result": "{\"headerOffset\":1,\"laneOffset\":1,\"left\":145,\"top\":150}",
+        "origin": "http://127.0.0.1:64546/",
+        "browserPageId": "df1a1f90-2637-4fc3-8144-2506ae364728",
+        "checkedUrl": "http://127.0.0.1:64546/"
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    },
+    "partial": {
+      "id": "8c18dab7-1129-4cbb-847b-14d32b9de260",
+      "ok": true,
+      "result": {
+        "result": "{\"cards\":8,\"status\":\"Parcial\",\"text\":\"\\n  Saltar al tablero\\n  \\n    DESPACIO DE TRABAJODSDD Visual\\n    ParcialActualizar ahora\\n  \\n  \\n    \\n      VISTA GENERALActividad del productoÚltima lectura completa: 1:00:00 · hace 338 d 19 h\\n      fixtureHarness desconocido\\n    \\n    Parcial\\n    \\n    \\n    8 tareas · 2 con avisos · bloqueos desconocidos: 1 · estado desconocido: 0 · Operaciones: lectura incompleta · Sprints listos: 0, no listos: 2, desconocidos: 0\\n    Requiere atención · ?Lista posiblemente incompleta; última lectura correcta hace 338 d 19 h.Operación bloqueada · hace 338 d 19 hplan alpha T01 server\\nalpha/T01/server\\nblockedProposals con error · 0Sin elementosProposals en apertura · 1draft-1draft-1\\n2026-12-05T08:46:44.479189+00:00 (fecha del fichero)Hallazgos globales · 0Sin elementosResumen de sprints · 2alpha · Sprint único (implícito)0/4 integradas · Listo para probar: nobeta · Sprint único (implícito)0/4 integradas · Listo para probar: no\\n    \\n      FLUJO DE TRABAJOTablero de tareasDesplázate para ver todas las etapas\\n      Tareas por repositorio, propuesta y etapaRepositorio / proposalPendiente · 5Planificando · 0Planificada · 2Implementando · 1Implementada · 0Integrada · 0Cancelada · 0serveralpha · alpha proposalalpha proposalT01<img src=x onerror=window.__pwned=1> & texto literalplanned · implicit · 0/1 fasesPlan: okCommit: 1c7e549fc29c0a74a239afe60eb3df152e4d3d7fOperación bloqueada: blockedDependencia: T03 must be implemented in serverBloqueos desconocidos: No se pudieron leer todos los bloqueos.● Operación bloqueada · hace 338 d 19 h↳ Espera a T03 · implementing? Bloqueos desconocidosT03ALPHA task 3implementing · implicit · 1/2 fasesSiguiente: implement/alpha/T03/serverComando: workflow.py implement alpha T03 serverFase actual: finishPlan: okCommit: 089be52e5c76abb7f89b28c83f46986e19969365Hallazgo de fase: Fixture finding◆ Hallazgo de fase finish: server-T03-F6fdb90075c5a489fbde77986c8578535 Fixture findingserverbeta · beta proposalbeta proposalT03BETA task 3pending · implicitSiguiente: plan/beta/T03/serverComando: workflow.py plan beta T03 serverPlan: noneT01BETA task 1planned · implicit · 0/1 fasesSiguiente: implement/beta/T01/serverComando: workflow.py implement beta T01 serverPlan: okCommit: a630ceb7b23fffac70e6b9ea18662fd729b48b36clientalpha · alpha proposalalpha proposalT02ALPHA task 2pending · implicitSiguiente: plan/alpha/T02/clientComando: workflow.py plan alpha T02 clientPlan: noneT04ALPHA task 4pending · implicitSiguiente: plan/alpha/T04/clientComando: workflow.py plan alpha T04 clientPlan: noneclientbeta · beta proposalbeta proposalT02BETA task 2pending · implicitSiguiente: plan/beta/T02/clientComando: workflow.py plan beta T02 clientPlan: noneT04BETA task 4pending · implicitSiguiente: plan/beta/T04/clientComando: workflow.py plan beta T04 clientPlan: none\\n    \\n    Informe de diagnósticoCopiar informe\\n    Activa JavaScript para consultar el tablero local.\\n  \\n\\n\\n\"}",
+        "origin": "http://127.0.0.1:64546/",
+        "browserPageId": "df1a1f90-2637-4fc3-8144-2506ae364728",
+        "checkedUrl": "http://127.0.0.1:64546/"
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    },
+    "failed": {
+      "id": "276ce132-0363-40af-99d3-6a2815b61384",
+      "ok": true,
+      "result": {
+        "result": "{\"cards\":8,\"status\":\"Fallido\",\"text\":\"\\n  Saltar al tablero\\n  \\n    DESPACIO DE TRABAJODSDD Visual\\n    FallidoActualizar ahora\\n  \\n  \\n    \\n      VISTA GENERALActividad del productoÚltima lectura completa: 1:00:00 · hace 338 d 19 h\\n      fixtureHarness desconocido\\n    \\n    Fallido: El visor terminó el proceso de snapshot por superar su plazo externo. No hay datos nuevos. (30.0 s, exit desconocido)\\n    \\n    Mostrando datos conservados de la última lectura correcta (hace 338 d 19 h)El visor terminó el proceso de snapshot por superar su plazo externo. No hay datos nuevos. (30.0 s, exit desconocido)Fallo transitorio: se reintenta en el siguiente ciclo\\n    8 tareas · 2 con avisos · bloqueos desconocidos: 1 · estado desconocido: 0 · Operaciones: lectura incompleta · Sprints listos: 0, no listos: 2, desconocidos: 0\\n    Requiere atención · ?Lista posiblemente incompleta; última lectura correcta hace 338 d 19 h.Operación bloqueada · hace 338 d 19 hplan alpha T01 server\\nalpha/T01/server\\nblockedProposals con error · 0Sin elementosProposals en apertura · 1draft-1draft-1\\n2026-12-05T08:46:44.479189+00:00 (fecha del fichero)Hallazgos globales · 0Sin elementosResumen de sprints · 2alpha · Sprint único (implícito)0/4 integradas · Listo para probar: nobeta · Sprint único (implícito)0/4 integradas · Listo para probar: no\\n    \\n      FLUJO DE TRABAJOTablero de tareasDesplázate para ver todas las etapas\\n      Tareas por repositorio, propuesta y etapaRepositorio / proposalPendiente · 5Planificando · 0Planificada · 2Implementando · 1Implementada · 0Integrada · 0Cancelada · 0serveralpha · alpha proposalalpha proposalT01<img src=x onerror=window.__pwned=1> & texto literalplanned · implicit · 0/1 fasesPlan: okCommit: 1c7e549fc29c0a74a239afe60eb3df152e4d3d7fOperación bloqueada: blockedDependencia: T03 must be implemented in serverBloqueos desconocidos: No se pudieron leer todos los bloqueos.● Operación bloqueada · hace 338 d 19 h↳ Espera a T03 · implementing? Bloqueos desconocidosT03ALPHA task 3implementing · implicit · 1/2 fasesSiguiente: implement/alpha/T03/serverComando: workflow.py implement alpha T03 serverFase actual: finishPlan: okCommit: 089be52e5c76abb7f89b28c83f46986e19969365Hallazgo de fase: Fixture finding◆ Hallazgo de fase finish: server-T03-F6fdb90075c5a489fbde77986c8578535 Fixture findingserverbeta · beta proposalbeta proposalT03BETA task 3pending · implicitSiguiente: plan/beta/T03/serverComando: workflow.py plan beta T03 serverPlan: noneT01BETA task 1planned · implicit · 0/1 fasesSiguiente: implement/beta/T01/serverComando: workflow.py implement beta T01 serverPlan: okCommit: a630ceb7b23fffac70e6b9ea18662fd729b48b36clientalpha · alpha proposalalpha proposalT02ALPHA task 2pending · implicitSiguiente: plan/alpha/T02/clientComando: workflow.py plan alpha T02 clientPlan: noneT04ALPHA task 4pending · implicitSiguiente: plan/alpha/T04/clientComando: workflow.py plan alpha T04 clientPlan: noneclientbeta · beta proposalbeta proposalT02BETA task 2pending · implicitSiguiente: plan/beta/T02/clientComando: workflow.py plan beta T02 clientPlan: noneT04BETA task 4pending · implicitSiguiente: plan/beta/T04/clientComando: workflow.py plan beta T04 clientPlan: none\\n    \\n    Informe de diagnósticoCopiar informe\\n    Activa JavaScript para consultar el tablero local.\\n  \\n\\n\\n\"}",
+        "origin": "http://127.0.0.1:64546/",
+        "browserPageId": "df1a1f90-2637-4fc3-8144-2506ae364728",
+        "checkedUrl": "http://127.0.0.1:64546/"
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    },
+    "live-before": {
+      "id": "b0cb5551-2f97-4b6c-9171-0baea86ae33e",
+      "ok": true,
+      "result": {
+        "result": "{\"focus\":\"focus:alpha/T01/server\",\"key\":\"task:alpha/T01/server\",\"left\":100,\"top\":100}",
+        "origin": "http://127.0.0.1:64546/",
+        "browserPageId": "df1a1f90-2637-4fc3-8144-2506ae364728",
+        "checkedUrl": "http://127.0.0.1:64546/"
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    },
+    "live-after": {
+      "id": "0d877007-1f2c-4d68-8e87-0b1f35f11882",
+      "ok": true,
+      "result": {
+        "result": "{\"focus\":\"focus:alpha/T01/server\",\"key\":\"task:alpha/T01/server\",\"left\":100,\"top\":100}",
+        "origin": "http://127.0.0.1:64546/",
+        "browserPageId": "df1a1f90-2637-4fc3-8144-2506ae364728",
+        "checkedUrl": "http://127.0.0.1:64546/"
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    },
+    "hostile": {
+      "id": "0bc86b35-f758-4273-beb2-8d4016435df2",
+      "ok": true,
+      "result": {
+        "result": "{\"bidi\":false,\"images\":0,\"literal\":true,\"pwned\":\"undefined\",\"scripts\":3,\"viewport\":1400,\"width\":1400}",
+        "origin": "http://127.0.0.1:64546/",
+        "browserPageId": "df1a1f90-2637-4fc3-8144-2506ae364728",
+        "checkedUrl": "http://127.0.0.1:64546/"
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    },
+    "wide-tall-600": {
+      "id": "3b812ea2-dd41-4103-b1a3-2ac004e2096b",
+      "ok": true,
+      "result": {
+        "result": "{\"borderLeft\":1,\"borderTop\":1,\"cards\":60,\"ch\":462,\"columns\":8,\"cw\":574,\"header\":1,\"inner\":600,\"lane\":1,\"left\":400,\"outer\":600,\"sh\":3474,\"sw\":1345,\"top\":400}",
+        "origin": "http://127.0.0.1:64546/",
+        "browserPageId": "df1a1f90-2637-4fc3-8144-2506ae364728",
+        "checkedUrl": "http://127.0.0.1:64546/"
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    },
+    "wide-tall-900": {
+      "id": "83a02dfe-721f-42f8-8c68-b37971d266d9",
+      "ok": true,
+      "result": {
+        "result": "{\"borderLeft\":1,\"borderTop\":1,\"cards\":60,\"ch\":462,\"columns\":8,\"cw\":850,\"header\":1,\"inner\":900,\"lane\":1,\"left\":400,\"outer\":900,\"sh\":3648,\"sw\":1680,\"top\":400}",
+        "origin": "http://127.0.0.1:64546/",
+        "browserPageId": "df1a1f90-2637-4fc3-8144-2506ae364728",
+        "checkedUrl": "http://127.0.0.1:64546/"
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    },
+    "wide-tall-1400": {
+      "id": "9ffe6919-1549-4f6e-bce1-e83afc2ec6b0",
+      "ok": true,
+      "result": {
+        "result": "{\"borderLeft\":1,\"borderTop\":1,\"cards\":60,\"ch\":462,\"columns\":8,\"cw\":1350,\"header\":1,\"inner\":1400,\"lane\":1,\"left\":330,\"outer\":1400,\"sh\":3648,\"sw\":1680,\"top\":400}",
+        "origin": "http://127.0.0.1:64546/",
+        "browserPageId": "df1a1f90-2637-4fc3-8144-2506ae364728",
+        "checkedUrl": "http://127.0.0.1:64546/"
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    },
+    "refresh-running": {
+      "id": "0b61dc75-08b1-4a4e-a22d-f66c54e013bd",
+      "ok": true,
+      "result": {
+        "result": "Ya hay un ciclo en curso",
+        "origin": "http://127.0.0.1:64546/",
+        "browserPageId": "df1a1f90-2637-4fc3-8144-2506ae364728",
+        "checkedUrl": "http://127.0.0.1:64546/"
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    },
+    "refresh-too-soon": {
+      "id": "74c6eafd-1aad-4d2a-92f3-da1ed5b12181",
+      "ok": true,
+      "result": {
+        "result": "Espera un momento",
+        "origin": "http://127.0.0.1:64546/",
+        "browserPageId": "df1a1f90-2637-4fc3-8144-2506ae364728",
+        "checkedUrl": "http://127.0.0.1:64546/"
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    },
+    "refresh-accepted": {
+      "id": "7c6b2a4d-106f-4e78-b975-90687aeb5513",
+      "ok": true,
+      "result": {
+        "result": "{\"cards\":60,\"disabled\":false}",
+        "origin": "http://127.0.0.1:64546/",
+        "browserPageId": "df1a1f90-2637-4fc3-8144-2506ae364728",
+        "checkedUrl": "http://127.0.0.1:64546/"
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    },
+    "stall": {
+      "id": "4039b438-5bbe-41ae-b499-94785ca95460",
+      "ok": true,
+      "result": {
+        "result": "{\"cards\":60,\"text\":\"Sin conexión con el servicio local — último dato recibido hace 19 s\",\"visible\":true}",
+        "origin": "http://127.0.0.1:64546/",
+        "browserPageId": "df1a1f90-2637-4fc3-8144-2506ae364728",
+        "checkedUrl": "http://127.0.0.1:64546/"
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    },
+    "recovered": {
+      "id": "f179c9d2-b731-458e-b2c5-3acfffeff439",
+      "ok": true,
+      "result": {
+        "result": "{\"cards\":60,\"hidden\":true}",
+        "origin": "http://127.0.0.1:64546/",
+        "browserPageId": "df1a1f90-2637-4fc3-8144-2506ae364728",
+        "checkedUrl": "http://127.0.0.1:64546/"
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    },
+    "snapshot": {
+      "id": "97c6f64f-cf45-4541-8f4a-4cfd8fb2cc6a",
+      "ok": true,
+      "result": {
+        "origin": "http://127.0.0.1:64546/",
+        "refs": {
+          "e1": {
+            "name": "Saltar al tablero",
+            "role": "link"
+          },
+          "e10": {
+            "name": "server alpha · <script>alert(1)</script> <img src=x onerror=window.__pwned=1> javascript: </details><h1>",
+            "role": "rowheader"
+          },
+          "e11": {
+            "name": "T00 <script>alert(1)</script> <img src=x onerror=window.__pwned=1> javascript: </details><h1> pending · implicit · 0/1 fases ● Operación bloqueada · hace 338 d 19 h ↳ Espera a T03 ? Bloqueos desconocidos T24 <script>alert(1)</script> <img src=x onerror=window.__pwned=1> javascript: </details><h1> pending · implicit · 0/1 fases ● Operación bloqueada · hace 338 d 19 h ↳ Espera a T03 ? Bloqueos desconocidos T48 <script>alert(1)</script> <img src=x onerror=window.__pwned=1> javascript: </details><h1> pending · implicit · 0/1 fases ● Operación bloqueada · hace 338 d 19 h ↳ Espera a T03 ? Bloqueos desconocidos",
+            "role": "cell"
+          },
+          "e12": {
+            "name": "",
+            "role": "cell"
+          },
+          "e13": {
+            "name": "T18 ALPHA task 3 planned · implicit · 1/2 fases T42 ALPHA task 3 planned · implicit · 1/2 fases",
+            "role": "cell"
+          },
+          "e14": {
+            "name": "",
+            "role": "cell"
+          },
+          "e15": {
+            "name": "T12 BETA task 1 implemented · implicit · 0/1 fases T36 BETA task 1 implemented · implicit · 0/1 fases",
+            "role": "cell"
+          },
+          "e16": {
+            "name": "",
+            "role": "cell"
+          },
+          "e17": {
+            "name": "T06 BETA task 3 cancelled · implicit T30 BETA task 3 cancelled · implicit T54 BETA task 3 cancelled · implicit",
+            "role": "cell"
+          },
+          "e18": {
+            "name": "",
+            "role": "cell"
+          },
+          "e19": {
+            "name": "server beta · beta proposal",
+            "role": "rowheader"
+          },
+          "e2": {
+            "name": "DSDD Visual",
+            "role": "heading"
+          },
+          "e20": {
+            "name": "",
+            "role": "cell"
+          },
+          "e21": {
+            "name": "T09 ALPHA task 2 draft · implicit T33 ALPHA task 2 draft · implicit T57 ALPHA task 2 draft · implicit",
+            "role": "cell"
+          },
+          "e22": {
+            "name": "",
+            "role": "cell"
+          },
+          "e23": {
+            "name": "T03 ALPHA task 4 implementing · implicit T27 ALPHA task 4 implementing · implicit T51 ALPHA task 4 implementing · implicit",
+            "role": "cell"
+          },
+          "e24": {
+            "name": "",
+            "role": "cell"
+          },
+          "e25": {
+            "name": "T21 BETA task 2 integrated · implicit T45 BETA task 2 integrated · implicit",
+            "role": "cell"
+          },
+          "e26": {
+            "name": "",
+            "role": "cell"
+          },
+          "e27": {
+            "name": "T15 BETA task 4 mystery · implicit T39 BETA task 4 mystery · implicit",
+            "role": "cell"
+          },
+          "e28": {
+            "name": "client alpha · <script>alert(1)</script> <img src=x onerror=window.__pwned=1> javascript: </details><h1>",
+            "role": "rowheader"
+          },
+          "e29": {
+            "name": "T16 <script>alert(1)</script> <img src=x onerror=window.__pwned=1> javascript: </details><h1> pending · implicit · 0/1 fases ● Operación bloqueada · hace 338 d 19 h ↳ Espera a T03 ? Bloqueos desconocidos T40 <script>alert(1)</script> <img src=x onerror=window.__pwned=1> javascript: </details><h1> pending · implicit · 0/1 fases ● Operación bloqueada · hace 338 d 19 h ↳ Espera a T03 ? Bloqueos desconocidos",
+            "role": "cell"
+          },
+          "e3": {
+            "name": "Actualizar ahora",
+            "role": "button"
+          },
+          "e30": {
+            "name": "",
+            "role": "cell"
+          },
+          "e31": {
+            "name": "T10 ALPHA task 3 planned · implicit · 1/2 fases T34 ALPHA task 3 planned · implicit · 1/2 fases T58 ALPHA task 3 planned · implicit · 1/2 fases",
+            "role": "cell"
+          },
+          "e32": {
+            "name": "",
+            "role": "cell"
+          },
+          "e33": {
+            "name": "T04 BETA task 1 implemented · implicit · 0/1 fases T28 BETA task 1 implemented · implicit · 0/1 fases T52 BETA task 1 implemented · implicit · 0/1 fases",
+            "role": "cell"
+          },
+          "e34": {
+            "name": "",
+            "role": "cell"
+          },
+          "e35": {
+            "name": "T22 BETA task 3 cancelled · implicit T46 BETA task 3 cancelled · implicit",
+            "role": "cell"
+          },
+          "e36": {
+            "name": "",
+            "role": "cell"
+          },
+          "e37": {
+            "name": "client beta · beta proposal",
+            "role": "rowheader"
+          },
+          "e38": {
+            "name": "",
+            "role": "cell"
+          },
+          "e39": {
+            "name": "T01 ALPHA task 2 draft · implicit T25 ALPHA task 2 draft · implicit T49 ALPHA task 2 draft · implicit",
+            "role": "cell"
+          },
+          "e4": {
+            "name": "Actividad del producto",
+            "role": "region"
+          },
+          "e40": {
+            "name": "",
+            "role": "cell"
+          },
+          "e41": {
+            "name": "T19 ALPHA task 4 implementing · implicit T43 ALPHA task 4 implementing · implicit",
+            "role": "cell"
+          },
+          "e42": {
+            "name": "",
+            "role": "cell"
+          },
+          "e43": {
+            "name": "T13 BETA task 2 integrated · implicit T37 BETA task 2 integrated · implicit",
+            "role": "cell"
+          },
+          "e44": {
+            "name": "",
+            "role": "cell"
+          },
+          "e45": {
+            "name": "T07 BETA task 4 mystery · implicit T31 BETA task 4 mystery · implicit T55 BETA task 4 mystery · implicit",
+            "role": "cell"
+          },
+          "e46": {
+            "name": "extra alpha · <script>alert(1)</script> <img src=x onerror=window.__pwned=1> javascript: </details><h1>",
+            "role": "rowheader"
+          },
+          "e47": {
+            "name": "T08 <script>alert(1)</script> <img src=x onerror=window.__pwned=1> javascript: </details><h1> pending · implicit · 0/1 fases ● Operación bloqueada · hace 338 d 19 h ↳ Espera a T03 ? Bloqueos desconocidos T32 <script>alert(1)</script> <img src=x onerror=window.__pwned=1> javascript: </details><h1> pending · implicit · 0/1 fases ● Operación bloqueada · hace 338 d 19 h ↳ Espera a T03 ? Bloqueos desconocidos T56 <script>alert(1)</script> <img src=x onerror=window.__pwned=1> javascript: </details><h1> pending · implicit · 0/1 fases ● Operación bloqueada · hace 338 d 19 h ↳ Espera a T03 ? Bloqueos desconocidos",
+            "role": "cell"
+          },
+          "e48": {
+            "name": "",
+            "role": "cell"
+          },
+          "e49": {
+            "name": "T02 ALPHA task 3 planned · implicit · 1/2 fases T26 ALPHA task 3 planned · implicit · 1/2 fases T50 ALPHA task 3 planned · implicit · 1/2 fases",
+            "role": "cell"
+          },
+          "e5": {
+            "name": "Resumen y atención",
+            "role": "region"
+          },
+          "e50": {
+            "name": "",
+            "role": "cell"
+          },
+          "e51": {
+            "name": "T20 BETA task 1 implemented · implicit · 0/1 fases T44 BETA task 1 implemented · implicit · 0/1 fases",
+            "role": "cell"
+          },
+          "e52": {
+            "name": "",
+            "role": "cell"
+          },
+          "e53": {
+            "name": "T14 BETA task 3 cancelled · implicit T38 BETA task 3 cancelled · implicit",
+            "role": "cell"
+          },
+          "e54": {
+            "name": "",
+            "role": "cell"
+          },
+          "e55": {
+            "name": "extra beta · beta proposal",
+            "role": "rowheader"
+          },
+          "e56": {
+            "name": "",
+            "role": "cell"
+          },
+          "e57": {
+            "name": "T17 ALPHA task 2 draft · implicit T41 ALPHA task 2 draft · implicit",
+            "role": "cell"
+          },
+          "e58": {
+            "name": "",
+            "role": "cell"
+          },
+          "e59": {
+            "name": "T11 ALPHA task 4 implementing · implicit T35 ALPHA task 4 implementing · implicit T59 ALPHA task 4 implementing · implicit",
+            "role": "cell"
+          },
+          "e6": {
+            "name": "Tablero de tareas",
+            "role": "region"
+          },
+          "e60": {
+            "name": "",
+            "role": "cell"
+          },
+          "e61": {
+            "name": "T05 BETA task 2 integrated · implicit T29 BETA task 2 integrated · implicit T53 BETA task 2 integrated · implicit",
+            "role": "cell"
+          },
+          "e62": {
+            "name": "",
+            "role": "cell"
+          },
+          "e63": {
+            "name": "T23 BETA task 4 mystery · implicit T47 BETA task 4 mystery · implicit",
+            "role": "cell"
+          },
+          "e64": {
+            "name": "Repositorio / proposal",
+            "role": "columnheader"
+          },
+          "e65": {
+            "name": "Pendiente · 8",
+            "role": "columnheader"
+          },
+          "e66": {
+            "name": "Planificando · 8",
+            "role": "columnheader"
+          },
+          "e67": {
+            "name": "Planificada · 8",
+            "role": "columnheader"
+          },
+          "e68": {
+            "name": "Implementando · 8",
+            "role": "columnheader"
+          },
+          "e69": {
+            "name": "Implementada · 7",
+            "role": "columnheader"
+          },
+          "e7": {
+            "name": "Actividad del producto",
+            "role": "heading"
+          },
+          "e70": {
+            "name": "Integrada · 7",
+            "role": "columnheader"
+          },
+          "e71": {
+            "name": "Cancelada · 7",
+            "role": "columnheader"
+          },
+          "e72": {
+            "name": "Otros (estado desconocido) · 7",
+            "role": "columnheader"
+          },
+          "e8": {
+            "name": "Tablero de tareas",
+            "role": "heading"
+          },
+          "e9": {
+            "name": "Tablero de tasks",
+            "role": "region"
+          }
+        },
+        "removedRefs": [],
+        "snapshot": "- link \"Saltar al tablero\" [ref=e1]\n- banner\n  - paragraph\n    - StaticText \"ESPACIO DE TRABAJO\"\n  - heading \"DSDD Visual\" [level=1, ref=e2]\n  - StaticText \"Correcto\"\n  - button \"Actualizar ahora\" [ref=e3]\n- main\n  - region \"Actividad del producto\" [ref=e4]\n    - paragraph\n      - StaticText \"VISTA GENERAL\"\n    - heading \"Actividad del producto\" [level=2, ref=e7]\n    - paragraph\n      - StaticText \"Última lectura completa: 1:00:00 · hace 338 d 19 h\"\n    - StaticText \"Escenario sintético\"\n    - StaticText \"Harness desconocido\"\n  - StaticText \"Actualización solicitada\"\n  - paragraph\n    - StaticText \"60 tareas · 8 con avisos · bloqueos desconocidos: 8 · estado desconocido: 7 · Operaciones: lectura incompleta · Sprints listos: 0, no listos: 2, desconocidos: 0\"\n  - region \"Resumen y atención\" [ref=e5]\n    - group\n      - DisclosureTriangle \"Requiere atención · ?\" [expanded=true]\n        - StaticText \"Requiere atención · ?\"\n      - paragraph\n        - StaticText \"Lista posiblemente incompleta; última lectura correcta hace 338 d 19 h.\"\n      - group\n        - DisclosureTriangle \"Operación bloqueada · hace 338 d 19 h\" [expanded=false]\n          - StaticText \"Operación bloqueada · hace 338 d 19 h\"\n    - group\n      - DisclosureTriangle \"Proposals con error · 0\" [expanded=false]\n        - StaticText \"Proposals con error · 0\"\n    - group\n      - DisclosureTriangle \"Proposals en apertura · 1\" [expanded=false]\n        - StaticText \"Proposals en apertura · 1\"\n    - group\n      - DisclosureTriangle \"Hallazgos globales · 1\" [expanded=false]\n        - StaticText \"Hallazgos globales · 1\"\n    - group\n      - DisclosureTriangle \"Resumen de sprints · 2\" [expanded=false]\n        - StaticText \"Resumen de sprints · 2\"\n  - region \"Tablero de tareas\" [ref=e6]\n    - paragraph\n      - StaticText \"FLUJO DE TRABAJO\"\n    - heading \"Tablero de tareas\" [level=2, ref=e8]\n    - paragraph\n      - StaticText \"Desplázate para ver todas las etapas\"\n    - region \"Tablero de tasks\" [ref=e9] focusable [tabindex]\n      - table \"Tareas por repositorio, propuesta y etapa\"\n        - caption\n          - StaticText \"Tareas por repositorio, propuesta y etapa\"\n        - rowgroup\n          - row\n            - columnheader \"Repositorio / proposal\" [ref=e64]\n            - columnheader \"Pendiente · 8\" [ref=e65]\n            - columnheader \"Planificando · 8\" [ref=e66]\n            - columnheader \"Planificada · 8\" [ref=e67]\n            - columnheader \"Implementando · 8\" [ref=e68]\n            - columnheader \"Implementada · 7\" [ref=e69]\n            - columnheader \"Integrada · 7\" [ref=e70]\n            - columnheader \"Cancelada · 7\" [ref=e71]\n            - columnheader \"Otros (estado desconocido) · 7\" [ref=e72]\n        - row\n          - rowheader \"server alpha · <script>alert(1)</script> <img src=x onerror=window.__pwned=1> javascript: </details><h1>\" [ref=e10]\n            - strong\n              - StaticText \"server\"\n            - group\n              - DisclosureTriangle \"alpha · <script>alert(1)</script> <img src=x onerror=window.__pwned=1> javascript: </details><h1>\" [expanded=false]\n          - cell \"T00 <script>alert(1)</script> <img src=x onerror=window.__pwned=1> javascript: </details><h1> pending · implicit · 0/1 fases ● Operación bloqueada · hace 338 d 19 h ↳ Espera a T03 ? Bloqueos desconocidos T24 <script>alert(1)</script> <img src=x onerror=window.__pwned=1> javascript: </details><h1> pending · implicit · 0/1 fases ● Operación bloqueada · hace 338 d 19 h ↳ Espera a T03 ? Bloqueos desconocidos T48 <script>alert(1)</script> <img src=x onerror=window.__pwned=1> javascript: </details><h1> pending · implicit · 0/1 fases ● Operación bloqueada · hace 338 d 19 h ↳ Espera a T03 ? Bloqueos desconocidos\" [ref=e11]\n            - list\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T00 <script>alert(1)</script> <img src=x onerror=window.__pwned=1> javascript: </details><h1> pending · implicit · 0/1 fases\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T00\"\n                    - StaticText \"<script>alert(1)</script> <img src=x onerror=window.__pwned=1> javascript: </details><h1>\"\n                    - StaticText \"pending · implicit · 0/1 fases\"\n                - paragraph\n                  - StaticText \"● Operación bloqueada · hace 338 d 19 h\"\n                - paragraph\n                  - StaticText \"↳ Espera a T03\"\n                - paragraph\n                  - StaticText \"? Bloqueos desconocidos\"\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T24 <script>alert(1)</script> <img src=x onerror=window.__pwned=1> javascript: </details><h1> pending · implicit · 0/1 fases\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T24\"\n                    - StaticText \"<script>alert(1)</script> <img src=x onerror=window.__pwned=1> javascript: </details><h1>\"\n                    - StaticText \"pending · implicit · 0/1 fases\"\n                - paragraph\n                  - StaticText \"● Operación bloqueada · hace 338 d 19 h\"\n                - paragraph\n                  - StaticText \"↳ Espera a T03\"\n                - paragraph\n                  - StaticText \"? Bloqueos desconocidos\"\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T48 <script>alert(1)</script> <img src=x onerror=window.__pwned=1> javascript: </details><h1> pending · implicit · 0/1 fases\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T48\"\n                    - StaticText \"<script>alert(1)</script> <img src=x onerror=window.__pwned=1> javascript: </details><h1>\"\n                    - StaticText \"pending · implicit · 0/1 fases\"\n                - paragraph\n                  - StaticText \"● Operación bloqueada · hace 338 d 19 h\"\n                - paragraph\n                  - StaticText \"↳ Espera a T03\"\n                - paragraph\n                  - StaticText \"? Bloqueos desconocidos\"\n          - cell [ref=e12]\n            - list\n          - cell \"T18 ALPHA task 3 planned · implicit · 1/2 fases T42 ALPHA task 3 planned · implicit · 1/2 fases\" [ref=e13]\n            - list\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T18 ALPHA task 3 planned · implicit · 1/2 fases\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T18\"\n                    - StaticText \"ALPHA task 3\"\n                    - StaticText \"planned · implicit · 1/2 fases\"\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T42 ALPHA task 3 planned · implicit · 1/2 fases\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T42\"\n                    - StaticText \"ALPHA task 3\"\n                    - StaticText \"planned · implicit · 1/2 fases\"\n          - cell [ref=e14]\n            - list\n          - cell \"T12 BETA task 1 implemented · implicit · 0/1 fases T36 BETA task 1 implemented · implicit · 0/1 fases\" [ref=e15]\n            - list\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T12 BETA task 1 implemented · implicit · 0/1 fases\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T12\"\n                    - StaticText \"BETA task 1\"\n                    - StaticText \"implemented · implicit · 0/1 fases\"\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T36 BETA task 1 implemented · implicit · 0/1 fases\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T36\"\n                    - StaticText \"BETA task 1\"\n                    - StaticText \"implemented · implicit · 0/1 fases\"\n          - cell [ref=e16]\n            - list\n          - cell \"T06 BETA task 3 cancelled · implicit T30 BETA task 3 cancelled · implicit T54 BETA task 3 cancelled · implicit\" [ref=e17]\n            - list\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T06 BETA task 3 cancelled · implicit\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T06\"\n                    - StaticText \"BETA task 3\"\n                    - StaticText \"cancelled · implicit\"\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T30 BETA task 3 cancelled · implicit\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T30\"\n                    - StaticText \"BETA task 3\"\n                    - StaticText \"cancelled · implicit\"\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T54 BETA task 3 cancelled · implicit\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T54\"\n                    - StaticText \"BETA task 3\"\n                    - StaticText \"cancelled · implicit\"\n          - cell [ref=e18]\n            - list\n        - row\n          - rowheader \"server beta · beta proposal\" [ref=e19]\n            - strong\n              - StaticText \"server\"\n            - group\n              - DisclosureTriangle \"beta · beta proposal\" [expanded=false]\n          - cell [ref=e20]\n            - list\n          - cell \"T09 ALPHA task 2 draft · implicit T33 ALPHA task 2 draft · implicit T57 ALPHA task 2 draft · implicit\" [ref=e21]\n            - list\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T09 ALPHA task 2 draft · implicit\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T09\"\n                    - StaticText \"ALPHA task 2\"\n                    - StaticText \"draft · implicit\"\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T33 ALPHA task 2 draft · implicit\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T33\"\n                    - StaticText \"ALPHA task 2\"\n                    - StaticText \"draft · implicit\"\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T57 ALPHA task 2 draft · implicit\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T57\"\n                    - StaticText \"ALPHA task 2\"\n                    - StaticText \"draft · implicit\"\n          - cell [ref=e22]\n            - list\n          - cell \"T03 ALPHA task 4 implementing · implicit T27 ALPHA task 4 implementing · implicit T51 ALPHA task 4 implementing · implicit\" [ref=e23]\n            - list\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T03 ALPHA task 4 implementing · implicit\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T03\"\n                    - StaticText \"ALPHA task 4\"\n                    - StaticText \"implementing · implicit\"\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T27 ALPHA task 4 implementing · implicit\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T27\"\n                    - StaticText \"ALPHA task 4\"\n                    - StaticText \"implementing · implicit\"\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T51 ALPHA task 4 implementing · implicit\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T51\"\n                    - StaticText \"ALPHA task 4\"\n                    - StaticText \"implementing · implicit\"\n          - cell [ref=e24]\n            - list\n          - cell \"T21 BETA task 2 integrated · implicit T45 BETA task 2 integrated · implicit\" [ref=e25]\n            - list\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T21 BETA task 2 integrated · implicit\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T21\"\n                    - StaticText \"BETA task 2\"\n                    - StaticText \"integrated · implicit\"\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T45 BETA task 2 integrated · implicit\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T45\"\n                    - StaticText \"BETA task 2\"\n                    - StaticText \"integrated · implicit\"\n          - cell [ref=e26]\n            - list\n          - cell \"T15 BETA task 4 mystery · implicit T39 BETA task 4 mystery · implicit\" [ref=e27]\n            - list\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T15 BETA task 4 mystery · implicit\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T15\"\n                    - StaticText \"BETA task 4\"\n                    - StaticText \"mystery · implicit\"\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T39 BETA task 4 mystery · implicit\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T39\"\n                    - StaticText \"BETA task 4\"\n                    - StaticText \"mystery · implicit\"\n        - row\n          - rowheader \"client alpha · <script>alert(1)</script> <img src=x onerror=window.__pwned=1> javascript: </details><h1>\" [ref=e28]\n            - strong\n              - StaticText \"client\"\n            - group\n              - DisclosureTriangle \"alpha · <script>alert(1)</script> <img src=x onerror=window.__pwned=1> javascript: </details><h1>\" [expanded=false]\n          - cell \"T16 <script>alert(1)</script> <img src=x onerror=window.__pwned=1> javascript: </details><h1> pending · implicit · 0/1 fases ● Operación bloqueada · hace 338 d 19 h ↳ Espera a T03 ? Bloqueos desconocidos T40 <script>alert(1)</script> <img src=x onerror=window.__pwned=1> javascript: </details><h1> pending · implicit · 0/1 fases ● Operación bloqueada · hace 338 d 19 h ↳ Espera a T03 ? Bloqueos desconocidos\" [ref=e29]\n            - list\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T16 <script>alert(1)</script> <img src=x onerror=window.__pwned=1> javascript: </details><h1> pending · implicit · 0/1 fases\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T16\"\n                    - StaticText \"<script>alert(1)</script> <img src=x onerror=window.__pwned=1> javascript: </details><h1>\"\n                    - StaticText \"pending · implicit · 0/1 fases\"\n                - paragraph\n                  - StaticText \"● Operación bloqueada · hace 338 d 19 h\"\n                - paragraph\n                  - StaticText \"↳ Espera a T03\"\n                - paragraph\n                  - StaticText \"? Bloqueos desconocidos\"\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T40 <script>alert(1)</script> <img src=x onerror=window.__pwned=1> javascript: </details><h1> pending · implicit · 0/1 fases\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T40\"\n                    - StaticText \"<script>alert(1)</script> <img src=x onerror=window.__pwned=1> javascript: </details><h1>\"\n                    - StaticText \"pending · implicit · 0/1 fases\"\n                - paragraph\n                  - StaticText \"● Operación bloqueada · hace 338 d 19 h\"\n                - paragraph\n                  - StaticText \"↳ Espera a T03\"\n                - paragraph\n                  - StaticText \"? Bloqueos desconocidos\"\n          - cell [ref=e30]\n            - list\n          - cell \"T10 ALPHA task 3 planned · implicit · 1/2 fases T34 ALPHA task 3 planned · implicit · 1/2 fases T58 ALPHA task 3 planned · implicit · 1/2 fases\" [ref=e31]\n            - list\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T10 ALPHA task 3 planned · implicit · 1/2 fases\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T10\"\n                    - StaticText \"ALPHA task 3\"\n                    - StaticText \"planned · implicit · 1/2 fases\"\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T34 ALPHA task 3 planned · implicit · 1/2 fases\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T34\"\n                    - StaticText \"ALPHA task 3\"\n                    - StaticText \"planned · implicit · 1/2 fases\"\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T58 ALPHA task 3 planned · implicit · 1/2 fases\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T58\"\n                    - StaticText \"ALPHA task 3\"\n                    - StaticText \"planned · implicit · 1/2 fases\"\n          - cell [ref=e32]\n            - list\n          - cell \"T04 BETA task 1 implemented · implicit · 0/1 fases T28 BETA task 1 implemented · implicit · 0/1 fases T52 BETA task 1 implemented · implicit · 0/1 fases\" [ref=e33]\n            - list\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T04 BETA task 1 implemented · implicit · 0/1 fases\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T04\"\n                    - StaticText \"BETA task 1\"\n                    - StaticText \"implemented · implicit · 0/1 fases\"\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T28 BETA task 1 implemented · implicit · 0/1 fases\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T28\"\n                    - StaticText \"BETA task 1\"\n                    - StaticText \"implemented · implicit · 0/1 fases\"\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T52 BETA task 1 implemented · implicit · 0/1 fases\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T52\"\n                    - StaticText \"BETA task 1\"\n                    - StaticText \"implemented · implicit · 0/1 fases\"\n          - cell [ref=e34]\n            - list\n          - cell \"T22 BETA task 3 cancelled · implicit T46 BETA task 3 cancelled · implicit\" [ref=e35]\n            - list\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T22 BETA task 3 cancelled · implicit\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T22\"\n                    - StaticText \"BETA task 3\"\n                    - StaticText \"cancelled · implicit\"\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T46 BETA task 3 cancelled · implicit\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T46\"\n                    - StaticText \"BETA task 3\"\n                    - StaticText \"cancelled · implicit\"\n          - cell [ref=e36]\n            - list\n        - row\n          - rowheader \"client beta · beta proposal\" [ref=e37]\n            - strong\n              - StaticText \"client\"\n            - group\n              - DisclosureTriangle \"beta · beta proposal\" [expanded=false]\n          - cell [ref=e38]\n            - list\n          - cell \"T01 ALPHA task 2 draft · implicit T25 ALPHA task 2 draft · implicit T49 ALPHA task 2 draft · implicit\" [ref=e39]\n            - list\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T01 ALPHA task 2 draft · implicit\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T01\"\n                    - StaticText \"ALPHA task 2\"\n                    - StaticText \"draft · implicit\"\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T25 ALPHA task 2 draft · implicit\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T25\"\n                    - StaticText \"ALPHA task 2\"\n                    - StaticText \"draft · implicit\"\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T49 ALPHA task 2 draft · implicit\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T49\"\n                    - StaticText \"ALPHA task 2\"\n                    - StaticText \"draft · implicit\"\n          - cell [ref=e40]\n            - list\n          - cell \"T19 ALPHA task 4 implementing · implicit T43 ALPHA task 4 implementing · implicit\" [ref=e41]\n            - list\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T19 ALPHA task 4 implementing · implicit\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T19\"\n                    - StaticText \"ALPHA task 4\"\n                    - StaticText \"implementing · implicit\"\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T43 ALPHA task 4 implementing · implicit\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T43\"\n                    - StaticText \"ALPHA task 4\"\n                    - StaticText \"implementing · implicit\"\n          - cell [ref=e42]\n            - list\n          - cell \"T13 BETA task 2 integrated · implicit T37 BETA task 2 integrated · implicit\" [ref=e43]\n            - list\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T13 BETA task 2 integrated · implicit\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T13\"\n                    - StaticText \"BETA task 2\"\n                    - StaticText \"integrated · implicit\"\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T37 BETA task 2 integrated · implicit\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T37\"\n                    - StaticText \"BETA task 2\"\n                    - StaticText \"integrated · implicit\"\n          - cell [ref=e44]\n            - list\n          - cell \"T07 BETA task 4 mystery · implicit T31 BETA task 4 mystery · implicit T55 BETA task 4 mystery · implicit\" [ref=e45]\n            - list\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T07 BETA task 4 mystery · implicit\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T07\"\n                    - StaticText \"BETA task 4\"\n                    - StaticText \"mystery · implicit\"\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T31 BETA task 4 mystery · implicit\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T31\"\n                    - StaticText \"BETA task 4\"\n                    - StaticText \"mystery · implicit\"\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T55 BETA task 4 mystery · implicit\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T55\"\n                    - StaticText \"BETA task 4\"\n                    - StaticText \"mystery · implicit\"\n        - row\n          - rowheader \"extra alpha · <script>alert(1)</script> <img src=x onerror=window.__pwned=1> javascript: </details><h1>\" [ref=e46]\n            - strong\n              - StaticText \"extra\"\n            - group\n              - DisclosureTriangle \"alpha · <script>alert(1)</script> <img src=x onerror=window.__pwned=1> javascript: </details><h1>\" [expanded=false]\n          - cell \"T08 <script>alert(1)</script> <img src=x onerror=window.__pwned=1> javascript: </details><h1> pending · implicit · 0/1 fases ● Operación bloqueada · hace 338 d 19 h ↳ Espera a T03 ? Bloqueos desconocidos T32 <script>alert(1)</script> <img src=x onerror=window.__pwned=1> javascript: </details><h1> pending · implicit · 0/1 fases ● Operación bloqueada · hace 338 d 19 h ↳ Espera a T03 ? Bloqueos desconocidos T56 <script>alert(1)</script> <img src=x onerror=window.__pwned=1> javascript: </details><h1> pending · implicit · 0/1 fases ● Operación bloqueada · hace 338 d 19 h ↳ Espera a T03 ? Bloqueos desconocidos\" [ref=e47]\n            - list\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T08 <script>alert(1)</script> <img src=x onerror=window.__pwned=1> javascript: </details><h1> pending · implicit · 0/1 fases\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T08\"\n                    - StaticText \"<script>alert(1)</script> <img src=x onerror=window.__pwned=1> javascript: </details><h1>\"\n                    - StaticText \"pending · implicit · 0/1 fases\"\n                - paragraph\n                  - StaticText \"● Operación bloqueada · hace 338 d 19 h\"\n                - paragraph\n                  - StaticText \"↳ Espera a T03\"\n                - paragraph\n                  - StaticText \"? Bloqueos desconocidos\"\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T32 <script>alert(1)</script> <img src=x onerror=window.__pwned=1> javascript: </details><h1> pending · implicit · 0/1 fases\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T32\"\n                    - StaticText \"<script>alert(1)</script> <img src=x onerror=window.__pwned=1> javascript: </details><h1>\"\n                    - StaticText \"pending · implicit · 0/1 fases\"\n                - paragraph\n                  - StaticText \"● Operación bloqueada · hace 338 d 19 h\"\n                - paragraph\n                  - StaticText \"↳ Espera a T03\"\n                - paragraph\n                  - StaticText \"? Bloqueos desconocidos\"\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T56 <script>alert(1)</script> <img src=x onerror=window.__pwned=1> javascript: </details><h1> pending · implicit · 0/1 fases\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T56\"\n                    - StaticText \"<script>alert(1)</script> <img src=x onerror=window.__pwned=1> javascript: </details><h1>\"\n                    - StaticText \"pending · implicit · 0/1 fases\"\n                - paragraph\n                  - StaticText \"● Operación bloqueada · hace 338 d 19 h\"\n                - paragraph\n                  - StaticText \"↳ Espera a T03\"\n                - paragraph\n                  - StaticText \"? Bloqueos desconocidos\"\n          - cell [ref=e48]\n            - list\n          - cell \"T02 ALPHA task 3 planned · implicit · 1/2 fases T26 ALPHA task 3 planned · implicit · 1/2 fases T50 ALPHA task 3 planned · implicit · 1/2 fases\" [ref=e49]\n            - list\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T02 ALPHA task 3 planned · implicit · 1/2 fases\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T02\"\n                    - StaticText \"ALPHA task 3\"\n                    - StaticText \"planned · implicit · 1/2 fases\"\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T26 ALPHA task 3 planned · implicit · 1/2 fases\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T26\"\n                    - StaticText \"ALPHA task 3\"\n                    - StaticText \"planned · implicit · 1/2 fases\"\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T50 ALPHA task 3 planned · implicit · 1/2 fases\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T50\"\n                    - StaticText \"ALPHA task 3\"\n                    - StaticText \"planned · implicit · 1/2 fases\"\n          - cell [ref=e50]\n            - list\n          - cell \"T20 BETA task 1 implemented · implicit · 0/1 fases T44 BETA task 1 implemented · implicit · 0/1 fases\" [ref=e51]\n            - list\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T20 BETA task 1 implemented · implicit · 0/1 fases\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T20\"\n                    - StaticText \"BETA task 1\"\n                    - StaticText \"implemented · implicit · 0/1 fases\"\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T44 BETA task 1 implemented · implicit · 0/1 fases\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T44\"\n                    - StaticText \"BETA task 1\"\n                    - StaticText \"implemented · implicit · 0/1 fases\"\n          - cell [ref=e52]\n            - list\n          - cell \"T14 BETA task 3 cancelled · implicit T38 BETA task 3 cancelled · implicit\" [ref=e53]\n            - list\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T14 BETA task 3 cancelled · implicit\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T14\"\n                    - StaticText \"BETA task 3\"\n                    - StaticText \"cancelled · implicit\"\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T38 BETA task 3 cancelled · implicit\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T38\"\n                    - StaticText \"BETA task 3\"\n                    - StaticText \"cancelled · implicit\"\n          - cell [ref=e54]\n            - list\n        - row\n          - rowheader \"extra beta · beta proposal\" [ref=e55]\n            - strong\n              - StaticText \"extra\"\n            - group\n              - DisclosureTriangle \"beta · beta proposal\" [expanded=false]\n          - cell [ref=e56]\n            - list\n          - cell \"T17 ALPHA task 2 draft · implicit T41 ALPHA task 2 draft · implicit\" [ref=e57]\n            - list\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T17 ALPHA task 2 draft · implicit\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T17\"\n                    - StaticText \"ALPHA task 2\"\n                    - StaticText \"draft · implicit\"\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T41 ALPHA task 2 draft · implicit\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T41\"\n                    - StaticText \"ALPHA task 2\"\n                    - StaticText \"draft · implicit\"\n          - cell [ref=e58]\n            - list\n          - cell \"T11 ALPHA task 4 implementing · implicit T35 ALPHA task 4 implementing · implicit T59 ALPHA task 4 implementing · implicit\" [ref=e59]\n            - list\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T11 ALPHA task 4 implementing · implicit\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T11\"\n                    - StaticText \"ALPHA task 4\"\n                    - StaticText \"implementing · implicit\"\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T35 ALPHA task 4 implementing · implicit\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T35\"\n                    - StaticText \"ALPHA task 4\"\n                    - StaticText \"implementing · implicit\"\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T59 ALPHA task 4 implementing · implicit\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T59\"\n                    - StaticText \"ALPHA task 4\"\n                    - StaticText \"implementing · implicit\"\n          - cell [ref=e60]\n            - list\n          - cell \"T05 BETA task 2 integrated · implicit T29 BETA task 2 integrated · implicit T53 BETA task 2 integrated · implicit\" [ref=e61]\n            - list\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T05 BETA task 2 integrated · implicit\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T05\"\n                    - StaticText \"BETA task 2\"\n                    - StaticText \"integrated · implicit\"\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T29 BETA task 2 integrated · implicit\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T29\"\n                    - StaticText \"BETA task 2\"\n                    - StaticText \"integrated · implicit\"\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T53 BETA task 2 integrated · implicit\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T53\"\n                    - StaticText \"BETA task 2\"\n                    - StaticText \"integrated · implicit\"\n          - cell [ref=e62]\n            - list\n          - cell \"T23 BETA task 4 mystery · implicit T47 BETA task 4 mystery · implicit\" [ref=e63]\n            - list\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T23 BETA task 4 mystery · implicit\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T23\"\n                    - StaticText \"BETA task 4\"\n                    - StaticText \"mystery · implicit\"\n              - listitem [level=1]\n                - group\n                  - DisclosureTriangle \"T47 BETA task 4 mystery · implicit\" [expanded=false]\n                    - ListMarker \"▸ \"\n                    - StaticText \"T47\"\n                    - StaticText \"BETA task 4\"\n                    - StaticText \"mystery · implicit\"",
+        "browserPageId": "df1a1f90-2637-4fc3-8144-2506ae364728",
+        "url": "http://127.0.0.1:64546/",
+        "title": "Correcto · Escenario sintético — DSDD Visual"
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    },
+    "console": {
+      "id": "9fc1fcc9-da34-4589-9f19-6f46e6225963",
+      "ok": true,
+      "result": {
+        "entries": [],
+        "truncated": false
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    },
+    "closed": {
+      "id": "8b9003eb-8ed6-48be-afd5-ce0d36a4b139",
+      "ok": true,
+      "result": {
+        "closed": true
+      },
+      "_meta": {
+        "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+      }
+    }
+  }
+]

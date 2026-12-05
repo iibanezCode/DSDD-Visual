@@ -1,0 +1,173 @@
+{
+  "C1": {
+    "scenario": "C1-sin-datos-previos",
+    "fixture": "/private/tmp/dsdd-visual-verif/fixtures/c-broken3",
+    "url": "http://127.0.0.1:64492/",
+    "api_before": {
+      "overall": "partial",
+      "notices": [
+        "unreadable-proposals"
+      ],
+      "proposals": [
+        {
+          "id": "alpha",
+          "status": "error",
+          "stale": false,
+          "error": "Proposal reads an unpinned revision: Unpinned ref: develop"
+        }
+      ],
+      "tasks": 0
+    },
+    "dom_before": {
+      "banners": "Hay proposals que no se pudieron leer.",
+      "cards": 0,
+      "headers": [
+        "Repositorio / proposal",
+        "Pendiente · ?",
+        "Planificando · ?",
+        "Planificada · ?",
+        "Implementando · ?",
+        "Implementada · ?",
+        "Integrada · ?",
+        "Cancelada · ?"
+      ],
+      "proposalZone": {
+        "items": [
+          {
+            "body": "alpha · proposal ilegibleProposal ilegible\nalpha\nProposal reads an unpinned revision: Unpinned ref: develop\nproposal/alpha",
+            "title": "alpha · proposal ilegible"
+          }
+        ],
+        "label": "Proposals con error · ?"
+      },
+      "reportHidden": true,
+      "staleCards": 0,
+      "statusPill": "Parcial",
+      "summary": "Tareas desconocidas · Avisos, bloqueos y estados desconocidos · Pregunta pendiente: 0, Rol pendiente: 0, Operación bloqueada: 0, Interrumpida: 0, En curso: 0 · Sprints listos: 0, no listos: 0, desconocidos: 0",
+      "zoneLabels": [
+        "Requiere atención · 0",
+        "Proposals con error · ?",
+        "Proposals en apertura · 0",
+        "Hallazgos globales · ?",
+        "Resumen de sprints · 0"
+      ]
+    },
+    "screenshot_before": "c-C1-sin-datos-previos-antes.png",
+    "visor_stderr_tail": ""
+  },
+  "C2": {
+    "scenario": "C2-vista-previa",
+    "fixture": "/private/tmp/dsdd-visual-verif/fixtures/c-seq4",
+    "url": "http://127.0.0.1:64501/",
+    "api_before": {
+      "overall": "ok",
+      "notices": [],
+      "proposals": [
+        {
+          "id": "alpha",
+          "status": "ok",
+          "stale": false,
+          "error": null
+        }
+      ],
+      "tasks": 4
+    },
+    "dom_before": {
+      "banners": "",
+      "cards": 4,
+      "headers": [
+        "Repositorio / proposal",
+        "Pendiente · 4",
+        "Planificando · 0",
+        "Planificada · 0",
+        "Implementando · 0",
+        "Implementada · 0",
+        "Integrada · 0",
+        "Cancelada · 0"
+      ],
+      "proposalZone": {
+        "items": [],
+        "label": "Proposals con error · 0"
+      },
+      "reportHidden": true,
+      "staleCards": 0,
+      "statusPill": "Correcto",
+      "summary": "4 tareas · 0 con avisos · bloqueos desconocidos: 0 · estado desconocido: 0 · Pregunta pendiente: 0, Rol pendiente: 0, Operación bloqueada: 0, Interrumpida: 0, En curso: 0 · Sprints listos: 0, no listos: 1, desconocidos: 0",
+      "zoneLabels": [
+        "Requiere atención · 0",
+        "Proposals con error · 0",
+        "Proposals en apertura · 0",
+        "Hallazgos globales · 0",
+        "Resumen de sprints · 1"
+      ]
+    },
+    "screenshot_before": "c-C2-vista-previa-antes.png",
+    "api_after": {
+      "overall": "partial",
+      "notices": [
+        "stale-units"
+      ],
+      "proposals": [
+        {
+          "id": "alpha",
+          "status": "ok",
+          "stale": true
+        }
+      ],
+      "tasks": 4,
+      "stale_tasks": 4
+    },
+    "dom_after": {
+      "banners": "Hay datos anteriores conservados.",
+      "cards": 4,
+      "headers": [
+        "Repositorio / proposal",
+        "Pendiente · 4",
+        "Planificando · 0",
+        "Planificada · 0",
+        "Implementando · 0",
+        "Implementada · 0",
+        "Integrada · 0",
+        "Cancelada · 0"
+      ],
+      "proposalZone": {
+        "items": [],
+        "label": "Proposals con error · ?"
+      },
+      "reportHidden": true,
+      "staleCards": 4,
+      "statusPill": "Parcial",
+      "summary": "4 tareas · 0 con avisos · bloqueos desconocidos: 0 · estado desconocido: 0 · Pregunta pendiente: 0, Rol pendiente: 0, Operación bloqueada: 0, Interrumpida: 0, En curso: 0 · Sprints listos: 0, no listos: 1, desconocidos: 0",
+      "zoneLabels": [
+        "Requiere atención · 0",
+        "Proposals con error · ?",
+        "Proposals en apertura · 0",
+        "Hallazgos globales · ?",
+        "Resumen de sprints · 1"
+      ]
+    },
+    "screenshot_after": "c-C2-vista-previa-despues.png",
+    "visor_stderr_tail": ""
+  },
+  "observations": {
+    "C2_after_proposals_zone_items": 0,
+    "C2_after_ilegibles_notice": false,
+    "C2_after_api_proposal_status": "ok"
+  },
+  "checks": {
+    "C1_zone": true,
+    "C1_zone_item_alpha": true,
+    "C1_tareas_desconocidas": true,
+    "C1_headers_q": true,
+    "C1_no_datos_anteriores": true,
+    "C1_si_proposals_ilegibles": true,
+    "C1_api_stale_false": true,
+    "C2_before_tasks": true,
+    "C2_before_zone_empty": true,
+    "C2_after_conservados": true,
+    "C2_after_stale_cards": true,
+    "C2_after_stale_proposal": true,
+    "C2_after_headers_count": true
+  },
+  "pass": true
+}

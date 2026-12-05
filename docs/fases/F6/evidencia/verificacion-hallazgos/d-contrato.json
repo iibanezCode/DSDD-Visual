@@ -1,0 +1,28 @@
+{
+  "accepted": {
+    "valid/empty.json": "ok",
+    "valid/explicit.json": "ok",
+    "valid/f2-derived.json": "ok",
+    "valid/implicit.json": "ok",
+    "partial/draft-error.json": "ok",
+    "partial/operation-error.json": "ok",
+    "partial/proposal.json": "ok",
+    "partial/release.json": "ok",
+    "partial/task.json": "ok"
+  },
+  "rejected": {
+    "blockers": "contract-invalid",
+    "operations": "contract-invalid",
+    "phase_findings": "contract-invalid"
+  },
+  "served": {
+    "cycle_ok": false,
+    "overall": "failed",
+    "view_is_null": true,
+    "report_kind": "contract-invalid",
+    "last_cycle_error": "contract-invalid",
+    "markdown_present": true
+  },
+  "pass": true,
+  "failures": []
+}

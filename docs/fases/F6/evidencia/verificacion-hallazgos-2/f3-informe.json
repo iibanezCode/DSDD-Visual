@@ -1,0 +1,82 @@
+{
+  "A_manifest_invalido": {
+    "scenario": "A-manifest-invalido",
+    "fixture": "/private/tmp/dsdd-visual-verif/v2/fixtures/broken",
+    "expect_report": true,
+    "url": "http://127.0.0.1:65352/",
+    "api": {
+      "overall": "failed",
+      "report_kind": "harness-failed",
+      "report_has_markdown": true,
+      "report_markdown_head": "# Diagnóstico de DSDD Visual\nSe intentó leer una instantánea en modo de solo lectura.\n- Carpeta: /private/tmp/dsdd-visual-verif/v2/fixtures/broken/docs\n- Raíz solicitada: None\n- Harness: /Users/igorib",
+      "view_is_null": true
+    },
+    "dom": {
+      "banners": "DSDD terminó con error; consulta el informe. (0.3 s, exit 2)Fallo persistente: reintentos espaciados (siguiente en ≤ 3 s)",
+      "copyLabel": "Copiar informe",
+      "copyResult": "",
+      "hidden": false,
+      "open": false,
+      "pill": "Fallido",
+      "report": "# Diagnóstico de DSDD Visual\nSe intentó leer una instantánea en modo de solo lectura.\n- Carpeta: /private/tmp/dsdd-visual-verif/v2/fixtures/broken/docs\n- Raíz solicitada: None\n- Harness: /Users/igoribanez/Documents/Personal/DSDD\n- Estado: /private/tmp/dsdd-visual-verif/v2/fixtures/broken/state\n- Visor: 0.1.0\n- Python: 3.15.2\n- Commit del harness: e8cb909ffaf7e65c1f9b10dc914e74c879b06f43\n- uv: uv 0.13.8 (Homebrew 2026-11-12 aarch64-apple-darwin)\n- DSDD_ROOT: /Users/igoribanez/Documents/Personal/DSDD\n- Candidatos locales: /private/tmp/dsdd-visual-verif/v2/fixtures/broken/docs/product.yaml\n- Código: harness-failed; salida: 2\n## Comando\n```\nuv run --script /Users/igoribanez/Documents/Personal/DSDD/scripts/workflow.py --state-dir /private/tmp/dsdd-visual-verif/v2/fixtures/broken/state --json snapshot --budget 24\n```\n## Salida\n```\n{\n  \"error\": \"/private/tmp/dsdd-visual-verif/v2/fixtures/broken/docs/product.yaml: expected standalone DSDD schema 1\",\n  \"exit_code\": 2\n}\n\n```\n## Error\n```\n\n```\nComprueba la ruta del harness, el producto y la configuración antes de volver a intentarlo.",
+      "reportLines": [
+        "# Diagnóstico de DSDD Visual",
+        "Se intentó leer una instantánea en modo de solo lectura.",
+        "- Carpeta: /private/tmp/dsdd-visual-verif/v2/fixtures/broken/docs",
+        "- Raíz solicitada: None"
+      ],
+      "summary": "Sin datos todavía"
+    },
+    "details_open_initial": false,
+    "copy_result_text": "Informe copiado",
+    "clipboard": {
+      "error": "{\n  \"id\": \"fb8246ef-c985-4e4f-be87-4198611f524e\",\n  \"ok\": false,\n  \"error\": {\n    \"code\": \"browser_error\",\n    \"message\": \"Failed to read: Resource temporarily unavailable (os error 35) (the command reached the daemon but no response came back; it may or may not have run, so it was not retried)\"\n  }"
+    },
+    "console_errors": [],
+    "screenshot": "f3-A-manifest-invalido.png",
+    "visor_stderr_tail": "# Diagnóstico de DSDD Visual\nSe intentó leer una instantánea en modo de solo lectura.\n- Carpeta: /private/tmp/dsdd-visual-verif/v2/fixtures/broken/docs\n- Raíz solicitada: None\n- Harness: /Users/igoribanez/Documents/Personal/DSDD\n- Estado: /private/tmp/dsdd-visual-verif/v2/fixtures/broken/state\n- Visor: 0.1.0\n- Python: 3.15.2\n- Commit del harness: e8cb909ffaf7e65c1f9b10dc914e74c879b06f43\n- uv: uv 0.13.8 (Homebrew 2026-11-12 aarch64-apple-darwin)\n- DSDD_ROOT: /Users/igoribanez/Documents/Personal/DSDD\n- Candidatos locales: /private/tmp/dsdd-visual-verif/v2/fixtures/broken/docs/product.yaml\n- Código: harness-failed; salida: 2\n## Comando\n```\nuv run --script /Users/igoribanez/Documents/Personal/DSDD/scripts/workflow.py --state-dir /private/tmp/dsdd-visual-verif/v2/fixtures/broken/state --json snapshot --budget 24\n```\n## Salida\n```\n{\n  \"error\": \"/private/tmp/dsdd-visual-verif/v2/fixtures/broken/docs/product.yaml: expected standalone DSDD schema 1\",\n  \"exit_code\": 2\n}\n\n```\n## Error\n```\n\n```\nComprueba la ruta del harness, el producto y la configuración antes de volver a intentarlo.\nEl primer ciclo falló pero el producto está identificado: el servicio sigue y reintenta con espera.\n"
+  },
+  "B_producto_sano": {
+    "scenario": "B-producto-sano",
+    "fixture": "/private/tmp/dsdd-visual-verif/v2/fixtures/good",
+    "expect_report": false,
+    "url": "http://127.0.0.1:65373/",
+    "api": {
+      "overall": "ok",
+      "report_kind": null,
+      "report_has_markdown": false,
+      "report_markdown_head": "",
+      "view_is_null": false
+    },
+    "dom": {
+      "banners": "",
+      "copyLabel": "Copiar informe",
+      "copyResult": "",
+      "hidden": true,
+      "open": false,
+      "pill": "Correcto",
+      "report": "",
+      "reportLines": [
+        ""
+      ],
+      "summary": "4 tareas · 0 con avisos · bloqueos desconocidos: 0 · estado desconocido: 0 · Pregunta pendiente: 0, Rol pendiente: 0, Operación bloqueada: 0, Interrumpida: 0, En curso: 0 · Sprints listos: 0, no listos: 1, desconocidos: 0"
+    },
+    "console_errors": [],
+    "screenshot": "f3-B-producto-sano.png",
+    "visor_stderr_tail": ""
+  },
+  "checks": {
+    "A_api_report": true,
+    "A_diagnostics_visible": true,
+    "A_report_markdown": true,
+    "A_report_not_empty": true,
+    "A_copy_button": true,
+    "A_clipboard_or_page_confirms": true,
+    "A_no_console_errors": true,
+    "B_overall_ok": true,
+    "B_diagnostics_hidden": true,
+    "B_report_empty": true,
+    "B_no_console_errors": true
+  },
+  "pass": true
+}

@@ -1,0 +1,21 @@
+LINE http://127.0.0.1:64664/
+ALIVE True
+OVERALL failed REPORT harness-failed VIEW None
+EXIT 0
+ERRTAIL ersonal/DSDD/scripts/workflow.py --root /private/tmp/dsdd-visual-verif/root-vacia --state-dir /private/tmp/dsdd-visual-verif/state-emptyroot --json snapshot --budget 24
+```
+## Salida
+```
+{
+  "error": "Missing /private/tmp/dsdd-visual-verif/root-vacia/product.yaml",
+  "exit_code": 2
+}
+
+```
+## Error
+```
+
+```
+Comprueba la ruta del harness, el producto y la configuración antes de volver a intentarlo.
+El primer ciclo falló pero el producto está identificado: el servicio sigue y reintenta con espera.
+

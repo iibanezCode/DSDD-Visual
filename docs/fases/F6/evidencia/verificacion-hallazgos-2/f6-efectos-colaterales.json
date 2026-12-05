@@ -1,0 +1,184 @@
+{
+  "merge": {
+    "fresh_unreadable_no_prior": {
+      "proposal_status": "error",
+      "proposal_stale": false,
+      "tasks": 0,
+      "last_complete_at": null,
+      "component_proposals": "error"
+    },
+    "broken_after_ok": {
+      "proposal_status": "error",
+      "proposal_stale": true,
+      "error_message": "Proposal reads an unpinned revision: Unpinned ref: develop",
+      "stale_tasks": 4,
+      "tasks": 4,
+      "last_complete_at": "2026-01-01T00:00:00+00:00",
+      "last_complete_preserved": true,
+      "any_stale": true
+    },
+    "recovered": {
+      "proposal_status": "ok",
+      "proposal_stale": false,
+      "proposal_has_error_key": false,
+      "stale_tasks": 0,
+      "tasks": 4,
+      "last_complete_at": "2026-01-01T00:02:00+00:00",
+      "last_complete_advanced": true,
+      "any_stale": false
+    }
+  },
+  "isolation": {
+    "alpha_status": "error",
+    "beta_status": "ok",
+    "alpha_tasks_stale": 4,
+    "beta_tasks_stale": 0,
+    "beta_tasks": 4,
+    "last_complete_preserved": true
+  },
+  "cycle": [
+    {
+      "ok": true,
+      "overall": "ok",
+      "notices": [],
+      "last_complete_at": "2026-12-05T19:47:36.282148+00:00",
+      "proposal_status": "ok",
+      "proposal_stale": false,
+      "proposal_has_error_key": false,
+      "stale_tasks": 0,
+      "tasks": 4,
+      "report": null
+    },
+    {
+      "ok": true,
+      "overall": "partial",
+      "notices": [
+        "stale-units",
+        "unreadable-proposals"
+      ],
+      "last_complete_at": "2026-12-05T19:47:36.282148+00:00",
+      "proposal_status": "error",
+      "proposal_stale": true,
+      "proposal_has_error_key": true,
+      "stale_tasks": 4,
+      "tasks": 4,
+      "report": null
+    },
+    {
+      "ok": true,
+      "overall": "ok",
+      "notices": [],
+      "last_complete_at": "2026-12-05T19:47:36.282644+00:00",
+      "proposal_status": "ok",
+      "proposal_stale": false,
+      "proposal_has_error_key": false,
+      "stale_tasks": 0,
+      "tasks": 4,
+      "report": null
+    }
+  ],
+  "latent_inconsistent_component": {
+    "description": "proposal status=error con components.proposals.status='ok' (el productor real no lo emite)",
+    "proposal_status": "error",
+    "proposal_stale": false,
+    "last_complete_at": "2026-01-01T00:00:00+00:00",
+    "complete_recorded": true,
+    "validate_accepts": true
+  },
+  "model": {
+    "broken": {
+      "summary": "4 tareas · proposals ilegibles: 1 · 0 con avisos · bloqueos desconocidos: 0 · estado desconocido: 0 · Pregunta pendiente: 0, Rol pendiente: 0, Operación bloqueada: 0, Interrumpida: 0, En curso: 0 · Sprints listos: 0, no listos: 1, desconocidos: 0 · sprints de proposals ilegibles: desconocidos (1)",
+      "columns": [
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "zoneItems": [
+        {
+          "title": "alpha · alpha proposal",
+          "body": "Proposal ilegible\nalpha\nProposal reads an unpinned revision: Unpinned ref: develop\nproposal/alpha",
+          "stale": true
+        }
+      ],
+      "sprintItems": [
+        {
+          "title": "alpha · Sprint único (implícito)",
+          "body": "0/4 integradas · Listo para probar: no",
+          "stale": false
+        }
+      ],
+      "banners": []
+    },
+    "recovered": {
+      "summary": "4 tareas · 0 con avisos · bloqueos desconocidos: 0 · estado desconocido: 0 · Pregunta pendiente: 0, Rol pendiente: 0, Operación bloqueada: 0, Interrumpida: 0, En curso: 0 · Sprints listos: 0, no listos: 1, desconocidos: 0",
+      "columns": [
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "zoneItems": [],
+      "sprintItems": [
+        {
+          "title": "alpha · Sprint único (implícito)",
+          "body": "0/4 integradas · Listo para probar: no",
+          "stale": false
+        }
+      ],
+      "banners": []
+    },
+    "fresh": {
+      "summary": "Tareas desconocidas · Avisos, bloqueos y estados desconocidos · Pregunta pendiente: 0, Rol pendiente: 0, Operación bloqueada: 0, Interrumpida: 0, En curso: 0 · Sprints listos: 0, no listos: 0, desconocidos: 0 · sprints de proposals ilegibles: desconocidos (1)",
+      "columns": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "zoneItems": [
+        {
+          "title": "alpha · proposal ilegible",
+          "body": "Proposal ilegible\nalpha\nunavailable\nproposal/alpha",
+          "stale": false
+        }
+      ],
+      "sprintItems": [],
+      "banners": []
+    }
+  },
+  "observations": {
+    "sprints_zone_after_break": {
+      "items_in_zone": 1,
+      "any_item_marked_stale": false,
+      "summary_says_unknown": true,
+      "contradiction": true
+    },
+    "recovery_clears_error_key": true,
+    "last_complete_at_not_advanced_while_broken": true
+  },
+  "checks": {
+    "broken_marks_error_stale_with_reason": true,
+    "broken_stales_only_its_tasks": true,
+    "broken_does_not_advance_last_complete": true,
+    "recovered_returns_ok_clean": true,
+    "recovered_advances_last_complete": true,
+    "other_proposal_not_staled": true,
+    "cycle_partial_then_ok": true,
+    "cycle_no_report_when_recovered": true,
+    "model_broken_zone": true,
+    "model_recovered_clean": true,
+    "model_fresh_unknown": true
+  },
+  "findings": [],
+  "all_expected_behaviour": true
+}

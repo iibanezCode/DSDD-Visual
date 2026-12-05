@@ -1,0 +1,767 @@
+{
+  "scenario": "a11y",
+  "orca": {
+    "executable": "/Applications/Orca.app/Contents/Resources/bin/orca",
+    "runtime": "ready",
+    "version": "1.4.290"
+  },
+  "runs": [
+    {
+      "checks": [
+        {
+          "name": "lang",
+          "expected": "es",
+          "actual": "es",
+          "pass": true
+        },
+        {
+          "name": "h1_count",
+          "expected": 1,
+          "actual": 1,
+          "pass": true
+        },
+        {
+          "name": "h1_text",
+          "expected": "DSDD Visual",
+          "actual": "DSDD Visual",
+          "pass": true
+        },
+        {
+          "name": "header_banner",
+          "expected": 1,
+          "actual": 1,
+          "pass": true
+        },
+        {
+          "name": "main",
+          "expected": 1,
+          "actual": 1,
+          "pass": true
+        },
+        {
+          "name": "board_role",
+          "expected": "region",
+          "actual": "region",
+          "pass": true
+        },
+        {
+          "name": "board_tabindex",
+          "expected": "0",
+          "actual": "0",
+          "pass": true
+        },
+        {
+          "name": "board_label",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "labelled_sections",
+          "expected": 2,
+          "actual": 2,
+          "pass": true
+        },
+        {
+          "name": "zones_label",
+          "expected": "Resumen y atención",
+          "actual": "Resumen y atención",
+          "pass": true
+        },
+        {
+          "name": "banners_label",
+          "expected": "Avisos de estado",
+          "actual": "Avisos de estado",
+          "pass": true
+        },
+        {
+          "name": "aria_live",
+          "expected": "polite",
+          "actual": "polite",
+          "pass": true
+        },
+        {
+          "name": "aria_atomic",
+          "expected": "true",
+          "actual": "true",
+          "pass": true
+        },
+        {
+          "name": "live_text_present",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "connection_hidden",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "connection_class",
+          "expected": "banner banner--error",
+          "actual": "banner banner--error",
+          "pass": true
+        },
+        {
+          "name": "positive_tabindex",
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        },
+        {
+          "name": "tab_first",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "tab_second",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "buttons_named",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "links_named",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "regions_named",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "skip_link_target",
+          "expected": "#board",
+          "actual": "#board",
+          "pass": true
+        },
+        {
+          "name": "focus_outline_rule",
+          "expected": true,
+          "actual": true,
+          "pass": true
+        },
+        {
+          "name": "focus_outline_min_px",
+          "expected": 2,
+          "actual": 3.0,
+          "pass": true
+        },
+        {
+          "name": "focus_outline_style",
+          "expected": "solid",
+          "actual": "solid",
+          "pass": true
+        },
+        {
+          "name": "focus_contrast",
+          "expected": 3.0,
+          "actual": 9.41,
+          "pass": true
+        },
+        {
+          "name": "pill_contrast",
+          "expected": 4.5,
+          "actual": 10.69,
+          "pass": true
+        },
+        {
+          "name": "body_contrast",
+          "expected": 4.5,
+          "actual": 16.15,
+          "pass": true
+        },
+        {
+          "name": "console_errors",
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        }
+      ],
+      "measurements": {
+        "bannersLabel": "Avisos de estado",
+        "boardLabel": "Tablero de tasks",
+        "boardRole": "region",
+        "boardTabindex": "0",
+        "bodyBg": {
+          "a": 1,
+          "b": 35,
+          "g": 25,
+          "r": 16
+        },
+        "bodyColor": "rgb(240, 245, 250)",
+        "bodyContrast": 16.15251005270002,
+        "connectionClass": "banner banner--error",
+        "connectionHidden": true,
+        "dark": true,
+        "focusColorRoot": "#a9d2ff",
+        "focusContrast": 9.408147334074334,
+        "focusRule": {
+          "color": "3px solid var(--focus)",
+          "outline": "3px solid var(--focus)",
+          "selector": ":focus-visible",
+          "style": "3px solid var(--focus)",
+          "width": "3px solid var(--focus)"
+        },
+        "focusables": [
+          {
+            "cls": "skip-link",
+            "id": "",
+            "tab": 0,
+            "tag": "A",
+            "visible": true
+          },
+          {
+            "cls": "",
+            "id": "refresh",
+            "tab": 0,
+            "tag": "BUTTON",
+            "visible": true
+          },
+          {
+            "cls": "",
+            "id": "board",
+            "tab": 0,
+            "tag": "DIV",
+            "visible": true
+          },
+          {
+            "cls": "",
+            "id": "copy-report",
+            "tab": 0,
+            "tag": "BUTTON",
+            "visible": true
+          }
+        ],
+        "h1Count": 1,
+        "h1Text": "DSDD Visual",
+        "hasFocus": false,
+        "headerBanner": 1,
+        "labelledSections": 2,
+        "lang": "es",
+        "liveAtomic": "true",
+        "liveRole": "polite",
+        "liveText": "Correcto",
+        "main": 1,
+        "pillBg": {
+          "a": 1,
+          "b": 55,
+          "g": 41,
+          "r": 27
+        },
+        "pillColor": "rgb(165, 234, 197)",
+        "pillContrast": 10.69473511565521,
+        "secondaryContrast": 11.267000843203387,
+        "skipHref": "#board",
+        "zonesLabel": "Resumen y atención"
+      },
+      "signature": {
+        "lang": "es",
+        "h1": 1,
+        "headerBanner": 1,
+        "main": 1,
+        "board": [
+          "region",
+          "0",
+          true
+        ],
+        "sections": 2,
+        "nav": [
+          [
+            "A",
+            "skip-link",
+            0
+          ],
+          [
+            "BUTTON",
+            "refresh",
+            0
+          ],
+          [
+            "DIV",
+            "board",
+            0
+          ],
+          [
+            "BUTTON",
+            "copy-report",
+            0
+          ]
+        ],
+        "tab": [
+          [
+            "A",
+            "skip-link"
+          ],
+          [
+            "BUTTON",
+            "refresh"
+          ]
+        ],
+        "aria": [
+          "polite",
+          "true",
+          true,
+          "banner banner--error"
+        ],
+        "names": [
+          "Actividad del producto",
+          "Actualizar ahora",
+          "Copiar informe",
+          "Resumen y atención",
+          "Saltar al tablero",
+          "Tablero de tareas",
+          "Tablero de tasks"
+        ],
+        "focus": [
+          3.0,
+          "solid",
+          9.4
+        ],
+        "ratios": [
+          10.7,
+          16.2
+        ],
+        "dark": true
+      },
+      "commands": [
+        {
+          "label": "tab-create",
+          "argv": [
+            "tab",
+            "create",
+            "--url",
+            "http://127.0.0.1:65443/",
+            "--worktree",
+            "path:/Users/igoribanez/Documents/Personal/DSDD-Visual"
+          ],
+          "result": {
+            "id": "2f9a956a-b158-4141-80d1-99619b95f378",
+            "ok": true,
+            "result": {
+              "browserPageId": "dffe2dae-2770-4e18-b38e-32c371d429f5"
+            },
+            "_meta": {
+              "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+            }
+          }
+        },
+        {
+          "label": "viewport-900",
+          "argv": [
+            "viewport",
+            "--page",
+            "dffe2dae-2770-4e18-b38e-32c371d429f5",
+            "--width",
+            "900",
+            "--height",
+            "800"
+          ]
+        },
+        {
+          "label": "keypress-Tab",
+          "argv": [
+            "keypress",
+            "--page",
+            "dffe2dae-2770-4e18-b38e-32c371d429f5",
+            "--key",
+            "Tab"
+          ],
+          "result": {
+            "id": "23127031-2748-4368-a30c-b84ff39cc807",
+            "ok": true,
+            "result": {
+              "pressed": "Tab",
+              "effects": {
+                "settled": true,
+                "page": "unchanged"
+              }
+            },
+            "_meta": {
+              "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+            }
+          }
+        },
+        {
+          "label": "active-element",
+          "argv": [
+            "eval",
+            "--page",
+            "dffe2dae-2770-4e18-b38e-32c371d429f5",
+            "--expect-url",
+            "http://127.0.0.1:65443/",
+            "--expression",
+            "(()=>{const e=document.activeElement;return {tag:e.tagName,id:e.id,cls:e.className}})()"
+          ],
+          "result": {
+            "id": "31bf48eb-0237-47c7-8c00-5171bc43a22f",
+            "ok": true,
+            "result": {
+              "result": "{\"cls\":\"skip-link\",\"id\":\"\",\"tag\":\"A\"}",
+              "origin": "http://127.0.0.1:65443/",
+              "browserPageId": "dffe2dae-2770-4e18-b38e-32c371d429f5",
+              "checkedUrl": "http://127.0.0.1:65443/"
+            },
+            "_meta": {
+              "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+            }
+          }
+        },
+        {
+          "label": "keypress-Tab",
+          "argv": [
+            "keypress",
+            "--page",
+            "dffe2dae-2770-4e18-b38e-32c371d429f5",
+            "--key",
+            "Tab"
+          ],
+          "result": {
+            "id": "d898d205-8330-4eb3-94b5-7fe1ca7be10b",
+            "ok": true,
+            "result": {
+              "pressed": "Tab",
+              "effects": {
+                "settled": true,
+                "page": "unchanged"
+              }
+            },
+            "_meta": {
+              "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+            }
+          }
+        },
+        {
+          "label": "active-element",
+          "argv": [
+            "eval",
+            "--page",
+            "dffe2dae-2770-4e18-b38e-32c371d429f5",
+            "--expect-url",
+            "http://127.0.0.1:65443/",
+            "--expression",
+            "(()=>{const e=document.activeElement;return {tag:e.tagName,id:e.id,cls:e.className}})()"
+          ],
+          "result": {
+            "id": "1e1bb851-d800-4ce6-851d-5a048064314a",
+            "ok": true,
+            "result": {
+              "result": "{\"cls\":\"\",\"id\":\"refresh\",\"tag\":\"BUTTON\"}",
+              "origin": "http://127.0.0.1:65443/",
+              "browserPageId": "dffe2dae-2770-4e18-b38e-32c371d429f5",
+              "checkedUrl": "http://127.0.0.1:65443/"
+            },
+            "_meta": {
+              "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+            }
+          }
+        },
+        {
+          "label": "a11y",
+          "argv": [
+            "eval",
+            "--page",
+            "dffe2dae-2770-4e18-b38e-32c371d429f5",
+            "--expect-url",
+            "http://127.0.0.1:65443/",
+            "--expression",
+            "(()=>{document.querySelector('#diagnostics').open=true;const parse=c=>{if(!c)return null;let m=c.match(/^#([0-9a-f]{3}|[0-9a-f]{6})$/i);if(m){let h=m[1];if(h.length===3)h=h.split('').map(x=>x+x).join('');return {r:parseInt(h.slice(0,2),16),g:parseInt(h.slice(2,4),16),b:parseInt(h.slice(4,6),16),a:1}}m=c.match(/rgba?\\(([\\d.]+),\\s*([\\d.]+),\\s*([\\d.]+)(?:,\\s*([\\d.]+))?\\)/);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]===undefined?1:+m[4]}:null};\nconst lum=c=>{const f=v=>{v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4)};return .2126*f(c.r)+.7152*f(c.g)+.0722*f(c.b)};\nconst effBg=el=>{for(let n=el;n;n=n.parentElement){const c=parse(getComputedStyle(n).backgroundColor);if(c&&c.a>0)return c}return {r:255,g:255,b:255,a:1}};\nconst ratio=(fg,bg)=>{const a=lum(fg),b=lum(bg);return (Math.max(a,b)+.05)/(Math.min(a,b)+.05)};\nconst cs=el=>getComputedStyle(el),root=cs(document.documentElement);\nconst pill=document.querySelector('#status-pill'),board=document.querySelector('#board');\nconst focusables=[...document.querySelectorAll('a[href],button,[tabindex]')].filter(e=>e.tabIndex>=0).map(e=>({tag:e.tagName,id:e.id,cls:e.className,tab:e.tabIndex,visible:!!(e.offsetParent||e.getClientRects().length)}));\nlet focusRule=null;for(const ss of document.styleSheets){try{for(const r of ss.cssRules){if(r.selectorText&&r.selectorText.split(',').some(x=>x.trim()===':focus-visible')){const outline=r.style.getPropertyValue('outline');const width=r.style.getPropertyValue('outline-width')||outline;const style=r.style.getPropertyValue('outline-style')||outline;const color=r.style.getPropertyValue('outline-color')||outline;focusRule={selector:r.selectorText,outline:outline,width:width,style:style,color:color};}}}catch(e){}}\nconst focusColor=parse(root.getPropertyValue('--focus'));\nreturn {\n lang:document.documentElement.lang,\n h1Count:document.querySelectorAll('h1').length,\n h1Text:(document.querySelector('h1')||{}).textContent||'',\n headerBanner:document.querySelectorAll('header[role=banner]').length,\n main:document.querySelectorAll('main').length,\n boardRole:board.getAttribute('role'),boardTabindex:board.getAttribute('tabindex'),boardLabel:board.getAttribute('aria-label'),\n labelledSections:document.querySelectorAll('section[aria-labelledby]').length,\n zonesLabel:(document.querySelector('#zones')||{}).getAttribute?document.querySelector('#zones').getAttribute('aria-label'):null,\n bannersLabel:(document.querySelector('#banners')||{}).getAttribute?document.querySelector('#banners').getAttribute('aria-label'):null,\n liveRole:document.querySelector('#live-status').getAttribute('aria-live'),\n liveAtomic:document.querySelector('#live-status').getAttribute('aria-atomic'),\n liveText:document.querySelector('#live-status').textContent,\n connectionHidden:document.querySelector('#connection').hidden,\n connectionClass:document.querySelector('#connection').className,\n hasFocus:document.hasFocus(),\n focusables:focusables,\n focusRule:focusRule,\n focusColorRoot:root.getPropertyValue('--focus'),\n focusContrast:focusColor?ratio(focusColor,effBg(document.querySelector('.topbar'))):null,\n pillColor:cs(pill).color,pillBg:effBg(pill),pillContrast:ratio(parse(cs(pill).color),effBg(pill)),\n bodyColor:cs(document.body).color,bodyBg:parse(cs(document.body).backgroundColor),bodyContrast:ratio(parse(cs(document.body).color),parse(cs(document.body).backgroundColor)),\n secondaryContrast:ratio(parse(cs(document.querySelector('#status-line')).color),effBg(document.querySelector('#status-line'))),\n skipHref:document.querySelector('.skip-link').getAttribute('href'),\n dark:matchMedia('(prefers-color-scheme: dark)').matches\n};\n})()"
+          ],
+          "result": {
+            "id": "1ac3c3d6-82c6-4884-bf0b-9e67f75a6d1a",
+            "ok": true,
+            "result": {
+              "result": "{\"bannersLabel\":\"Avisos de estado\",\"boardLabel\":\"Tablero de tasks\",\"boardRole\":\"region\",\"boardTabindex\":\"0\",\"bodyBg\":{\"a\":1,\"b\":35,\"g\":25,\"r\":16},\"bodyColor\":\"rgb(240, 245, 250)\",\"bodyContrast\":16.15251005270002,\"connectionClass\":\"banner banner--error\",\"connectionHidden\":true,\"dark\":true,\"focusColorRoot\":\"#a9d2ff\",\"focusContrast\":9.408147334074334,\"focusRule\":{\"color\":\"3px solid var(--focus)\",\"outline\":\"3px solid var(--focus)\",\"selector\":\":focus-visible\",\"style\":\"3px solid var(--focus)\",\"width\":\"3px solid var(--focus)\"},\"focusables\":[{\"cls\":\"skip-link\",\"id\":\"\",\"tab\":0,\"tag\":\"A\",\"visible\":true},{\"cls\":\"\",\"id\":\"refresh\",\"tab\":0,\"tag\":\"BUTTON\",\"visible\":true},{\"cls\":\"\",\"id\":\"board\",\"tab\":0,\"tag\":\"DIV\",\"visible\":true},{\"cls\":\"\",\"id\":\"copy-report\",\"tab\":0,\"tag\":\"BUTTON\",\"visible\":true}],\"h1Count\":1,\"h1Text\":\"DSDD Visual\",\"hasFocus\":false,\"headerBanner\":1,\"labelledSections\":2,\"lang\":\"es\",\"liveAtomic\":\"true\",\"liveRole\":\"polite\",\"liveText\":\"Correcto\",\"main\":1,\"pillBg\":{\"a\":1,\"b\":55,\"g\":41,\"r\":27},\"pillColor\":\"rgb(165, 234, 197)\",\"pillContrast\":10.69473511565521,\"secondaryContrast\":11.267000843203387,\"skipHref\":\"#board\",\"zonesLabel\":\"Resumen y atención\"}",
+              "origin": "http://127.0.0.1:65443/",
+              "browserPageId": "dffe2dae-2770-4e18-b38e-32c371d429f5",
+              "checkedUrl": "http://127.0.0.1:65443/"
+            },
+            "_meta": {
+              "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+            }
+          }
+        },
+        {
+          "label": "snapshot",
+          "argv": [
+            "snapshot",
+            "--page",
+            "dffe2dae-2770-4e18-b38e-32c371d429f5",
+            "--interactive",
+            "--json"
+          ],
+          "result": {
+            "id": "7d45c8be-c630-4b00-9465-86d7141d3f6a",
+            "ok": true,
+            "result": {
+              "origin": "http://127.0.0.1:65443/",
+              "refs": {
+                "e1": {
+                  "name": "Saltar al tablero",
+                  "role": "link"
+                },
+                "e10": {
+                  "name": "server alpha · alpha proposal",
+                  "role": "rowheader"
+                },
+                "e11": {
+                  "name": "",
+                  "role": "cell"
+                },
+                "e12": {
+                  "name": "",
+                  "role": "cell"
+                },
+                "e13": {
+                  "name": "T01 ALPHA task 1 planned · implicit · 0/1 fases ● Operación bloqueada · hace 338 d 19 h ↳ Espera a T03 · implementing",
+                  "role": "cell"
+                },
+                "e14": {
+                  "name": "T03 ALPHA task 3 implementing · implicit · 1/2 fases ◆ Hallazgo de fase finish: server-T03-F6fdb90075c5a489fbde77986c8578535 Fixture finding",
+                  "role": "cell"
+                },
+                "e15": {
+                  "name": "",
+                  "role": "cell"
+                },
+                "e16": {
+                  "name": "",
+                  "role": "cell"
+                },
+                "e17": {
+                  "name": "",
+                  "role": "cell"
+                },
+                "e18": {
+                  "name": "server beta · beta proposal",
+                  "role": "rowheader"
+                },
+                "e19": {
+                  "name": "T03 BETA task 3 pending · implicit",
+                  "role": "cell"
+                },
+                "e2": {
+                  "name": "DSDD Visual",
+                  "role": "heading"
+                },
+                "e20": {
+                  "name": "",
+                  "role": "cell"
+                },
+                "e21": {
+                  "name": "T01 BETA task 1 planned · implicit · 0/1 fases",
+                  "role": "cell"
+                },
+                "e22": {
+                  "name": "",
+                  "role": "cell"
+                },
+                "e23": {
+                  "name": "",
+                  "role": "cell"
+                },
+                "e24": {
+                  "name": "",
+                  "role": "cell"
+                },
+                "e25": {
+                  "name": "",
+                  "role": "cell"
+                },
+                "e26": {
+                  "name": "client alpha · alpha proposal",
+                  "role": "rowheader"
+                },
+                "e27": {
+                  "name": "T02 ALPHA task 2 pending · implicit T04 ALPHA task 4 pending · implicit",
+                  "role": "cell"
+                },
+                "e28": {
+                  "name": "",
+                  "role": "cell"
+                },
+                "e29": {
+                  "name": "",
+                  "role": "cell"
+                },
+                "e3": {
+                  "name": "Actualizar ahora",
+                  "role": "button"
+                },
+                "e30": {
+                  "name": "",
+                  "role": "cell"
+                },
+                "e31": {
+                  "name": "",
+                  "role": "cell"
+                },
+                "e32": {
+                  "name": "",
+                  "role": "cell"
+                },
+                "e33": {
+                  "name": "",
+                  "role": "cell"
+                },
+                "e34": {
+                  "name": "client beta · beta proposal",
+                  "role": "rowheader"
+                },
+                "e35": {
+                  "name": "T02 BETA task 2 pending · implicit T04 BETA task 4 pending · implicit",
+                  "role": "cell"
+                },
+                "e36": {
+                  "name": "",
+                  "role": "cell"
+                },
+                "e37": {
+                  "name": "",
+                  "role": "cell"
+                },
+                "e38": {
+                  "name": "",
+                  "role": "cell"
+                },
+                "e39": {
+                  "name": "",
+                  "role": "cell"
+                },
+                "e4": {
+                  "name": "Actividad del producto",
+                  "role": "region"
+                },
+                "e40": {
+                  "name": "",
+                  "role": "cell"
+                },
+                "e41": {
+                  "name": "",
+                  "role": "cell"
+                },
+                "e42": {
+                  "name": "Repositorio / proposal",
+                  "role": "columnheader"
+                },
+                "e43": {
+                  "name": "Pendiente · 5",
+                  "role": "columnheader"
+                },
+                "e44": {
+                  "name": "Planificando · 0",
+                  "role": "columnheader"
+                },
+                "e45": {
+                  "name": "Planificada · 2",
+                  "role": "columnheader"
+                },
+                "e46": {
+                  "name": "Implementando · 1",
+                  "role": "columnheader"
+                },
+                "e47": {
+                  "name": "Implementada · 0",
+                  "role": "columnheader"
+                },
+                "e48": {
+                  "name": "Integrada · 0",
+                  "role": "columnheader"
+                },
+                "e49": {
+                  "name": "Cancelada · 0",
+                  "role": "columnheader"
+                },
+                "e5": {
+                  "name": "Resumen y atención",
+                  "role": "region"
+                },
+                "e50": {
+                  "name": "Copiar informe",
+                  "role": "button"
+                },
+                "e6": {
+                  "name": "Tablero de tareas",
+                  "role": "region"
+                },
+                "e7": {
+                  "name": "Actividad del producto",
+                  "role": "heading"
+                },
+                "e8": {
+                  "name": "Tablero de tareas",
+                  "role": "heading"
+                },
+                "e9": {
+                  "name": "Tablero de tasks",
+                  "role": "region"
+                }
+              },
+              "removedRefs": [],
+              "snapshot": "- link \"Saltar al tablero\" [ref=e1]\n- heading \"DSDD Visual\" [level=1, ref=e2]\n- button \"Actualizar ahora\" [ref=e3]\n- region \"Actividad del producto\" [ref=e4]\n  - heading \"Actividad del producto\" [level=2, ref=e7]\n- region \"Resumen y atención\" [ref=e5]\n- region \"Tablero de tareas\" [ref=e6]\n  - heading \"Tablero de tareas\" [level=2, ref=e8]\n  - region \"Tablero de tasks\" [ref=e9] focusable [tabindex]\n    - columnheader \"Repositorio / proposal\" [ref=e42]\n    - columnheader \"Pendiente · 5\" [ref=e43]\n    - columnheader \"Planificando · 0\" [ref=e44]\n    - columnheader \"Planificada · 2\" [ref=e45]\n    - columnheader \"Implementando · 1\" [ref=e46]\n    - columnheader \"Implementada · 0\" [ref=e47]\n    - columnheader \"Integrada · 0\" [ref=e48]\n    - columnheader \"Cancelada · 0\" [ref=e49]\n    - rowheader \"server alpha · alpha proposal\" [ref=e10]\n    - cell [ref=e11]\n    - cell [ref=e12]\n    - cell \"T01 ALPHA task 1 planned · implicit · 0/1 fases ● Operación bloqueada · hace 338 d 19 h ↳ Espera a T03 · implementing\" [ref=e13]\n    - cell \"T03 ALPHA task 3 implementing · implicit · 1/2 fases ◆ Hallazgo de fase finish: server-T03-F6fdb90075c5a489fbde77986c8578535 Fixture finding\" [ref=e14]\n    - cell [ref=e15]\n    - cell [ref=e16]\n    - cell [ref=e17]\n    - rowheader \"server beta · beta proposal\" [ref=e18]\n    - cell \"T03 BETA task 3 pending · implicit\" [ref=e19]\n    - cell [ref=e20]\n    - cell \"T01 BETA task 1 planned · implicit · 0/1 fases\" [ref=e21]\n    - cell [ref=e22]\n    - cell [ref=e23]\n    - cell [ref=e24]\n    - cell [ref=e25]\n    - rowheader \"client alpha · alpha proposal\" [ref=e26]\n    - cell \"T02 ALPHA task 2 pending · implicit T04 ALPHA task 4 pending · implicit\" [ref=e27]\n    - cell [ref=e28]\n    - cell [ref=e29]\n    - cell [ref=e30]\n    - cell [ref=e31]\n    - cell [ref=e32]\n    - cell [ref=e33]\n    - rowheader \"client beta · beta proposal\" [ref=e34]\n    - cell \"T02 BETA task 2 pending · implicit T04 BETA task 4 pending · implicit\" [ref=e35]\n    - cell [ref=e36]\n    - cell [ref=e37]\n    - cell [ref=e38]\n    - cell [ref=e39]\n    - cell [ref=e40]\n    - cell [ref=e41]\n- button \"Copiar informe\" [ref=e50]",
+              "browserPageId": "dffe2dae-2770-4e18-b38e-32c371d429f5",
+              "url": "http://127.0.0.1:65443/",
+              "title": "Correcto · fixture — DSDD Visual"
+            },
+            "_meta": {
+              "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+            }
+          }
+        },
+        {
+          "label": "console",
+          "argv": [
+            "console",
+            "--page",
+            "dffe2dae-2770-4e18-b38e-32c371d429f5",
+            "--limit",
+            "100"
+          ],
+          "result": {
+            "id": "baccae36-d174-4ef0-83ec-4149933b0cb7",
+            "ok": true,
+            "result": {
+              "entries": [],
+              "truncated": false
+            },
+            "_meta": {
+              "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+            }
+          }
+        },
+        {
+          "label": "screenshot-900",
+          "argv": [
+            "screenshot",
+            "--page",
+            "dffe2dae-2770-4e18-b38e-32c371d429f5"
+          ],
+          "result": {
+            "id": "857c68f2-1d0d-456b-add9-cbe829b78e28",
+            "ok": true,
+            "result": {
+              "format": "png",
+              "path": "/var/folders/5r/jn4zj4ts61s7jhc5pz_jb1880000gn/T/orca-browser-screenshots/857c68f2-1d0d-456b-add9-cbe829b78e28-screenshot.png",
+              "expiresAt": "2026-12-06T19:48:10.091Z"
+            },
+            "_meta": {
+              "runtimeId": "f1b06d3f-25c1-4a01-8e52-cf4e9ee19012"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "error": null
+}

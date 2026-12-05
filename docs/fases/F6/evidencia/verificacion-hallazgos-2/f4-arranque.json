@@ -1,0 +1,84 @@
+{
+  "A_root_inexistente": {
+    "exit": 6,
+    "report": true,
+    "stdout_tail": "",
+    "stderr_tail": "# Diagnóstico de DSDD Visual\nSe intentó leer una instantánea en modo de solo lectura.\n- Carpeta: /private/tmp/dsdd-visual-verif/v2\n- Raíz solicitada: /private/tmp/dsdd-visual-verif/v2/no-existe\n- Harness: /Users/igoribanez/Documents/Personal/DSDD\n- Estado: /private/tmp/dsdd-visual-verif/v2/state-root-inexistente\n- Visor: 0.1.0\n- Python: 3.15.2\n- Commit del harness: e8cb909ffaf7e65c1f9b10dc914e74c879b06f43\n- uv: uv 0.13.8 (Homebrew 2026-11-12 aarch64-apple-darwin)\n- DSDD_ROOT: /Users/igoribanez/Documents/Personal/DSDD\n- Candidatos locales: ninguno\n- Código: runner-unavailable; salida: None\n## Comando\n```\nuv run --script /Users/igoribanez/Documents/Personal/DSDD/scripts/workflow.py --root /private/tmp/dsdd-visual-verif/v2/no-existe --state-dir /private/tmp/dsdd-visual-verif/v2/state-root-inexistente --json snapshot --budget 24\n```\n## Salida\n```\n\n```\n## Error\n```\n[Errno 2] No such file or directory: '/private/tmp/dsdd-visual-verif/v2/no-existe'\n```\nComprueba la ruta del harness, el producto y la configuración antes de volver a intentarlo.\n",
+    "pass": true
+  },
+  "B_root_sin_manifest": {
+    "exit": 2,
+    "report": true,
+    "stdout_tail": "",
+    "stderr_tail": "# Diagnóstico de DSDD Visual\nSe intentó leer una instantánea en modo de solo lectura.\n- Carpeta: /private/tmp/dsdd-visual-verif/v2\n- Raíz solicitada: /private/tmp/dsdd-visual-verif/v2/root-vacia\n- Harness: /Users/igoribanez/Documents/Personal/DSDD\n- Estado: /private/tmp/dsdd-visual-verif/v2/state-root-sin-manifest\n- Visor: 0.1.0\n- Python: 3.15.2\n- Commit del harness: e8cb909ffaf7e65c1f9b10dc914e74c879b06f43\n- uv: uv 0.13.8 (Homebrew 2026-11-12 aarch64-apple-darwin)\n- DSDD_ROOT: /Users/igoribanez/Documents/Personal/DSDD\n- Candidatos locales: ninguno\n- Código: harness-failed; salida: 2\n## Comando\n```\nuv run --script /Users/igoribanez/Documents/Personal/DSDD/scripts/workflow.py --root /private/tmp/dsdd-visual-verif/v2/root-vacia --state-dir /private/tmp/dsdd-visual-verif/v2/state-root-sin-manifest --json snapshot --budget 24\n```\n## Salida\n```\n{\n  \"error\": \"Missing /private/tmp/dsdd-visual-verif/v2/root-vacia/product.yaml\",\n  \"exit_code\": 2\n}\n\n```\n## Error\n```\n\n```\nComprueba la ruta del harness, el producto y la configuración antes de volver a intentarlo.\n",
+    "pass": true
+  },
+  "C_root_manifest_invalido": {
+    "url": "http://127.0.0.1:65030/",
+    "alive_during_observation": true,
+    "cycles": [
+      {
+        "overall": "failed",
+        "backoff_s": 2,
+        "ok": false,
+        "error_code": "harness-failed",
+        "exit_code": 2,
+        "report": "harness-failed",
+        "report_has_markdown": true
+      },
+      {
+        "overall": "failed",
+        "backoff_s": 4,
+        "ok": false,
+        "error_code": "harness-failed",
+        "exit_code": 2,
+        "report": "harness-failed",
+        "report_has_markdown": true
+      },
+      {
+        "overall": "failed",
+        "backoff_s": 8,
+        "ok": false,
+        "error_code": "harness-failed",
+        "exit_code": 2,
+        "report": "harness-failed",
+        "report_has_markdown": true
+      },
+      {
+        "overall": "failed",
+        "backoff_s": 16,
+        "ok": false,
+        "error_code": "harness-failed",
+        "exit_code": 2,
+        "report": "harness-failed",
+        "report_has_markdown": true
+      }
+    ],
+    "backoffs": [
+      2,
+      4,
+      8,
+      16
+    ],
+    "increasing_backoff": true,
+    "stderr_mentions_retry": true,
+    "stderr_tail": "# Diagnóstico de DSDD Visual\nSe intentó leer una instantánea en modo de solo lectura.\n- Carpeta: /private/tmp/dsdd-visual-verif/v2/fixtures/broken/docs\n- Raíz solicitada: None\n- Harness: /Users/igoribanez/Documents/Personal/DSDD\n- Estado: /private/tmp/dsdd-visual-verif/v2/fixtures/broken/state\n- Visor: 0.1.0\n- Python: 3.15.2\n- Commit del harness: e8cb909ffaf7e65c1f9b10dc914e74c879b06f43\n- uv: uv 0.13.8 (Homebrew 2026-11-12 aarch64-apple-darwin)\n- DSDD_ROOT: /Users/igoribanez/Documents/Personal/DSDD\n- Candidatos locales: /private/tmp/dsdd-visual-verif/v2/fixtures/broken/docs/product.yaml\n- Código: harness-failed; salida: 2\n## Comando\n```\nuv run --script /Users/igoribanez/Documents/Personal/DSDD/scripts/workflow.py --state-dir /private/tmp/dsdd-visual-verif/v2/fixtures/broken/state --json snapshot --budget 24\n```\n## Salida\n```\n{\n  \"error\": \"/private/tmp/dsdd-visual-verif/v2/fixtures/broken/docs/product.yaml: expected standalone DSDD schema 1\",\n  \"exit_code\": 2\n}\n\n```\n## Error\n```\n\n```\nComprueba la ruta del harness, el producto y la configuración antes de volver a intentarlo.\nEl primer ciclo falló pero el producto está identificado: el servicio sigue y reintenta con espera.\n",
+    "pass": true
+  },
+  "D_sin_root_vacia": {
+    "exit": 3,
+    "report": true,
+    "stdout_tail": "",
+    "stderr_tail": "# Diagnóstico de DSDD Visual\nSe intentó leer una instantánea en modo de solo lectura.\n- Carpeta: /private/tmp/dsdd-visual-verif/v2/vacia\n- Raíz solicitada: None\n- Harness: /Users/igoribanez/Documents/Personal/DSDD\n- Estado: /private/tmp/dsdd-visual-verif/v2/state-vacia\n- Visor: 0.1.0\n- Python: 3.15.2\n- Commit del harness: e8cb909ffaf7e65c1f9b10dc914e74c879b06f43\n- uv: uv 0.13.8 (Homebrew 2026-11-12 aarch64-apple-darwin)\n- DSDD_ROOT: /Users/igoribanez/Documents/Personal/DSDD\n- Candidatos locales: ninguno\n- Código: harness-failed; salida: 3\n## Comando\n```\nuv run --script /Users/igoribanez/Documents/Personal/DSDD/scripts/workflow.py --state-dir /private/tmp/dsdd-visual-verif/v2/state-vacia --json snapshot --budget 24\n```\n## Salida\n```\n{\n  \"error\": \"Cannot discover a DSDD product. Use --root or run setup.\",\n  \"exit_code\": 3\n}\n\n```\n## Error\n```\n\n```\nComprueba la ruta del harness, el producto y la configuración antes de volver a intentarlo.\n",
+    "pass": true
+  },
+  "E_varios_candidatos": {
+    "exit": 3,
+    "report": true,
+    "stdout_tail": "",
+    "stderr_tail": "# Diagnóstico de DSDD Visual\nSe intentó leer una instantánea en modo de solo lectura.\n- Carpeta: /private/tmp/dsdd-visual-verif/v2/fixtures\n- Raíz solicitada: None\n- Harness: /Users/igoribanez/Documents/Personal/DSDD\n- Estado: /private/tmp/dsdd-visual-verif/v2/state-multi\n- Visor: 0.1.0\n- Python: 3.15.2\n- Commit del harness: e8cb909ffaf7e65c1f9b10dc914e74c879b06f43\n- uv: uv 0.13.8 (Homebrew 2026-11-12 aarch64-apple-darwin)\n- DSDD_ROOT: /Users/igoribanez/Documents/Personal/DSDD\n- Candidatos locales: /private/tmp/dsdd-visual-verif/v2/fixtures/broken/product.yaml, /private/tmp/dsdd-visual-verif/v2/fixtures/seq/product.yaml, /private/tmp/dsdd-visual-verif/v2/fixtures/c1/product.yaml, /private/tmp/dsdd-visual-verif/v2/fixtures/multi-b/product.yaml, /private/tmp/dsdd-visual-verif/v2/fixtures/good/product.yaml, /private/tmp/dsdd-visual-verif/v2/fixtures/multi-a/product.yaml\n- Código: harness-failed; salida: 3\n## Comando\n```\nuv run --script /Users/igoribanez/Documents/Personal/DSDD/scripts/workflow.py --state-dir /private/tmp/dsdd-visual-verif/v2/state-multi --json snapshot --budget 24\n```\n## Salida\n```\n{\n  \"error\": \"Multiple products match. Select --root: /private/tmp/dsdd-visual-verif/v2/fixtures/multi-a/docs, /private/tmp/dsdd-visual-verif/v2/fixtures/multi-b/docs\",\n  \"exit_code\": 3\n}\n\n```\n## Error\n```\n\n```\nComprueba la ruta del harness, el producto y la configuración antes de volver a intentarlo.\n",
+    "pass": true,
+    "multiple_message": true
+  },
+  "pass": true
+}

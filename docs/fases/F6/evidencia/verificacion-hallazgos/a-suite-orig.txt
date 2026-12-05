@@ -1,0 +1,281 @@
+..FE.....FFF..............F.....F............
+======================================================================
+ERROR: test_only_discovery_failures_end_the_process (test_cli.ScopeFailureTests.test_only_discovery_failures_end_the_process)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/tmp/dsdd-visual-verif/orig/tests/test_cli.py", line 14, in test_only_discovery_failures_end_the_process
+    self.assertTrue(cli.scope_failure(Result(None,'harness-failed',3,False,[],DISCOVERY)))
+                    ^^^^^^^^^^^^^^^^^
+AttributeError: module 'dsdd_visual.cli' has no attribute 'scope_failure'
+
+======================================================================
+FAIL: test_identified_product_failure_keeps_service_and_retries (test_cli.FirstCycleTests.test_identified_product_failure_keeps_service_and_retries)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/tmp/dsdd-visual-verif/orig/tests/test_cli.py", line 41, in test_identified_product_failure_keeps_service_and_retries
+    self.assertEqual(code,0);self.assertEqual(served,['start','serve']);self.assertIn('sigue y reintenta',errors)
+    ~~~~~~~~~~~~~~~~^^^^^^^^
+AssertionError: 2 != 0
+
+======================================================================
+FAIL: test_list_elements_are_validated (test_contract_merge.ContractMergeTests.test_list_elements_are_validated) (field='blockers')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/tmp/dsdd-visual-verif/orig/tests/test_contract_merge.py", line 53, in test_list_elements_are_validated
+    with self.assertRaises(ContractError) as caught:validate(data)
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+AssertionError: ContractError not raised
+
+======================================================================
+FAIL: test_list_elements_are_validated (test_contract_merge.ContractMergeTests.test_list_elements_are_validated) (field='operations')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/tmp/dsdd-visual-verif/orig/tests/test_contract_merge.py", line 53, in test_list_elements_are_validated
+    with self.assertRaises(ContractError) as caught:validate(data)
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+AssertionError: ContractError not raised
+
+======================================================================
+FAIL: test_list_elements_are_validated (test_contract_merge.ContractMergeTests.test_list_elements_are_validated) (field='phase_findings')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/tmp/dsdd-visual-verif/orig/tests/test_contract_merge.py", line 53, in test_list_elements_are_validated
+    with self.assertRaises(ContractError) as caught:validate(data)
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+AssertionError: ContractError not raised
+
+======================================================================
+FAIL: test_unreadable_proposal_is_partial_and_not_reported_as_kept_data (test_cycle.CycleTests.test_unreadable_proposal_is_partial_and_not_reported_as_kept_data)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/tmp/dsdd-visual-verif/orig/tests/test_cycle.py", line 32, in test_unreadable_proposal_is_partial_and_not_reported_as_kept_data
+    self.assertEqual(published['status']['overall'],'partial');self.assertIn('unreadable-proposals',codes);self.assertNotIn('stale-units',codes)
+                                                               ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'unreadable-proposals' not found in ['stale-units']
+
+======================================================================
+FAIL: test_model_in_node (test_model_js.ModelJsTests.test_model_in_node)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/tmp/dsdd-visual-verif/orig/tests/test_model_js.py", line 9, in test_model_in_node
+    path=Path(tmp)/'cases.json';path.write_text(json.dumps(cases()));p=subprocess.run([node,'--test',str(ROOT/'tests/js/model.test.js')],env=dict(os.environ,DSDD_CASES=str(path)),capture_output=True,text=True,cwd=ROOT);self.assertEqual(p.returncode,0,p.stdout+'\n'+p.stderr)
+                                                                                                                                                                                                                           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1 != 0 : TAP version 13
+# Subtest: T200: siete columnas, planning con draft y estado crudo; lanes por manifiesto y repo ausente al final
+ok 1 - T200: siete columnas, planning con draft y estado crudo; lanes por manifiesto y repo ausente al final
+  ---
+  duration_ms: 16.376708
+  type: 'test'
+  ...
+# Subtest: T201: estado null o fuera de enum va a Otros, columna solo si hay alguno y sin sobrescribir
+ok 2 - T201: estado null o fuera de enum va a Otros, columna solo si hay alguno y sin sobrescribir
+  ---
+  duration_ms: 0.417834
+  type: 'test'
+  ...
+# Subtest: T202: dependencia con estado vivo y sin estado inventado si falta
+ok 3 - T202: dependencia con estado vivo y sin estado inventado si falta
+  ---
+  duration_ms: 0.148541
+  type: 'test'
+  ...
+# Subtest: T203: bloqueo finding con ref y kind desconocido o ausente como Sin clasificar
+ok 4 - T203: bloqueo finding con ref y kind desconocido o ausente como Sin clasificar
+  ---
+  duration_ms: 0.169958
+  type: 'test'
+  ...
+# Subtest: T204: blockers incompletos o null dan Bloqueos desconocidos y listan los parciales
+ok 5 - T204: blockers incompletos o null dan Bloqueos desconocidos y listan los parciales
+  ---
+  duration_ms: 0.181625
+  type: 'test'
+  ...
+# Subtest: T205: pregunta viva y rótulos de role/blocked/interrupted/running; no asociada solo en zona
+ok 6 - T205: pregunta viva y rótulos de role/blocked/interrupted/running; no asociada solo en zona
+  ---
+  duration_ms: 0.285125
+  type: 'test'
+  ...
+# Subtest: T206: operaciones de 5 s y 5 h, misma clase y orden, sin obsolescencia; running con nota D9
+ok 7 - T206: operaciones de 5 s y 5 h, misma clase y orden, sin obsolescencia; running con nota D9
+  ---
+  duration_ms: 0.312917
+  type: 'test'
+  ...
+# Subtest: T207: hallazgo de fase acreditado en tarjeta y no acreditado en zona global
+ok 8 - T207: hallazgo de fase acreditado en tarjeta y no acreditado en zona global
+  ---
+  duration_ms: 0.491
+  type: 'test'
+  ...
+# Subtest: T207: task integrada o cancelada deja el hallazgo de fase solo en la zona global
+ok 9 - T207: task integrada o cancelada deja el hallazgo de fase solo en la zona global
+  ---
+  duration_ms: 0.508792
+  type: 'test'
+  ...
+# Subtest: T208: short recorta a 140 y primera línea; full acota a 4000 con recortado
+ok 10 - T208: short recorta a 140 y primera línea; full acota a 4000 con recortado
+  ---
+  duration_ms: 2.208125
+  type: 'test'
+  ...
+# Subtest: T209: safeText limpia controles, bidi y ceros, y admite null, número y objeto
+ok 11 - T209: safeText limpia controles, bidi y ceros, y admite null, número y objeto
+  ---
+  duration_ms: 4.612
+  type: 'test'
+  ...
+# Subtest: T210: sprints implícitos, integrated/ready nulos y note literal sin tocar otras proposals
+ok 12 - T210: sprints implícitos, integrated/ready nulos y note literal sin tocar otras proposals
+  ---
+  duration_ms: 0.187625
+  type: 'test'
+  ...
+# Subtest: T211: fases ausentes, desconocidas y sin ready; current solo si viene
+ok 13 - T211: fases ausentes, desconocidas y sin ready; current solo si viene
+  ---
+  duration_ms: 0.102833
+  type: 'test'
+  ...
+# Subtest: T212: contadores solo con conocidos y desconocidos aparte
+ok 14 - T212: contadores solo con conocidos y desconocidos aparte
+  ---
+  duration_ms: 0.222958
+  type: 'test'
+  ...
+# Subtest: T213: componente en error avisa con last_ok_at y no finge zona conocida
+ok 15 - T213: componente en error avisa con last_ok_at y no finge zona conocida
+  ---
+  duration_ms: 0.195834
+  type: 'test'
+  ...
+# Subtest: T214: stale y stage_stale usan su read_at sin mezclarse con la edad de operaciones
+ok 16 - T214: stale y stage_stale usan su read_at sin mezclarse con la edad de operaciones
+  ---
+  duration_ms: 0.079208
+  type: 'test'
+  ...
+# Subtest: T215: describeStatus cubre etiquetas, lectura, avisos y backoff
+ok 17 - T215: describeStatus cubre etiquetas, lectura, avisos y backoff
+  ---
+  duration_ms: 0.175833
+  type: 'test'
+  ...
+# Subtest: T216: cycleError distingue códigos, duración/exit y backoff 0 frente a >0
+ok 18 - T216: cycleError distingue códigos, duración/exit y backoff 0 frente a >0
+  ---
+  duration_ms: 0.220166
+  type: 'test'
+  ...
+# Subtest: T217: formatAge con límites y valores inválidos
+ok 19 - T217: formatAge con límites y valores inválidos
+  ---
+  duration_ms: 0.051209
+  type: 'test'
+  ...
+# Subtest: T218: view null es explícita
+ok 20 - T218: view null es explícita
+  ---
+  duration_ms: 0.039042
+  type: 'test'
+  ...
+# Subtest: T219: mismo id en proposals distintas no se mezcla ni resuelve mal la dependencia
+ok 21 - T219: mismo id en proposals distintas no se mezcla ni resuelve mal la dependencia
+  ---
+  duration_ms: 0.193
+  type: 'test'
+  ...
+# Subtest: T2xx-ids: todos los IDs cubiertos aparecen en algún título declarado
+ok 22 - T2xx-ids: todos los IDs cubiertos aparecen en algún título declarado
+  ---
+  duration_ms: 0.116292
+  type: 'test'
+  ...
+# Subtest: H-01: una proposal ilegible aparece en su zona y las tareas se cuentan como desconocidas
+not ok 23 - H-01: una proposal ilegible aparece en su zona y las tareas se cuentan como desconocidas
+  ---
+  duration_ms: 5.496042
+  type: 'test'
+  location: '/private/tmp/dsdd-visual-verif/orig/tests/js/model.test.js:7:43'
+  failureType: 'testCodeFailure'
+  error: |-
+    The expression evaluated to a falsy value:
+    
+      assert.ok(zone)
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (/private/tmp/dsdd-visual-verif/orig/tests/js/model.test.js:111:204)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: F6-H-01: con tareas desconocidas las cabeceras no muestran cero
+not ok 24 - F6-H-01: con tareas desconocidas las cabeceras no muestran cero
+  ---
+  duration_ms: 1.09225
+  type: 'test'
+  location: '/private/tmp/dsdd-visual-verif/orig/tests/js/model.test.js:7:43'
+  failureType: 'testCodeFailure'
+  error: |-
+    The expression evaluated to a falsy value:
+    
+      assert.ok(b.columns.length>0&&b.columns.every(c=>c.count===null))
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (/private/tmp/dsdd-visual-verif/orig/tests/js/model.test.js:112:239)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: H-01: con tareas conocidas las cabeceras cuentan y sin proposals ilegibles no hay avisos de error
+not ok 25 - H-01: con tareas conocidas las cabeceras cuentan y sin proposals ilegibles no hay avisos de error
+  ---
+  duration_ms: 0.113041
+  type: 'test'
+  location: '/private/tmp/dsdd-visual-verif/orig/tests/js/model.test.js:7:43'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of undefined (reading 'items')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    TestContext.<anonymous> (/private/tmp/dsdd-visual-verif/orig/tests/js/model.test.js:113:210)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+1..25
+# tests 25
+# suites 0
+# pass 22
+# fail 3
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 140.31175
+
+
+
+----------------------------------------------------------------------
+Ran 43 tests in 3.330s
+
+FAILED (failures=6, errors=1)

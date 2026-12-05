@@ -1,0 +1,36 @@
+{
+  "merge": {
+    "fresh_proposal_stale": false,
+    "repeat_proposal_stale": true,
+    "repeat_proposal_status": "error",
+    "fresh_tasks": 0,
+    "repeat_stale_tasks": 0,
+    "normal_complete": true,
+    "normal_any_stale": false
+  },
+  "model": {
+    "empty_view_report": "undefined",
+    "empty_view_has_report_key": false,
+    "unknown_counts": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "other_column": [
+      1
+    ],
+    "normal_counts": [
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}
