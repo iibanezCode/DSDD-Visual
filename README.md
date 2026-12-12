@@ -2,6 +2,34 @@
 
 Visor local y de solo lectura para instantáneas de DSDD. Requiere Python 3.11+, `uv` y un checkout compatible del harness; la versión experimental fijada se describe en `compat/dsdd.json`.
 
+## Instalación desde cero
+
+1. Instala Python 3.11+ y `uv` (<https://docs.astral.sh/uv/>, p. ej. `curl -LsSf https://astral.sh/uv/install.sh | sh`).
+2. Clona el visor y el harness y deja el harness en el commit fijado en `compat/dsdd.json` (campo `sha`):
+
+```sh
+git clone git@github.com:iibanezCode/DSDD-Visual.git
+git clone git@github.com:iibanezCode/dsdd-multirepo.git DSDD
+git -C DSDD checkout "$(python3 -c 'import json;print(json.load(open("DSDD-Visual/compat/dsdd.json"))["sha"])')"
+```
+
+3. Instala el comando `dsdd-visual`:
+
+```sh
+uv tool install --editable ./DSDD-Visual
+```
+
+4. Arráncalo desde la raíz del producto (la carpeta del proyecto que usa DSDD y de la que se leen las instantáneas):
+
+```sh
+cd /ruta/al/producto
+DSDD_ROOT=/ruta/a/DSDD dsdd-visual
+```
+
+El paquete no tiene dependencias de Python, así que no hay que crear un venv ni ejecutar `uv sync` para usarlo ni para las pruebas. Para las pruebas del modelo web hace falta además Node.js con `node --test` (18 o superior).
+
+## Uso
+
 ```sh
 uv tool install --editable /ruta/a/DSDD-Visual
 cd /ruta/al/producto
